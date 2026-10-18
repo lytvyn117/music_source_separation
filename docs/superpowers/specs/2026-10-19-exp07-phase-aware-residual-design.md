@@ -101,7 +101,7 @@ Zero-initializing the final projection intentionally blocks gradients to earlier
 
 ### Fixed-Segment Learnability Gate
 
-Oracle headroom alone does not prove that the residual architecture can learn useful corrections. Before the pilot, run a disposable overfitting probe on four fixed, active-vocal six-second segments drawn only from the training split, with augmentation disabled. Use the calibrated loss weights, batch size 4, learning rate `0.0001`, and at most 300 optimizer steps. The probe writes only beneath `outputs/logs/exp07_phase_aware_residual/preflight_overfit/` and must not replace `initial.pt`, `best.pt`, or any pilot checkpoint.
+Oracle headroom alone does not prove that the residual architecture can learn useful corrections. Before the pilot, run a disposable overfitting probe on four fixed, active-vocal six-second segments drawn only from the training split, with augmentation disabled. Use the calibrated loss weights, batch size 4, learning rate `0.0001`, and at most 300 optimizer steps. The probe writes only beneath `outputs/logs/exp07_phase_aware_residual_preflight/`, outside the pilot log directory, and must not replace `initial.pt`, `best.pt`, or any pilot checkpoint.
 
 The learnability gate passes only if all of the following hold relative to step zero:
 
@@ -210,7 +210,7 @@ Exp07 is successful only if the best checkpoint satisfies every pre-registered q
 - Vocal median SDR improves over Exp04 on at least 10 of the 15 validation tracks.
 - There is no meaningful waveform mixture-consistency, output-gain, spectral-amplification, clipping, or perceptual regression.
 
-The first four conditions are hard numeric gates. The final condition is supported by the pre-registered reconstruction tolerances, paired stability diagnostics, and matched listening excerpts; any clearly audible new artifact or systematic gain/clipping regression fails the experiment even if SDR passes. Validation loss alone is insufficient. The final report must state whether the module should be kept, rejected, or investigated further and must report a negative result without launching another experiment.
+The first four conditions are hard numeric gates. For the final condition, full-song mixture consistency must meet the existing 0.001% NRMSE and `1e-5` maximum-error limits; the median absolute source output-gain error may worsen by no more than 0.25 dB versus Exp04; clipped-sample percentage may increase by no more than 0.01 percentage points and no track may newly exceed 0.1% clipped samples; and the 99th-percentile active-bin spectral amplification may rise by no more than 3 dB versus Exp04. Matched listening excerpts must reveal no clearly audible new artifact. Any failed stability threshold or perceptual regression fails the experiment even if SDR passes. Validation loss alone is insufficient. The final report must state whether the module should be kept, rejected, or investigated further and must report a negative result without launching another experiment.
 
 ## Safety and Reproducibility
 
