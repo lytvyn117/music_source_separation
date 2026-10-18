@@ -99,6 +99,19 @@ Loss weights are not copied from Exp04. Before training, run a deterministic cal
 
 Zero-initializing the final projection intentionally blocks gradients to earlier residual blocks on the first backward pass. The gradient test therefore requires finite, nonzero gradients on the final projection at initialization, performs one optimizer step, and then verifies finite, nonzero gradients in upstream residual blocks. This behavior must not be misreported as a gradient failure.
 
+### Fixed-Segment Learnability Gate
+
+Oracle headroom alone does not prove that the residual architecture can learn useful corrections. Before the pilot, run a disposable overfitting probe on four fixed, active-vocal six-second segments drawn only from the training split, with augmentation disabled. Use the calibrated loss weights, batch size 4, learning rate `0.0001`, and at most 300 optimizer steps. The probe writes only beneath `outputs/logs/exp07_phase_aware_residual/preflight_overfit/` and must not replace `initial.pt`, `best.pt`, or any pilot checkpoint.
+
+The learnability gate passes only if all of the following hold relative to step zero:
+
+- The fixed-batch total projected-target objective falls by at least 20%.
+- The normalized complex reconstruction component falls by at least 10%.
+- Vocal SDR against the projected vocal target improves by at least 1.0 dB on at least three of the four segments.
+- The learned correction is nonzero and all correction, gain, amplification, clipping, waveform-consistency, loss, and gradient diagnostics remain finite.
+
+Failure stops the experiment before the full pilot and is reported as evidence that the proposed head or optimization setup is not sufficiently learnable under the approved configuration.
+
 ## Residual Stability Diagnostics
 
 Training and validation logs include:
@@ -123,10 +136,11 @@ The pilot remains blocked until all checks pass:
 4. Stereo, silence, shape, variable-length, STFT/iSTFT, and mixture-additivity unit tests pass.
 5. Gradient tests pass using the two-step zero-projection procedure.
 6. CUDA smoke training has finite losses and gradients.
-7. Batch size 4 is benchmarked on the RTX 3080 Ti, including peak allocated and reserved VRAM, step time, and projected epoch/runtime. If it does not fit safely, training stops for review rather than silently changing the approved effective batch.
-8. Initial, best, latest, and snapshot checkpoint saving and resume behavior pass.
-9. Full-song chunked overlap-add inference handles the Exp07 model and preserves output length, stereo layout, and mixture consistency.
-10. Output collision checks, free-disk checks, conflicting-process checks, and Exp01 through Exp06 checkpoint hashes pass.
+7. The fixed-segment learnability gate passes.
+8. Batch size 4 is benchmarked on the RTX 3080 Ti, including peak allocated and reserved VRAM, step time, and projected epoch/runtime. If it does not fit safely, training stops for review rather than silently changing the approved effective batch.
+9. Initial, best, latest, and snapshot checkpoint saving and resume behavior pass.
+10. Full-song chunked overlap-add inference handles the Exp07 model and preserves output length, stereo layout, and waveform-domain mixture consistency globally and at chunk boundaries.
+11. Output collision checks, free-disk checks, conflicting-process checks, and Exp01 through Exp06 checkpoint hashes pass.
 
 ## Checkpoint and Resume Contract
 
@@ -161,6 +175,8 @@ The CUDA benchmark verifies these settings before launch. The runtime cap trigge
 
 Exp07 full-song inference uses the existing 6-second, 50%-overlap chunking and Hann overlap-add policy. It reconstructs the refined vocal and subtractive instrumental for every chunk and returns stereo waveforms with the exact input length.
 
+Waveform-domain mixture consistency is verified after complete overlap-add, not inferred only from complex STFT additivity. Compare `vocals_out + instrumental_out` directly with the original input mixture over the whole song and within a 4,096-sample window centered on every chunk seam. The global waveform NRMSE must be no greater than 0.001%, and the global and seam-window maximum absolute residual must be no greater than `1e-5`. Tests include impulses and tonal energy placed on chunk boundaries so overlap-add errors cannot hide in low-energy seams.
+
 After training, evaluate four outputs from the same best Exp07 checkpoint:
 
 1. Exp04 baseline `V0`.
@@ -186,7 +202,15 @@ Evaluate Exp07 and Exp04 on exactly the same 15 validation tracks with identical
 
 Export matched 20-second Exp04, Exp07, mixture, and original-reference audio excerpts for representative improvements, regressions, and difficult overlap cases. Excerpt boundaries must match across methods.
 
-Exp07 is successful only if the best checkpoint shows a meaningful vocal SDR improvement over the Exp04 median of 6.7415 dB, no substantial instrumental regression from 12.7874 dB, vocal bleed no worse than 21.39%, stable mixture reconstruction, controlled gain/amplification/clipping, and audible improvement on representative excerpts. Validation loss alone is insufficient. The final report must state whether the module should be kept, rejected, or investigated further and must report a negative result without launching another experiment.
+Exp07 is successful only if the best checkpoint satisfies every pre-registered quantitative threshold:
+
+- Vocal median SDR is at least 7.00 dB.
+- Instrumental median SDR is at least 12.65 dB.
+- Vocal bleed coefficient is no greater than 21.39%.
+- Vocal median SDR improves over Exp04 on at least 10 of the 15 validation tracks.
+- There is no meaningful waveform mixture-consistency, output-gain, spectral-amplification, clipping, or perceptual regression.
+
+The first four conditions are hard numeric gates. The final condition is supported by the pre-registered reconstruction tolerances, paired stability diagnostics, and matched listening excerpts; any clearly audible new artifact or systematic gain/clipping regression fails the experiment even if SDR passes. Validation loss alone is insufficient. The final report must state whether the module should be kept, rejected, or investigated further and must report a negative result without launching another experiment.
 
 ## Safety and Reproducibility
 
