@@ -565,7 +565,7 @@ Expected: no existing non-empty Exp07 pilot outputs, no conflicting training/eva
 Run only after the review gate:
 
 ```powershell
-.\.venv\Scripts\python.exe -u -m src.experiments.exp07_phase_aware_residual.trainer --exp-name exp07_phase_aware_residual --init-checkpoint models\experiments\exp04_asymmetric_leakage\best.pt --epochs 30 --samples-per-epoch 2000 --batch-size 4 --lr 0.0001 --patience 8 --max-hours 3 --snapshot-every 10 --require-preflight reports\exp07\preflight.json
+.\.venv\Scripts\python.exe -u -m src.experiments.exp07_phase_aware_residual.trainer --launch-approved-pilot --require-preflight reports\exp07\preflight.json
 ```
 
 Expected: only the residual head changes; runtime stops on early stopping, epoch 30, or the three-hour cap. No second run or backbone unfreezing occurs automatically.
