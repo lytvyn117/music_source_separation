@@ -61,7 +61,8 @@ def oracle_records(wins=10, vocal_gain=1.0, instrumental_gain=-0.5):
                     "constrained_complex": method(8 + (vocal_gain if idx < wins else 0), 14 + instrumental_gain)},
         "numerical": {"unconstrained_source_nrmse_pct": 0.001, "unconstrained_source_max_abs": 1e-5,
                       "constrained_mixture_nrmse_pct": 0.001, "constrained_mixture_max_abs": 1e-5,
-                      "constrained_complex_max_abs": 1e-5, "nonfinite_count": 0},
+                      "constrained_complex_max_abs": 2e-5, "complex_max_error_to_bound": 1.0,
+                      "complex_violations": 0, "nonfinite_count": 0},
     } for idx in range(15)]
 
 
@@ -76,5 +77,6 @@ def test_oracle_gate_rejects_each_invalid_headroom_condition(records):
 def test_gate_accepts_exact_bounds_but_fails_one_bad_numerical_track():
     records = oracle_records()
     assert evaluate_oracle_gate(records).passed
-    records[0]["numerical"]["constrained_complex_max_abs"] = 1.01e-5
+    records[0]["numerical"]["complex_max_error_to_bound"] = 1.01
+    records[0]["numerical"]["complex_violations"] = 1
     assert not evaluate_oracle_gate(records).passed

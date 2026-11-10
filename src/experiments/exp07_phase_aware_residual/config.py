@@ -32,7 +32,8 @@ class Exp07Paths:
 class NumericalTolerances:
     waveform_nrmse_pct: float = 0.001
     waveform_max_abs: float = 1e-5
-    complex_max_abs: float = 1e-5
+    complex_atol: float = 1e-5
+    complex_rtol: float = 4 * 2**-24
     seam_window: int = 4096
 
 

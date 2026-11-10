@@ -79,7 +79,8 @@ def evaluate_oracle_gate(records, thresholds: OracleThresholds = OracleThreshold
         "unconstrained_source_max_abs": limits.waveform_max_abs,
         "constrained_mixture_nrmse_pct": limits.waveform_nrmse_pct,
         "constrained_mixture_max_abs": limits.waveform_max_abs,
-        "constrained_complex_max_abs": limits.complex_max_abs,
+        "complex_max_error_to_bound": 1.0,
+        "complex_violations": 0,
         "nonfinite_count": 0,
     }
     for record in records:
@@ -170,6 +171,8 @@ def _track_result(track, model, device, overlap, batch_size):
         "constrained_mixture_nrmse_pct": methods["constrained_complex"]["mixture_nrmse_pct"],
         "constrained_mixture_max_abs": methods["constrained_complex"]["mixture_max_abs"],
         "constrained_complex_max_abs": precision["fp32_max_abs"],
+        "complex_max_error_to_bound": precision["max_error_to_bound"],
+        "complex_violations": precision["complex_violations"],
         "nonfinite_count": nonfinite + sum(int((~np.isfinite(wave)).sum()) for wave in estimates.values()),
     }
     # Diagnose endpoint attenuation separately without excluding it from the gate.
@@ -236,7 +239,8 @@ def _write_reports(output: Path, tag: str, payload):
                   f"Instrumental median gain: {gate['instrumental_median_gain_db']} dB.",
                   f"Recorded stem-sum mismatch: {payload['median_stem_sum_nrmse_pct']:.4f}% NRMSE.",
                   "", "## Projection precision", "",
-                  "The approved gate uses the FP32 projection and summation. The wider arithmetic below is diagnostic.",
+                  "The approved FP32 gate checks every bin against 1e-5 + 4 × 2^-24 × (|X| + |V| + |I|).",
+                  "Quiet bins are below 0.1% of the chunk/channel mixture peak, including zero bins. High-energy bins are at least 10% of that peak. The wider arithmetic below is diagnostic.",
                   "", "| Measurement | Worst across 15 tracks |", "| --- | ---: |"])
     for name, value in payload["projection_precision_maxima"].items():
         lines.append(f"| {name} | {value:.8g} |")

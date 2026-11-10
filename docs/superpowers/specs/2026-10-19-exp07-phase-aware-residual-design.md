@@ -44,9 +44,11 @@ Training is allowed only if all of the following hold:
 - The constrained complex oracle improves vocal median SDR over the mixture-phase magnitude oracle by at least 1.0 dB in the median of paired per-track differences.
 - At least 10 of the 15 tracks have a positive paired vocal SDR difference for the constrained complex oracle versus the mixture-phase magnitude oracle.
 - The constrained complex oracle's aggregate instrumental median SDR is no more than 0.5 dB below the mixture-phase magnitude oracle.
-- Unconstrained complex-oracle reconstruction and the constrained oracle's mixture consistency have waveform NRMSE no greater than 0.001%, waveform maximum absolute error no greater than `1e-5`, complex additivity maximum absolute error no greater than `1e-5`, and no non-finite values. These limits are conservative relative to the measured Exp04 FP32 segment pipeline, whose representative waveform NRMSE was approximately `2.1e-5%`.
+- Unconstrained complex-oracle reconstruction and the constrained oracle's waveform mixture consistency must have NRMSE no greater than 0.001% and peak absolute error no greater than `1e-5`. The complex mixture check must pass in every bin using FP32 arithmetic and `abs(X - (V + I)) <= 1e-5 + 4 * (2**-24) * (abs(X) + abs(V) + abs(I))`. Here `V` and `I` are the actual estimated sources being checked. No original reference coefficients enter the scale term. Non-finite values fail the gate. Report absolute error, error-to-bound ratio, active-bin p99 relative error, and violations. The bound applies equally to quiet and high-energy bins.
 
 If any condition fails, Exp07 stops after producing the oracle report. No training is launched.
+
+The scale-aware CUDA rerun checked 1,253,802,550 bins with zero violations. Maximum absolute error was `2.158e-5` and the maximum error-to-bound ratio was `0.2231`. Quiet bins had a maximum ratio of `0.1076` and high-energy bins reached `0.2231`. The highest per-track sampled active-bin p99 relative error was `1.1774e-7`. After positive-weight normalization, the worst waveform peak and seam error was `5.364e-7` and the worst constrained waveform NRMSE was `2.466e-5%`. Full per-track measurements are in `reports/exp07/oracle_scale_aware/`. Earlier oracle runs remain available in their original directories.
 
 ## PhaseAwareResidualSeparator
 
@@ -68,7 +70,7 @@ The instrumental subtraction is the only post-refinement source construction, so
 
 At zero residual initialization, the Exp04 masks and initial vocal complex estimate must match direct Exp04 inference within numerical tolerance. The reconstructed vocal waveform must match the Exp04 vocal waveform with NRMSE no greater than 0.001% and maximum absolute error no greater than `1e-5`; the report records the measured values rather than only a pass/fail result.
 
-The instrumental estimate is verified separately. `X - V0` is not required to be bitwise identical to `M_i * X`, because subtraction and multiplication use different floating-point operation order. It must match the Exp04 instrumental estimate with waveform NRMSE no greater than 0.001% and maximum absolute error no greater than `1e-5`, reconstruct stably through iSTFT, and sum with the vocal estimate to the reconstructed mixture within the same waveform tolerances and a complex maximum absolute error of `1e-5`.
+The instrumental estimate is verified separately. `X - V0` is not required to be bitwise identical to `M_i * X`, because subtraction and multiplication use different floating-point operation order. It must match the Exp04 instrumental estimate with waveform NRMSE no greater than 0.001% and maximum absolute error no greater than `1e-5`, reconstruct stably through iSTFT, and sum with the vocal estimate to the reconstructed mixture within the same waveform tolerances and the per-bin FP32 mixture bound above.
 
 Tests also verify that wrapper training mode cannot update backbone parameters or BatchNorm running statistics.
 
@@ -173,7 +175,7 @@ The CUDA benchmark verifies these settings before launch. The runtime cap trigge
 
 ## Full-Song Inference and Phase Ablation
 
-Exp07 full-song inference uses the existing 6-second, 50%-overlap chunking and Hann overlap-add policy. It reconstructs the refined vocal and subtractive instrumental for every chunk and returns stereo waveforms with the exact input length.
+Exp07 full-song inference uses the existing 6-second, 50%-overlap chunk grid and divides by the actual positive accumulated Hann weights, including at the file endpoints. It reconstructs the refined vocal and subtractive instrumental for every chunk and returns stereo waveforms with the exact input length.
 
 Waveform-domain mixture consistency is verified after complete overlap-add, not inferred only from complex STFT additivity. Compare `vocals_out + instrumental_out` directly with the original input mixture over the whole song and within a 4,096-sample window centered on every chunk seam. The global waveform NRMSE must be no greater than 0.001%, and the global and seam-window maximum absolute residual must be no greater than `1e-5`. Tests include impulses and tonal energy placed on chunk boundaries so overlap-add errors cannot hide in low-energy seams.
 

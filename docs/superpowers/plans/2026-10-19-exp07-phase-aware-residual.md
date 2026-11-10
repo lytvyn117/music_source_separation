@@ -15,6 +15,7 @@
 - Preserve stereo audio at 44.1 kHz with `n_fft=2048`, `hop_length=512`, and `win_length=2048`.
 - Load `models/experiments/exp04_asymmetric_leakage/best.pt` strictly; keep every backbone parameter frozen and every BatchNorm layer in evaluation mode.
 - Perform complex STFT, target projection, source subtraction, loss-critical complex math, and iSTFT in FP32.
+- Check every complex mixture bin with `abs(X - (V + I)) <= 1e-5 + 4 * (2**-24) * (abs(X) + abs(V) + abs(I))` using the estimated sources only. Report maximum absolute error, maximum error-to-bound ratio, active-bin p99 relative error, and violation count. Preserve the original waveform tolerances. Use the actual positive accumulated Hann denominator for all four matched estimates.
 - Write experiment artifacts only to Exp07-specific model, log, report, table, and audio paths named in the specification.
 - Refuse output collisions unless `--resume` is explicit; resume only from Exp07 `latest.pt`.
 - Never modify Exp01-Exp06 checkpoints, logs, reports, or audio; verify protected checkpoint hashes before and after the pilot.
@@ -138,7 +139,8 @@ git commit -m "feat: add exp07 complex-domain foundations"
 def test_constrained_oracle_is_r_over_two_projection():
     result = compute_oracle_chunk(mix, vocals, instrumental)
     constrained = result["constrained_complex"]
-    assert torch.allclose(constrained.vocals + constrained.instrumental, compute_stft(mix), atol=1e-5)
+    error, bound = complex_additivity(compute_stft(mix), constrained.vocals, constrained.instrumental)
+    assert (error <= bound).all()
 
 def test_oracle_gate_requires_all_three_headroom_conditions():
     decision = evaluate_oracle_gate(records_with_10_wins_and_1db_median, OracleThresholds())
@@ -214,7 +216,8 @@ def test_zero_residual_matches_exp04_and_is_additive(model, segment):
     output = model(segment)
     assert waveform_nrmse_pct(output.vocals_waveform, direct_exp04_vocals) <= 0.001
     assert waveform_nrmse_pct(output.instrumental_waveform, direct_exp04_instrumental) <= 0.001
-    assert (output.vocals_stft + output.instrumental_stft - output.mixture_stft).abs().max() <= 1e-5
+    error, bound = complex_additivity(output.mixture_stft, output.vocals_stft, output.instrumental_stft)
+    assert (error <= bound).all()
 ```
 
 Add separate all-silence, stereo-shape, non-finite, actual-checkpoint, and maximum-absolute-error assertions.
@@ -259,7 +262,8 @@ git commit -m "feat: add exp07 phase-aware residual model"
 ```python
 def test_projected_targets_sum_to_mixture_in_complex_and_waveform_domains():
     targets = make_projected_targets(mixture, vocals, instrumental)
-    assert torch.allclose(targets.vocals_stft + targets.instrumental_stft, compute_stft(mixture), atol=1e-5)
+    error, bound = complex_additivity(compute_stft(mixture), targets.vocals_stft, targets.instrumental_stft)
+    assert (error <= bound).all()
     assert waveform_nrmse_pct(targets.vocals_waveform + targets.instrumental_waveform, mixture) <= 0.001
 
 def test_zero_projection_gradient_reaches_upstream_after_one_step(model, batch):
@@ -526,7 +530,7 @@ Expected: PASS on the RTX 3080 Ti with finite gradients and peak reservation bel
 Run:
 
 ```powershell
-.\.venv\Scripts\python.exe -u -m src.experiments.exp07_phase_aware_residual.preflight --checkpoint models\experiments\exp04_asymmetric_leakage\best.pt --oracle-report reports\exp07\oracle\exp07_oracle_15tracks_summary.json --batch-size 4 --overfit-steps 300 --output reports\exp07\preflight.json
+.\.venv\Scripts\python.exe -u -m src.experiments.exp07_phase_aware_residual.preflight --checkpoint models\experiments\exp04_asymmetric_leakage\best.pt --oracle-report reports\exp07\oracle_scale_aware\exp07_oracle_scale_aware_summary.json --batch-size 4 --overfit-steps 300 --output reports\exp07\preflight.json
 ```
 
 Expected: `passed: true`, the calibrated fixed loss weights, learnability evidence, checkpoint/resume evidence, seam consistency, protected hashes, and measured GPU/runtime data. If false, stop and report; do not launch training.

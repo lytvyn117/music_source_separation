@@ -3,6 +3,16 @@ from dataclasses import dataclass
 import numpy as np
 import torch
 
+from .config import NumericalTolerances
+
+
+def complex_additivity(mixture, vocals, instrumental, tolerances=NumericalTolerances()):
+    """Return the FP32 complex residual magnitude and its per-bin bound."""
+    x, v, i = (value.to(torch.complex64) for value in (mixture, vocals, instrumental))
+    error = (x - (v + i)).abs()
+    bound = tolerances.complex_atol + tolerances.complex_rtol * (x.abs() + v.abs() + i.abs())
+    return error, bound
+
 
 @dataclass(frozen=True)
 class ProjectedComplexTargets:

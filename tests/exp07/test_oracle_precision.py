@@ -31,3 +31,17 @@ def test_silent_bins_are_not_in_active_error_quantiles():
     assert result["active_bins"] == 0
     assert result["fp32_active_relative_p99"] is None
     assert result["fp32_max_abs"] == 0
+
+
+@pytest.mark.parametrize("x,v,i,violations", [
+    (0j, 2e-5j, 0j, 1),
+    (128 + 0j, 64 + 0.01j, 64 + 0j, 1),
+    (128.00001525878906 + 0j, 128 + 0j, 0j, 0),
+])
+def test_approved_bound_rejects_real_perturbations(x, v, i, violations):
+    from src.experiments.exp07_phase_aware_residual.complex_ops import complex_additivity
+    x, v, i = [torch.tensor([value], dtype=torch.complex64) for value in (x, v, i)]
+    error, bound = complex_additivity(x, v, i)
+    expected = 1e-5 + 4 * 2**-24 * (abs(x.item()) + abs(v.item()) + abs(i.item()))
+    assert bound.item() == pytest.approx(expected)
+    assert (error > bound).sum().item() == violations
