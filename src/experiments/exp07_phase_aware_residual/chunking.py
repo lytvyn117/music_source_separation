@@ -21,7 +21,7 @@ def chunk_batch(waveform: np.ndarray, starts: list[int], chunk_samples: int) -> 
 
 
 class OverlapAdd:
-    """Stream chunks using the legacy Exp04 Hann weights and normalization."""
+    """Stream chunks and divide by the actual sum of positive Hann weights."""
 
     def __init__(self, channels: int, total_samples: int, chunk_samples: int, windowed: bool):
         self.audio = np.zeros((channels, total_samples), dtype=np.float32)
@@ -38,7 +38,7 @@ class OverlapAdd:
     def finish(self) -> np.ndarray:
         if np.any(self.weight <= 0):
             raise ValueError("Chunks do not cover the waveform")
-        self.audio /= np.maximum(self.weight, 1e-8)
+        self.audio /= self.weight
         return self.audio
 
 

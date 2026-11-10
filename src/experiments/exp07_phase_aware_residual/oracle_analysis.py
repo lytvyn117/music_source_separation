@@ -13,11 +13,12 @@ from config import SAMPLE_RATE, SEGMENT_LENGTH_SECONDS
 from src.audio.stft import compute_istft, compute_stft
 from src.data.splits import create_train_validation_split
 from src.evaluation.metrics import compute_leakage_diagnostics, compute_sdr, evaluate_stem_pair
-from src.inference.separate_track import load_separation_model, separate_waveform
+from src.inference.separate_track import load_separation_model
 
 from .chunking import OverlapAdd, chunk_batch, chunk_starts
 from .complex_ops import project_equal_weight_targets, waveform_nrmse_pct
 from .config import Exp07Paths, OracleThresholds
+from .oracle_precision import ProjectionDiagnostics
 
 
 METHODS = ("exp04", "mixture_phase", "unconstrained_complex", "constrained_complex")
@@ -118,38 +119,47 @@ def _read_stems(track: Path) -> tuple[np.ndarray, ...]:
 
 
 @torch.inference_mode()
-def _run_oracles(stems, overlap, batch_size, device):
+def _run_oracles(stems, overlap, batch_size, device, model=None):
     total = stems[0].shape[0]
     starts = chunk_starts(total, CHUNK_SAMPLES, overlap)
     accumulators = {
         name: OverlapAdd(4, total, CHUNK_SAMPLES, len(starts) > 1 and overlap > 0)
-        for name in METHODS[1:]
+        for name in (METHODS if model is not None else METHODS[1:])
     }
-    complex_max, nonfinite = 0.0, 0
+    precision = ProjectionDiagnostics()
+    nonfinite = 0
     for offset in range(0, len(starts), batch_size):
         batch_starts = starts[offset:offset + batch_size]
         waveforms = [torch.from_numpy(chunk_batch(wave.T, batch_starts, CHUNK_SAMPLES)).to(device)
                      for wave in stems]
         x, v, i = map(compute_stft, waveforms)
-        for name, pair in _oracle_spectra(x, v, i).items():
+        pairs = _oracle_spectra(x, v, i)
+        if model is not None:
+            masks = model(x.abs())
+            pairs["exp04"] = SourcePair(x * masks[:, 0], x * masks[:, 1])
+        for name, pair in pairs.items():
             if name == "constrained_complex":
-                complex_max = max(complex_max, float((pair.vocals + pair.instrumental - x).abs().max()))
+                precision.add(x, v, i, pair)
             spectra = torch.cat((pair.vocals, pair.instrumental), dim=1)
-            audio = compute_istft(spectra, length=CHUNK_SAMPLES)
+            if name == "exp04":
+                audio = torch.cat([compute_istft(part, length=CHUNK_SAMPLES)
+                                   for part in (pair.vocals, pair.instrumental)], dim=1)
+            else:
+                audio = compute_istft(spectra, length=CHUNK_SAMPLES)
             nonfinite += int((~torch.isfinite(spectra)).sum()) + int((~torch.isfinite(audio)).sum())
             for chunk, start in zip(audio.cpu().numpy(), batch_starts):
                 accumulators[name].add(chunk, start)
     estimates = {name: accumulator.finish().T for name, accumulator in accumulators.items()}
-    return estimates, complex_max, nonfinite
+    if any(estimate.shape != (total, 4) for estimate in estimates.values()):
+        raise RuntimeError("Overlap-add must return two stereo stems at the original length")
+    return estimates, precision.summary(), nonfinite
 
 
 def _track_result(track, model, device, overlap, batch_size):
     mix, vocals, instrumental = _read_stems(track)
-    exp04 = separate_waveform(model, mix, device=device, overlap_ratio=overlap, batch_size=batch_size)
-    estimates, complex_max, nonfinite = _run_oracles((mix, vocals, instrumental), overlap, batch_size, device)
-    methods = {"exp04": score_estimate(mix, vocals, instrumental, exp04["vocals"], exp04["instrumental"])}
-    for name, estimate in estimates.items():
-        methods[name] = score_estimate(mix, vocals, instrumental, estimate[:, :2], estimate[:, 2:])
+    estimates, precision, nonfinite = _run_oracles((mix, vocals, instrumental), overlap, batch_size, device, model=model)
+    methods = {name: score_estimate(mix, vocals, instrumental, estimates[name][:, :2], estimates[name][:, 2:])
+               for name in METHODS}
     free = estimates["unconstrained_complex"]
     constrained = estimates["constrained_complex"]
     numerical = {
@@ -159,17 +169,23 @@ def _track_result(track, model, device, overlap, batch_size):
                                             float(np.max(np.abs(free[:, 2:] - instrumental)))),
         "constrained_mixture_nrmse_pct": methods["constrained_complex"]["mixture_nrmse_pct"],
         "constrained_mixture_max_abs": methods["constrained_complex"]["mixture_max_abs"],
-        "constrained_complex_max_abs": complex_max,
-        "nonfinite_count": nonfinite + sum(int((~np.isfinite(wave)).sum()) for wave in exp04.values()),
+        "constrained_complex_max_abs": precision["fp32_max_abs"],
+        "nonfinite_count": nonfinite + sum(int((~np.isfinite(wave)).sum()) for wave in estimates.values()),
     }
     # Diagnose endpoint attenuation separately without excluding it from the gate.
     residual = np.abs(constrained[:, :2] + constrained[:, 2:] - mix)
     peak_sample = int(np.argmax(residual) // 2)
     numerical["constrained_mixture_peak_sample"] = peak_sample
     numerical["constrained_mixture_samples"] = len(mix)
-    numerical["constrained_mixture_interior_max_abs"] = float(np.max(residual[8:-8]))
+    numerical["constrained_mixture_interior_max_abs"] = float(np.max(residual[8:-8], initial=0))
+    half_seam = OracleThresholds().numerical.seam_window // 2
+    seams = chunk_starts(len(mix), CHUNK_SAMPLES, overlap)
+    numerical["constrained_mixture_seam_max_abs"] = max(
+        (float(residual[max(0, start - half_seam):start + half_seam].max()) for start in seams[1:]),
+        default=0.0,
+    )
     return {
-        "track": track.name, "methods": methods, "numerical": numerical,
+        "track": track.name, "methods": methods, "numerical": numerical, "projection_precision": precision,
         "stem_sum_nrmse_pct": waveform_nrmse_pct(vocals + instrumental, mix),
         "stem_sum_sdr_db": compute_sdr(mix, vocals + instrumental),
         "vocal_paired_gain_db": methods["constrained_complex"]["vocals_median_sdr_db"]
@@ -199,7 +215,7 @@ def _write_reports(output: Path, tag: str, payload):
                                                encoding="utf-8")
     rows = [{"track": record["track"], "method": method, "stem_sum_nrmse_pct": record["stem_sum_nrmse_pct"],
              "stem_sum_sdr_db": record["stem_sum_sdr_db"], "vocal_paired_gain_db": record["vocal_paired_gain_db"],
-             **record["numerical"], **metrics}
+             **record["numerical"], **record["projection_precision"], **metrics}
             for record in records for method, metrics in record["methods"].items()]
     with (output / f"{tag}_metrics.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=rows[0].keys())
@@ -219,7 +235,12 @@ def _write_reports(output: Path, tag: str, payload):
                   f"Vocal wins: {gate['vocal_wins']}/15.",
                   f"Instrumental median gain: {gate['instrumental_median_gain_db']} dB.",
                   f"Recorded stem-sum mismatch: {payload['median_stem_sum_nrmse_pct']:.4f}% NRMSE.",
-                  "", "## Gate failures", "", *[f"- {reason}" for reason in gate["failures"]], ""])
+                  "", "## Projection precision", "",
+                  "The approved gate uses the FP32 projection and summation. The wider arithmetic below is diagnostic.",
+                  "", "| Measurement | Worst across 15 tracks |", "| --- | ---: |"])
+    for name, value in payload["projection_precision_maxima"].items():
+        lines.append(f"| {name} | {value:.8g} |")
+    lines.extend(["", "## Gate failures", "", *[f"- {reason}" for reason in gate["failures"]], ""])
     (output / f"{tag}_report.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -253,6 +274,12 @@ def main(argv=None) -> int:
         "thresholds": asdict(OracleThresholds()), "checkpoint": str(args.checkpoint.resolve()),
         "checkpoint_sha256": hashlib.sha256(args.checkpoint.read_bytes()).hexdigest(),
         "device": str(device), "overlap_ratio": args.overlap, "chunk_samples": CHUNK_SAMPLES, "batch_size": 8,
+        "overlap_add": "Unfloored positive Hann weight sum for all four estimates",
+        "projection_precision_maxima": {
+            key: max(row["projection_precision"][key] for row in records if row["projection_precision"][key] is not None)
+            for key in records[0]["projection_precision"]
+            if any(row["projection_precision"][key] is not None for row in records)
+        },
         "summary": {method: {key: _median([row["methods"][method][key] for row in records])
                              for key in records[0]["methods"][method]} for method in METHODS},
         "median_stem_sum_nrmse_pct": _median([row["stem_sum_nrmse_pct"] for row in records]),
