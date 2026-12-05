@@ -1,0 +1,88 @@
+{
+  "experiment": "exp06_independent_sigmoid",
+  "checked_at": "2026-10-13T23:14:00+03:00",
+  "go": true,
+  "checks": {
+    "unit_tests": {
+      "passed": true,
+      "count": 31,
+      "failures": 0,
+      "warning": "Pre-existing pytest cache permission warning only"
+    },
+    "cuda": {
+      "passed": true,
+      "torch": "2.7.1+cu128",
+      "runtime_cuda": "12.8",
+      "device": "NVIDIA GeForce RTX 3080 Ti",
+      "bf16_supported": true
+    },
+    "gpu_processes": {
+      "passed": true,
+      "conflicting_training_or_evaluation_processes": 0,
+      "nvidia_smi_compute_processes": 0
+    },
+    "disk": {
+      "passed": true,
+      "available_gb": 66.79,
+      "required_gb": 15.0
+    },
+    "validation_split": {
+      "passed": true,
+      "train_tracks": 85,
+      "validation_tracks": 15
+    },
+    "output_isolation": {
+      "passed": true,
+      "full_model_path_existed_before_run": false,
+      "full_log_path_existed_before_run": false,
+      "smoke_model_path_existed_before_smoke": false,
+      "smoke_log_path_existed_before_smoke": false
+    },
+    "exp04_sigmoid_compatibility": {
+      "passed": true,
+      "strict_missing_keys": [],
+      "strict_unexpected_keys": [],
+      "mask_shape": [1, 2, 2, 1025, 517],
+      "mask_min": 0.00010251998901367188,
+      "mask_max": 1.0,
+      "mask_finite": true,
+      "loss": 0.5668704509735107,
+      "loss_finite": true,
+      "gradient_tensors": 100,
+      "all_gradients_present": true,
+      "all_gradients_finite": true,
+      "nonzero_gradient_tensors": 100
+    },
+    "smoke_training": {
+      "passed": true,
+      "experiment": "exp06_smoke_sigmoid",
+      "first_stage_epoch": 1,
+      "resumed_to_epoch": 2,
+      "best_epoch": 1,
+      "best_selection_metric": "val_total_loss",
+      "best_selection_value": 0.7877960158884525,
+      "latest_history_length": 2,
+      "latest_no_improvement": 1,
+      "scheduler_last_epoch": 2,
+      "scheduler_t_max": 2,
+      "checkpoint_mask_mode": "sigmoid",
+      "inference_loaded_mask_mode": "sigmoid",
+      "full_song_output_shape": [44100, 2],
+      "full_song_outputs_finite": true
+    },
+    "checkpoint_integrity_before_full_run": {
+      "passed": true,
+      "checkpoint_count": 29,
+      "changed": [],
+      "snapshot": "reports/exp06/checkpoint_hashes_before.json"
+    },
+    "initial_sigmoid_diagnostics": {
+      "passed": true,
+      "all_finite": true,
+      "median_mask_sum": 1.0256864629909157,
+      "median_both_masks_gt_0_5_fraction": 0.01882827510405748,
+      "median_mixture_reconstruction_residual_ratio": 0.04161202043379405,
+      "report": "reports/exp06/exp04_diagnostic_report.md"
+    }
+  }
+}

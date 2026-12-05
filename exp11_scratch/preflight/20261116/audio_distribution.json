@@ -1,0 +1,195 @@
+{
+  "input_audio_audit_sha256": "6fa3a4bf2b55bf357f28f858e30a16864d4e27cf6f5b5fad287eaa5b9ecf3bf0",
+  "sample_recomputed": 1044,
+  "all_vocal_targets_bitwise_equal": true,
+  "rms_p05_relative_increase_pct": 20.346355360049472,
+  "amplitudes": {
+    "original_all": {
+      "crops": 1044,
+      "rms": {
+        "p05": 0.025475021446197683,
+        "p50": 0.06702579293030844,
+        "p90": 0.09531485803248568,
+        "p95": 0.10062187116927504,
+        "p99": 0.12305110297452557,
+        "max": 0.13641159158048125
+      },
+      "peak": {
+        "p05": 0.1478768289089203,
+        "p50": 0.42417752742767334,
+        "p90": 0.5739760398864746,
+        "p95": 0.6321513891220091,
+        "p99": 0.796139402389525,
+        "max": 0.9615645408630371
+      },
+      "scalar_samples": 368323200,
+      "scalar_samples_above_full_scale": 0,
+      "scalar_samples_equal_full_scale": 0,
+      "scalar_samples_above_full_scale_pct": 0.0,
+      "crops_above_full_scale": 0,
+      "crops_above_full_scale_pct": 0.0
+    },
+    "exp11_all": {
+      "crops": 1044,
+      "rms": {
+        "p05": 0.02760328447906749,
+        "p50": 0.06745721800411657,
+        "p90": 0.09499224658336529,
+        "p95": 0.10145198978382519,
+        "p99": 0.12305110297452557,
+        "max": 0.13641159158048125
+      },
+      "peak": {
+        "p05": 0.17632187008857728,
+        "p50": 0.4238181710243225,
+        "p90": 0.5725282549858094,
+        "p95": 0.6246722280979156,
+        "p99": 0.7598275136947629,
+        "max": 0.9615645408630371
+      },
+      "scalar_samples": 368323200,
+      "scalar_samples_above_full_scale": 0,
+      "scalar_samples_equal_full_scale": 0,
+      "scalar_samples_above_full_scale_pct": 0.0,
+      "crops_above_full_scale": 0,
+      "crops_above_full_scale_pct": 0.0
+    },
+    "paired_originals": {
+      "crops": 507,
+      "rms": {
+        "p05": 0.02369185788492594,
+        "p50": 0.06714611625838081,
+        "p90": 0.0957796144147068,
+        "p95": 0.10029108956203883,
+        "p99": 0.11810831970415628,
+        "max": 0.12906032827747813
+      },
+      "peak": {
+        "p05": 0.13556448221206666,
+        "p50": 0.4290950298309326,
+        "p90": 0.5790388345718384,
+        "p95": 0.6437447071075438,
+        "p99": 0.8070886802673339,
+        "max": 0.9615645408630371
+      },
+      "scalar_samples": 178869600,
+      "scalar_samples_above_full_scale": 0,
+      "scalar_samples_equal_full_scale": 0,
+      "scalar_samples_above_full_scale_pct": 0.0,
+      "crops_above_full_scale": 0,
+      "crops_above_full_scale_pct": 0.0
+    },
+    "remixed": {
+      "crops": 507,
+      "rms": {
+        "p05": 0.02851228748159087,
+        "p50": 0.06790670735226415,
+        "p90": 0.09535007668260104,
+        "p95": 0.10164823262479686,
+        "p99": 0.11295989746581445,
+        "max": 0.12793137518952044
+      },
+      "peak": {
+        "p05": 0.17044330835342408,
+        "p50": 0.4280714988708496,
+        "p90": 0.5729706048965454,
+        "p95": 0.6202042102813721,
+        "p99": 0.7612447428703308,
+        "max": 0.8817157745361328
+      },
+      "scalar_samples": 178869600,
+      "scalar_samples_above_full_scale": 0,
+      "scalar_samples_equal_full_scale": 0,
+      "scalar_samples_above_full_scale_pct": 0.0,
+      "crops_above_full_scale": 0,
+      "crops_above_full_scale_pct": 0.0
+    },
+    "exp11_original_branch": {
+      "crops": 537,
+      "rms": {
+        "p05": 0.02700223219277661,
+        "p50": 0.06689279126797168,
+        "p90": 0.0947371861891118,
+        "p95": 0.1011633246688829,
+        "p99": 0.12382366686410605,
+        "max": 0.13641159158048125
+      },
+      "peak": {
+        "p05": 0.1811523914337158,
+        "p50": 0.42061686515808105,
+        "p90": 0.5653369426727295,
+        "p95": 0.6255526304244995,
+        "p99": 0.754017162322998,
+        "max": 0.9615645408630371
+      },
+      "scalar_samples": 189453600,
+      "scalar_samples_above_full_scale": 0,
+      "scalar_samples_equal_full_scale": 0,
+      "scalar_samples_above_full_scale_pct": 0.0,
+      "crops_above_full_scale": 0,
+      "crops_above_full_scale_pct": 0.0
+    }
+  },
+  "identical_vocal_statistics_original_and_new": {
+    "all": {
+      "crops": 1044,
+      "absolute_rms": {
+        "p05": 0.0,
+        "p50": 0.028273132539833483,
+        "p90": 0.05019824179041175,
+        "p95": 0.05873368028828934,
+        "p99": 0.07173574599599432,
+        "max": 0.100770898168673
+      },
+      "crops_below_dbfs": {
+        "-60": 253,
+        "-50": 259,
+        "-45": 263
+      },
+      "seconds_below_or_at_loss_gate": 1395,
+      "seconds_measured": 4176
+    },
+    "remix_pairs": {
+      "crops": 507,
+      "absolute_rms": {
+        "p05": 0.0,
+        "p50": 0.028487828153475888,
+        "p90": 0.05206160349822829,
+        "p95": 0.05962696978024484,
+        "p99": 0.06947924299072834,
+        "max": 0.08521349241020984
+      },
+      "crops_below_dbfs": {
+        "-60": 116,
+        "-50": 118,
+        "-45": 122
+      },
+      "seconds_below_or_at_loss_gate": 648,
+      "seconds_measured": 2028
+    }
+  },
+  "vocal_to_mixture_rms_db": {
+    "paired_originals": {
+      "quantiles_db": {
+        "p05": -214.6429008118958,
+        "p50": -6.9353059075744845,
+        "p90": -3.360480167099045,
+        "p95": -2.4824387634449696,
+        "p99": -1.0182856941189675,
+        "max": -0.006969232617092647
+      },
+      "crops_below_minus20_db": 120
+    },
+    "remixed": {
+      "quantiles_db": {
+        "p05": -213.9194869417959,
+        "p50": -7.181754453860937,
+        "p90": -2.2255713075400396,
+        "p95": -1.2966861465300012,
+        "p99": -0.15984401228661252,
+        "max": 2.6740627021817393e-06
+      },
+      "crops_below_minus20_db": 122
+    }
+  }
+}

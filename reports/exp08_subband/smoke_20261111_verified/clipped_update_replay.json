@@ -1,0 +1,85 @@
+{
+  "step": 9,
+  "matches_profile": {
+    "loss": true,
+    "preclip_norm": true,
+    "update_norm": true,
+    "relative_update": true,
+    "guard": true
+  },
+  "stats": {
+    "loss": {
+      "total": 0.9974028468132019,
+      "complex_mse": 0.20750737190246582,
+      "log_magnitude": 0.05018693208694458,
+      "waveform": 0.336971640586853,
+      "stereo_side": 0.10222777724266052,
+      "vocal_leakage": 0.2612071633338928
+    },
+    "preclip_norm": 3.56378436088562,
+    "clipped": true,
+    "update_norm": 0.19579501450061798,
+    "relative_update": 0.00310892624412804,
+    "guard": [
+      0.15135562419891357,
+      0.0,
+      0.02384185791015625,
+      4.76837158203125e-07
+    ],
+    "signal_max_by_microbatch": [
+      72.76548767089844,
+      5.720428466796875,
+      0.0,
+      0.0,
+      0.00016943701484706253,
+      0.00024357585061807185,
+      0.01747278682887554,
+      0.022883588448166847,
+      0.0,
+      0.0,
+      13.63461971282959,
+      5.720428466796875,
+      0.3891274631023407,
+      0.6030773520469666
+    ],
+    "branch_gradient_norms": {
+      "down1": 0.050996293198988525,
+      "down2": 0.037005377696294944,
+      "up2": 0.07319119302487423,
+      "up1": 3.214658908247128,
+      "locals1": 0.016494203781476206,
+      "locals2": 0.008224094348729886,
+      "temporal": 0.04417785279407368,
+      "mixers": 0.09720159435910795,
+      "raw_skip": 1.5314905417469082
+    },
+    "component_gradient_norms": {
+      "complex_mse": 1.5157612562179565,
+      "log_magnitude": 0.030758943408727646,
+      "waveform": 2.556025981903076,
+      "stereo_side": 0.11372186988592148,
+      "vocal_leakage": 0.641003429889679
+    }
+  },
+  "six_clip_validation_seconds": 0.36610580002889037,
+  "vocal_tracks": [
+    "Alexander Ross - Velvet Curtain.stem",
+    "Music Delta - 80s Rock.stem",
+    "Leaf - Summerghost.stem",
+    "Traffic Experiment - Sirens.stem",
+    "Cnoc An Tursa - Bannockburn.stem",
+    "Secret Mountains - High Horse.stem",
+    "Steven Clark - Bounty.stem",
+    "Alexander Ross - Velvet Curtain.stem"
+  ],
+  "instrumental_tracks": [
+    "Alexander Ross - Velvet Curtain.stem",
+    "Music Delta - Country1.stem",
+    "Music Delta - Reggae.stem",
+    "Traffic Experiment - Sirens.stem",
+    "Cnoc An Tursa - Bannockburn.stem",
+    "Creepoid - OldTree.stem",
+    "Clara Berry And Wooldog - Waltz For My Victims.stem",
+    "Drumtracks - Ghost Bitch.stem"
+  ]
+}

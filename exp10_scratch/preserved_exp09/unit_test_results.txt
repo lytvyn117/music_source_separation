@@ -1,0 +1,15 @@
+test_artist_alias_and_audio_signature (test_exp09.PreparationTests.test_artist_alias_and_audio_signature) ... ok
+test_staging_preserves_gain_and_alignment_and_enforces_budget (test_exp09.PreparationTests.test_staging_preserves_gain_and_alignment_and_enforces_budget) ... ok
+test_calibration_and_exact_cpu_resume (test_scratch.ScratchTests.test_calibration_and_exact_cpu_resume) ... ok
+test_dimensions_and_round_trip (test_scratch.ScratchTests.test_dimensions_and_round_trip) ... ok
+test_pcm_sign_and_offset_gain_invariant_duplicate_probe (test_scratch.ScratchTests.test_pcm_sign_and_offset_gain_invariant_duplicate_probe) ... ok
+test_seed_and_sampling (test_scratch.ScratchTests.test_seed_and_sampling) ... ok
+test_shard_budget_and_resumed_sampling (test_scratch.ScratchTests.test_shard_budget_and_resumed_sampling) ... ok
+test_stability_and_every_block_gradient (test_scratch.ScratchTests.test_stability_and_every_block_gradient) ... ok
+test_stereo_impulse_timing_and_silent_channel (test_scratch.ScratchTests.test_stereo_impulse_timing_and_silent_channel) ... ok
+test_trailing_bwf_timestamp_and_padding (test_scratch.ScratchTests.test_trailing_bwf_timestamp_and_padding) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 6.177s
+
+OK

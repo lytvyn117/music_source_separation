@@ -1,0 +1,35 @@
+ M .gitignore
+ M config.py
+ M src/training/train.py
+?? docs/superpowers/plans/2026-10-13-exp06-independent-sigmoid.md
+?? docs/superpowers/plans/2026-11-10-exp08-subband.md
+?? docs/superpowers/specs/2026-10-13-exp06-independent-sigmoid-design.md
+?? docs/superpowers/specs/2026-11-10-exp08-subband.md
+?? src/data/dataset_v2.py
+?? src/evaluation/__init__.py
+?? src/evaluation/analyze_exp06.py
+?? src/evaluation/compare_experiments.py
+?? src/evaluation/evaluate.py
+?? src/evaluation/mask_diagnostics.py
+?? src/evaluation/metrics.py
+?? src/experiments/exp07_phase_aware_residual/deterministic_mse.py
+?? src/experiments/exp07_phase_aware_residual/mse_evaluation.py
+?? src/experiments/exp07_phase_aware_residual/mse_pilot.py
+?? src/experiments/exp07_phase_aware_residual/mse_probe_loss.py
+?? src/inference/__init__.py
+?? src/inference/separate_track.py
+?? src/models/unet_v2.py
+?? src/training/experiment_selection.py
+?? src/training/losses_v2.py
+?? src/training/train_experiment.py
+?? src/training/train_experiment.py.orig
+?? tests/exp07/test_deterministic_mse.py
+?? tests/exp07/test_mse_pilot.py
+?? tests/exp07/test_mse_pilot_evaluation.py
+?? tests/exp07/test_mse_probe.py
+?? tests/test_asymmetric_leakage.py
+?? tests/test_asymmetric_leakage.py.orig
+?? tests/test_compare_experiments.py
+?? tests/test_experiment_selection.py
+?? tests/test_mask_diagnostics.py
+?? tests/test_v2_modules.py

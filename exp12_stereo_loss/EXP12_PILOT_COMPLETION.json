@@ -1,0 +1,61 @@
+{
+  "status": "NO_GO",
+  "review_date_bucharest": "2026-11-17",
+  "pilot_steps": 6000,
+  "training_updates_in_this_review": 0,
+  "completed_existing_run": "C:\\Users\\pasha\\music_source_separation\\exp12_stereo_loss\\runs\\exp12_pilot_seed909",
+  "run_identity": "f39794582e80b49f7212b03ecb52b62e43fc0e0d756c2497d39e1e138d279517",
+  "checkpoint_sha256": "7012f131c99e5a00a012c7349911da7f178e18b52b2093c6260a9ddf943d0dd9",
+  "baseline": "C:\\Users\\pasha\\music_source_separation\\exp10_scratch\\runs\\exp10_seed909",
+  "baseline_step": 6000,
+  "inference_hop_seconds": 2,
+  "pilot_source_hashes": {
+    "run.json": "72454966bd675e3a2fae2892c5d60d3b9cf6936885817e875a7fd4a5b8f64a1f",
+    "completion.json": "687af660d464bb3a8d13698a696e0957322719da726e665977bb1d4cc59eafa2",
+    "checkpoint_index.json": "187c415a0bb51942f9fdb7c6c8e29277c37190902dcc6fab94ebaa80cd6f96d0",
+    "steps.jsonl": "2bb46bb5b750b6dc2c405a303dec0b0bb385169e78ae97838f47909e4571ff58",
+    "validation_history.json": "cc642ebcd85b412a9e6e5c48706456a720dca4db394d35617f15349178576f93",
+    "matched_step6000.json": "77288d431c81867fe859040069a0de1198c41445342867c319bccaa814b94974"
+  },
+  "checks": {
+    "tests_run": 18,
+    "tests_passed": 18,
+    "tests_skipped": 0,
+    "verified_serialized_boundaries": 7,
+    "matched_validation_arms": [
+      "raw",
+      "ema"
+    ],
+    "matched_crops": 24000,
+    "matched_songs": 16,
+    "matched_artist_groups": 7,
+    "metric_blocker": false,
+    "compute_failure": null,
+    "sealed_holdout_accessed": false
+  },
+  "failed_gates": {
+    "raw": [
+      "absolute_vocal_bleed"
+    ],
+    "ema": [
+      "vocal_side_sdr",
+      "instrumental_side_sdr",
+      "artist_spread"
+    ]
+  },
+  "evidence_sha256": {
+    "pilot_review_20261117/audit.json": "3eecc2111b806a9c8ac6a53c90039cc05b07ffad161485d76dff80851e67ef51",
+    "pilot_review_20261117/profile.json": "0d0b34008f94ee986333ddff3572a672fedf160b858541f813ef61e92482c076",
+    "pilot_review_20261117/review.py": "e9ceb46e6e4c071cdd887b96b83557cd0465989f58f07eb6766291df62b7ded8",
+    "pilot_review_20261117/write_reports.py": "dc7c2e3149c2fbb219ae35b560ba0c30e1c5260f6dd728445d62a99bbc2d8e68",
+    "pilot_review_20261117/unittest.log": "456b682d9dd6a12bee0dcffc44a0f19b6851d656383886d111229aacbebe960a",
+    "pilot_review_20261117/audit.log": "e1cb08c48d8198049f063f5dc8e081d28d05a13d725b496cec27c7d15641cd71",
+    "pilot_review_20261117/inference_replay.log": "52b3f6f980dd7efe22e51eeb2aa8a3266a31361391d3e1efbb5039f6c8187780",
+    "pilot_review_20261117/gpu_snapshot.txt": "f9b9927ffcdef2ef8cfea130d0a7542d83520f1505e19b76ca048d4e4929909e"
+  },
+  "deliverables_sha256": {
+    "EXP12_PILOT_RESULTS.json": "bc886508c5ee6ebc0496d526665c4d7d51bc2bafc13ce7350b4d20aa568024f8",
+    "EXP12_PILOT_RESULTS.md": "a5029c2418831efa501cc1e943d4385be82fd0c7d8c9a18c6599913511ac8989",
+    "EXP12_PILOT_DECISION.md": "e197cfe22e2b617cfc3b81171b113d73d3064a0c1616f205b0e18f2d491e0dde"
+  }
+}

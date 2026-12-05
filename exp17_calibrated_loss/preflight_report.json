@@ -1,0 +1,29 @@
+{
+  "generated_utc": "2026-11-29T12:42:19.248437+00:00",
+  "development_cache_count": 16,
+  "song0_uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+  "song0_mixture_residual": 7.450580596923828e-09,
+  "smoke": {
+    "initial_model_sha256": "7435ad43ee0c221947b359befcfdd50ed35ad5a5cd1f1484c75be86b5edda557",
+    "staged_song_uuid": "8e2d0c5c-6764-4d74-a740-391d7931ffd7",
+    "first_shard_group": 2,
+    "step_times_s": [
+      2.1927734999917448,
+      0.6204452000092715,
+      0.6443594000302255,
+      0.6232824999606237
+    ],
+    "mean_warm_step_s": 0.6293623666667069,
+    "losses": [
+      1.1605451198518275,
+      0.5286581411063671,
+      0.0446762707142625,
+      0.46215054918453097
+    ],
+    "peak_allocated_gib": 2.165135383605957,
+    "peak_reserved_gib": 2.974609375,
+    "resume_parity_sha256": "ae18a37bc4b9555f203a81bdc5e516bc72f89b57bb19e640555ebd01f381fb59",
+    "estimated_6k_train_hours": 1.0489372777778447,
+    "estimated_6k_total_hours": 1.4489372777778446
+  }
+}

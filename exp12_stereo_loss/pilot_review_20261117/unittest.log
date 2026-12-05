@@ -1,0 +1,25 @@
+normalized_mse_bleed: median forward/backward 0.4922s, peak allocated 2.003 GiB, peak reserved 2.803 GiB
+normalized_mse_side_aware: median forward/backward 0.4882s, peak allocated 2.003 GiB, peak reserved 2.820 GiB
+test_full_size_cuda_bf16_backward_without_updates (test_exp12.CudaTests.test_full_size_cuda_bf16_backward_without_updates) ... ok
+test_matched_report_reads_committed_step6000_and_checks_all_crops (test_exp12.EvaluationTests.test_matched_report_reads_committed_step6000_and_checks_all_crops) ... ok
+test_side_gain_requires_artist_spread_and_bleed_nonregression (test_exp12.EvaluationTests.test_side_gain_requires_artist_spread_and_bleed_nonregression) ... ok
+test_disabled_path_exactly_reproduces_exp10_and_only_side_changes (test_exp12.LossTests.test_disabled_path_exactly_reproduces_exp10_and_only_side_changes) ... ok
+test_exact_reconstruction_and_gradient (test_exp12.LossTests.test_exact_reconstruction_and_gradient) ... ok
+test_gradient_direction_and_batch_time_reduction (test_exp12.LossTests.test_gradient_direction_and_batch_time_reduction) ... ok
+test_identical_stereo_channels (test_exp12.LossTests.test_identical_stereo_channels) ... ok
+test_known_error_under_absolute_floor (test_exp12.LossTests.test_known_error_under_absolute_floor) ... ok
+test_low_amplitude_side_and_common_gain (test_exp12.LossTests.test_low_amplitude_side_and_common_gain) ... ok
+test_opposite_phase_channels (test_exp12.LossTests.test_opposite_phase_channels) ... ok
+test_silent_instrumental_target (test_exp12.LossTests.test_silent_instrumental_target) ... ok
+test_silent_side_target_and_loud_mid (test_exp12.LossTests.test_silent_side_target_and_loud_mid) ... ok
+test_silent_vocal_target (test_exp12.LossTests.test_silent_vocal_target) ... ok
+test_unilateral_left_right (test_exp12.LossTests.test_unilateral_left_right) ... ok
+test_model_parameter_count_seed_and_mixture_consistency (test_exp12.ProtocolTests.test_model_parameter_count_seed_and_mixture_consistency) ... ok
+test_resume_and_deterministic_replay_with_synthetic_module (test_exp12.ProtocolTests.test_resume_and_deterministic_replay_with_synthetic_module) ... ok
+test_train_and_dev_archive_reject_unapproved_roles (test_exp12.ProtocolTests.test_train_and_dev_archive_reject_unapproved_roles) ... ok
+test_training_addresses_match_all_24000_logged_exp10_batches (test_exp12.ProtocolTests.test_training_addresses_match_all_24000_logged_exp10_batches) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 11.369s
+
+OK

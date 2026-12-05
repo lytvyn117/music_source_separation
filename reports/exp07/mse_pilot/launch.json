@@ -1,0 +1,72 @@
+{
+  "environment": {
+    "free_disk_gib": 253.8720703125,
+    "gpu": "NVIDIA GeForce RTX 3080 Ti",
+    "free_vram_gib": 10.810546875,
+    "total_vram_gib": 11.99951171875
+  },
+  "protected_checkpoints": {
+    "models/experiments/exp01_finetune_composite_remix/best.pt": "4f022783e78ea9f6f5345aa6a3239d71d5e8a9696f41b5964b2384a5bfaf8663",
+    "models/experiments/exp01_finetune_composite_remix/checkpoint_epoch_10.pt": "91199bb8e9da88324fdc718ad50016eb450be70368bd7b6e5c8ea7fde2beb0d4",
+    "models/experiments/exp01_finetune_composite_remix/checkpoint_epoch_20.pt": "2b2ec5b8139c10749c8099f609572dfa32f00723dee95b10596262d719acc610",
+    "models/experiments/exp01_finetune_composite_remix/checkpoint_epoch_30.pt": "eb14a1630bc1f76863d399ce429e937b405fbc4a63d869dde2b29afb9f6ae009",
+    "models/experiments/exp01_finetune_composite_remix/latest.pt": "8c16efb1899e5503e364916991d3bdd1965cc0019123319964c642b17b948333",
+    "models/experiments/exp02_finetune_stage2/best.pt": "1d4704bb2c3de370497a507c6af129be6df04cfd80afff4e13d83af6ebee1c58",
+    "models/experiments/exp02_finetune_stage2/checkpoint_epoch_10.pt": "78804781a6a3fee8aeb0d817e1b51a67bf0a99535fb99a51252fd67aa3d07fe0",
+    "models/experiments/exp02_finetune_stage2/checkpoint_epoch_20.pt": "d0928c129977b0be11bbb9aa60c02a05fa2b6c4eec7fc6e00e40f701d6f882ca",
+    "models/experiments/exp02_finetune_stage2/checkpoint_epoch_30.pt": "33ed49b862ad85912bb4585cf7d9fdd8f02178b871953a7b298a37598e3610fd",
+    "models/experiments/exp02_finetune_stage2/checkpoint_epoch_40.pt": "35b86f4ca9d5743fea99138ce465fbc5973b718cc9f47599486ed47e88f502a3",
+    "models/experiments/exp02_finetune_stage2/checkpoint_epoch_50.pt": "f08f48148ed16a32cc2b45dbdb2b3d07b41e4fac4b93b5fa82f615a71eccd18a",
+    "models/experiments/exp02_finetune_stage2/latest.pt": "e5103b9d387394ebfa16a6d2cdcd1e3213879b510f43602dd9a5c40c29174176",
+    "models/experiments/exp03_low_lr_finetune/best.pt": "e6f89ab724682a4243b90a44bb414a5475e49004ce29ac94bfd08d91f479ff34",
+    "models/experiments/exp03_low_lr_finetune/checkpoint_epoch_10.pt": "336d453dff78e1e9ef832e24b801cf1a8d2602621adf2bb55e8fe16e7326ffc8",
+    "models/experiments/exp03_low_lr_finetune/checkpoint_epoch_20.pt": "46771ec7d409636fa7aaa49e0748ff93a389bec3425053dbc610d41d83cf4c27",
+    "models/experiments/exp03_low_lr_finetune/latest.pt": "0eb5c80ce1ff80e7d31b1a986cb0678dae3e35e711c3ba24d9329943dd908635",
+    "models/experiments/exp04_asymmetric_leakage/best.pt": "c2bddec2b084a4c022b269aa19c8460c6273dda91bf1cfe1256065edf3a8427f",
+    "models/experiments/exp04_asymmetric_leakage/checkpoint_epoch_10.pt": "748681c6e186d16f3d6d85e1e1e8dfd6984c5c9fd66f584c121afe85da65b1a6",
+    "models/experiments/exp04_asymmetric_leakage/checkpoint_epoch_20.pt": "65cb6322efcb1369dec72cd8f572e0ddbf0f7a8b184f2325e7f2e0ccd06c621a",
+    "models/experiments/exp04_asymmetric_leakage/checkpoint_epoch_30.pt": "5f68b4d4e52336daccd47c0e70e25e3291d5aa7376c6083513a24e734044231c",
+    "models/experiments/exp04_asymmetric_leakage/latest.pt": "67c0db4da36d1fec9a1f5efd8103b2e280d3fcb372548a7fd1b1756a0b317761",
+    "models/experiments/exp04_smoke_asymmetric/latest.pt": "8eb7e2ce281375f55bdfb3379668a66bd39aa972103b95ed9bec866d3eb2eb35",
+    "models/experiments/exp05_smoke_stronger_leakage/checkpoint_epoch_1.pt": "f1568c9ba0823bdcb4d103f317f3e164efbe224f63f3f215ef10ace513d39930",
+    "models/experiments/exp05_smoke_stronger_leakage/checkpoint_epoch_2.pt": "fed44833df03c090d4a83db4dfa1756dcdb32c3cb6cce20248bd5deed4c30e04",
+    "models/experiments/exp05_smoke_stronger_leakage/latest.pt": "623103d8519c4393965893f33e6544e4c93ef4199e84c163671a7ee9cad95da4",
+    "models/experiments/exp05_stronger_leakage/best.pt": "bf9152590ad78a672aa35726321433fdbacef68245b8ffdbbf55091b3ab098d3",
+    "models/experiments/exp05_stronger_leakage/best_eval.pt": "34d93df170663d9557f3d6fb95c6497931bc411a987402547c7d4372cabc0398",
+    "models/experiments/exp05_stronger_leakage/checkpoint_epoch_10.pt": "bf9152590ad78a672aa35726321433fdbacef68245b8ffdbbf55091b3ab098d3",
+    "models/experiments/exp05_stronger_leakage/latest.pt": "610a2078773af01929ceebe49c8d425c93406069d72699bb36e0ef9d25111189",
+    "models/experiments/exp06_independent_sigmoid/best.pt": "354e36ecf183f9862088053a6fd6b8b24fff62b508e30e41ae67c7d64b04275c",
+    "models/experiments/exp06_independent_sigmoid/checkpoint_epoch_10.pt": "55390aa7fe7ebe752a78d06ad390811ea0eadf05a10e5414e63348b140667355",
+    "models/experiments/exp06_independent_sigmoid/latest.pt": "f14b3b9aa2cbec3c4b80ffb124970b28c6473e22644e6f941f2e7eebaf364f76",
+    "models/experiments/exp06_smoke_sigmoid/best.pt": "17049668d290111ca8d23aba5436bf66c4b753b4ac7eba89fdb923cf8141091c",
+    "models/experiments/exp06_smoke_sigmoid/checkpoint_epoch_1.pt": "0f247dc43d87deda23c839ed6c852d0cb6cec376f3341869b1f84d9655448271",
+    "models/experiments/exp06_smoke_sigmoid/checkpoint_epoch_2.pt": "adf05ba36ea171895b148c68e043535868d773e566ed6ae2d1148b1bcf4366fa",
+    "models/experiments/exp06_smoke_sigmoid/latest.pt": "eea1233a9795204aa81f8ec6152318aca2ea5f62374a35f6e5b43dadeaf35857"
+  },
+  "expected_epoch_seconds": 150.68781099980697,
+  "settings": {
+    "cublas_workspace_config": ":4096:8",
+    "deterministic_algorithms": true,
+    "warn_only": false,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true
+  },
+  "configuration": {
+    "epochs": 30,
+    "samples_per_epoch": 2000,
+    "batch_size": 4,
+    "lr": 0.0003,
+    "patience": 8,
+    "max_hours": 3.0,
+    "snapshot_every": 10,
+    "min_free_disk_gib": 15.0,
+    "max_reserved_gib": 10.5,
+    "seed": 42
+  },
+  "weights": {
+    "complex": 1.0,
+    "waveform_l1": 0.667601,
+    "mr_stft": 0.070409,
+    "leakage": 0.008311
+  }
+}

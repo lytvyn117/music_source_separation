@@ -1,0 +1,87 @@
+{
+  "arm": "exp04",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "torch": "2.7.1+cu128",
+  "model_load_seconds": 0.22456720005720854,
+  "timed_total_seconds": [
+    3.585878100246191,
+    3.311904600355774
+  ],
+  "audio_seconds": 883.7627210884353,
+  "peak_allocated_gib": 1.9481220245361328,
+  "peak_reserved_gib": 3.052734375,
+  "tracks": [
+    {
+      "track": "Music Delta - Rock.stem",
+      "audio_seconds": 12.890997732426303,
+      "timed_seconds": [
+        0.1557971998117864,
+        0.05064130015671253
+      ],
+      "full_song_samples": 568493,
+      "stereo": true,
+      "sample_rate": 44100,
+      "saved_excerpt_peak_differences": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.6364666433610351,
+        -0.6069333361398989
+      ],
+      "mixture_consistency_peak": 0.20713505148887634,
+      "output_peaks": [
+        0.5460067987442017,
+        0.8018283843994141
+      ]
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "audio_seconds": 242.51371882086167,
+      "timed_seconds": [
+        0.9838600000366569,
+        0.8908702000044286
+      ],
+      "full_song_samples": 10694855,
+      "stereo": true,
+      "sample_rate": 44100,
+      "saved_excerpt_peak_differences": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.9379202357286942,
+        -0.15065696198156325
+      ],
+      "mixture_consistency_peak": 4.172325134277344e-07,
+      "output_peaks": [
+        0.46207332611083984,
+        0.9589451551437378
+      ]
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "audio_seconds": 628.3580045351474,
+      "timed_seconds": [
+        2.4462209003977478,
+        2.370393100194633
+      ],
+      "full_song_samples": 27710588,
+      "stereo": true,
+      "sample_rate": 44100,
+      "saved_excerpt_peak_differences": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.12112526999122762,
+        -0.10733451455205628
+      ],
+      "mixture_consistency_peak": 0.040493350476026535,
+      "output_peaks": [
+        0.37039700150489807,
+        0.9975188374519348
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "track_name": "Patrick Talbot - Set Me Free.stem",
+  "category": "regression",
+  "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\regression__Patrick_Talbot_-_Set_Me_Free.stem",
+  "start_seconds": 170.0,
+  "duration_seconds": 20.0,
+  "vocal_rms": 0.10711870493173409,
+  "instrumental_rms": 0.08486366293964198,
+  "overlap_score": 0.09534403845997738,
+  "full_track_exp05_minus_exp04": {
+    "vocals_median_sdr_db": -0.3502229165201518,
+    "inst_median_sdr_db": -0.0245158353062358,
+    "vocals_median_si_sdr_db": -0.4632343240394379,
+    "vocal_to_inst_bleed_coeff": 0.017523200045210574,
+    "vocal_to_inst_bleed_energy_pct": 0.7804410124832541
+  },
+  "files": [
+    "mixture.wav",
+    "ground_truth_vocals.wav",
+    "ground_truth_instrumental.wav",
+    "exp04_vocals.wav",
+    "exp04_instrumental.wav",
+    "exp05_vocals.wav",
+    "exp05_instrumental.wav"
+  ]
+}

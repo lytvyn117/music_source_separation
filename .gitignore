@@ -1,28 +1,48 @@
+# Environment & OS/editor files
 .env
-
-# Python cache
-__pycache__/
-*.py[cod]
-
-# Virtual environment
+.env.*
 .venv/
-
-# Jupyter checkpoints
-.ipynb_checkpoints/
-
-# OS/editor
 .DS_Store
 Thumbs.db
 .vscode/
+.ipynb_checkpoints/
+.superpowers/
+.agents/
 
-# Project data
-data/raw/
-data/processed/
-data/samples/
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.orig
 
-# Model files
-models/checkpoints/
+# Datasets, caches, numpy arrays, and archives
+data/
+!src/data/
+!src/data/**
+*cache*/
+*.npy
+*.npz
+*.zip
+*.tar.gz
+FINAL_PRESENTATION_*/
+Install-Gemini-OneClick.ps1
+
+# Model weights & checkpoint directories (keep only current Exp22 best_ema.pt)
+checkpoints/
 models/final/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+!exp22_capacity_bleed_fix/runs/exp22_seed909/best_ema.pt
 
-# Outputs
-outputs/
+# Single audio files >= 50 MB in outputs/ (attached to GitHub Release v1.0.0-exp22)
+outputs/my_songs/song/instrumental.wav
+outputs/my_songs/song/vocals.wav
+
+# Legacy Exp04-Exp09 bulk evaluation audio/wheel dumps (excludes ~4 GB old artifacts while keeping outputs/ and listen_test/ .wav demos)
+reports/**/*.wav
+reports/exp09_zero_shot_preparation/deps/
+reports/exp09_zero_shot_preparation/wheels/
+exp10_scratch/preserved_exp09/dev_eval_20261114/**/*.wav

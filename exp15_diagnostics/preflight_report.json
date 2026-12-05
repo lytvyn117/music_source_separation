@@ -1,0 +1,248 @@
+{
+  "mode": "preflight",
+  "timestamp_utc": "2026-11-27T20:18:53.891675+00:00",
+  "seal": {
+    "verified_at_utc": "2026-11-27T20:18:11.096812+00:00",
+    "run_identity": "6a808d7c04d8cfd66027048ab62ef0b847c47e503bcc0444ef3e02ae79a565d7",
+    "checkpoint_sha256": "bcad32866b37f98a19e1add45ae28c59f2740f88870fb0e6cad9a5fa021f1bef",
+    "config_sha256": "beccfd3902fd328c1cb3085565ec811be52685ac4351592d21e0608194d9778b",
+    "roster_sha256": "ec972e27252bcae2941392f6a3c1144333aee66e4066e87704c6f5f26bbf1fa5",
+    "allowlist_file_count": 36,
+    "allowlist_files_sha256": {
+      "exp10_scratch/checkpoint.py": "7b37d126fd451b7ecfb7bfa57d571eaae05d074588c4bb6e91e2ff3f8f3f36a6",
+      "exp10_scratch/config.json": "beccfd3902fd328c1cb3085565ec811be52685ac4351592d21e0608194d9778b",
+      "exp10_scratch/data.py": "5bc57ef5db5ca10f9d39c56f59fb8cd86bab9caa11007f7a2fc9b60f6c0dfa9f",
+      "exp10_scratch/exp09_core/audit.py": "4a477501dc2abb0ec8e49f0e2748b2142c8085be9070e718b8cbd0a8051f5723",
+      "exp10_scratch/exp09_core/chunking.py": "dc8bdced74bbaad327d8f09bdbfb5b72ba11e0805c6ef4e884630364962ba8ff",
+      "exp10_scratch/exp09_core/loader.py": "3a56540b97f6f5272fef680bc1a262ed30b6deccc439a940cd5a637b61770186",
+      "exp10_scratch/exp09_core/loss_candidates.py": "d61e1d8131ada6ac38679ed761c4bdb536e333c609a1f926ec1c6d0468b78e7f",
+      "exp10_scratch/exp09_core/metrics.py": "b5330f9d32566b0a45327300aa2a09454eac0f928fcbff27f3f1a4dceb043b8b",
+      "exp10_scratch/exp09_core/scratch_model.py": "497d7d63553e42b4ca37d64b9f932863b916d25732c5cd119a9f48dcd72b2724",
+      "exp10_scratch/exp09_core/scratch_train.py": "54f864259d7f2de4ed795461a63df2b5a58259b36d5623306bd3600aae9d94da",
+      "exp10_scratch/exp09_core/shard_plan.py": "d497e96a1e7f4de7885948f3fc72d5754914cbd948978ce67881363ccf5e550b",
+      "exp10_scratch/roster.json": "ec972e27252bcae2941392f6a3c1144333aee66e4066e87704c6f5f26bbf1fa5",
+      "exp10_scratch/selection.py": "ffaa65ac7fdfd66654614ef54eb90251540ed34c798e4f8fda6e9a8fbe4fa41d",
+      "exp10_scratch/train_exp10.py": "1e4a10494e8e3953323e3f737533298c62737f7b4d01e0db6bbceea70a200704",
+      "exp10_scratch/validation.py": "465ba1c007998a89be6aa0b123e074744c3a145fd184475cf6765b7e802259de",
+      "exp10_scratch/runs/exp10_seed909/run.json": "ecbe75e3a4a323ebc883bde546cdb2b307c4969f1917f15099f659358844c224",
+      "exp10_scratch/runs/exp10_seed909/checkpoint_index.json": "5f100d09ad9d626feb6fa7c7ba7ff4879ef4911c063aebf68de2ab1d1ba3d073",
+      "exp10_scratch/runs/exp10_seed909/validation_history.json": "cc997976ed2bf37a847656843d8c504292b4f3a6486067062c19add4c0ffc86d",
+      "exp10_scratch/runs/exp10_seed909/best_overall.pt": "bcad32866b37f98a19e1add45ae28c59f2740f88870fb0e6cad9a5fa021f1bef",
+      "exp10_scratch/development_cache/index.json": "3fb10e18c5ff70ea0c969fae69bb423e5d5924b06eee612338da5a13b8c1b487",
+      "exp10_scratch/development_cache/01c8ba69-8eee-485b-bab0-41a76f9e8892.npy": "c256353306e56c122fddbcf0007c2bf92f698a24dac903304adb175db2c95f13",
+      "exp10_scratch/development_cache/06bfc6e7-e5ac-4827-bf8e-ffaf1675872f.npy": "7975b83dcac35f6aad2aa10f0f1ec330fd56fe32828d6507e451458c6d42b192",
+      "exp10_scratch/development_cache/152d4f5d-4093-4fa4-a4a4-8a9b3502d89d.npy": "19a434006d8e2840b97606088c22e7d6f633f5a4404e5a3c0bf3c614a493ae4f",
+      "exp10_scratch/development_cache/1ee489e8-55ad-4d4a-8277-24051b85c02d.npy": "e52ffb9be62d1b1348b06d5ce0a94dbff8fb306797e94dfa0c318d81b6a90ead",
+      "exp10_scratch/development_cache/334ed0e5-1761-4ee9-9d39-a555eb9b64a0.npy": "fbf9d1d0c552187f95df90b1722f0b630b1df241a8f299d82036c5de0f4e93c3",
+      "exp10_scratch/development_cache/378742ba-5ba8-44c2-9cfd-8a609decca57.npy": "1206ad14d770df687058398f732b2a696e0ec8bda21d080cd2e5886b2418c890",
+      "exp10_scratch/development_cache/4999a0bf-a753-4e0e-85b1-690259dabf96.npy": "7f1f4fe329af662863d555a7ec98fb8b4d34ff10c85670c69a7b12df15e8d28a",
+      "exp10_scratch/development_cache/793b98a0-c776-4943-87eb-b7e07e50f531.npy": "d888a4a59b813ab274849187c715eeee955a15cbc344d4355242e9424b64f0d9",
+      "exp10_scratch/development_cache/810d7318-4c9e-4160-b147-bbdb65d41861.npy": "c2c474a8889dd3b1361331126d8e00fc2456d3011530413046e9971576ed7e13",
+      "exp10_scratch/development_cache/8a6c9c1f-4865-404f-a805-1949de36a33c.npy": "9ea161186cb03c9eb946832c4d90d6a3e2213d487cc9a8930ffe4060f78942f2",
+      "exp10_scratch/development_cache/9653a690-c28c-4e8f-962e-ff7ed18b8ee9.npy": "b41e3b912108a4e781e49f7f0d52b3f001cfd8a52f7131f1c4c9e5ab107bc353",
+      "exp10_scratch/development_cache/b207da3d-4baf-485a-98e1-657602479b3a.npy": "95012ead02d27b5b1ed27050dc2eddc5302025d0b1ecc6f9f23de981ca2687a0",
+      "exp10_scratch/development_cache/e1108928-9776-434c-bc57-c32dfdb7839c.npy": "d606456114b6453c6e16f88ff8223d0748e89b486312d2fd6c9888ada50a3eb5",
+      "exp10_scratch/development_cache/e9336d31-c0df-4c91-be2b-7c4420c9cd34.npy": "49abec91e2955482d5f8285b11a62057b227821d98121c3e62c285e68f55d878",
+      "exp10_scratch/development_cache/f0c565c5-fc73-4da1-b979-0fac0167f671.npy": "29f9afad2777dbc0fd2381dadeae8f01fd1bf5ebf41ff73dfc4c218662e44dd5",
+      "exp10_scratch/development_cache/f4d79498-4ba0-4813-9b9e-986374242573.npy": "03a912612bb87f9ba804ebc40c487168db66ad634c29d34c5416fd75e35aca03"
+    },
+    "development_cache_count": 16,
+    "train_uuid_count": 60
+  },
+  "checkpoint_digests": {
+    "checkpoint_sha256": "bcad32866b37f98a19e1add45ae28c59f2740f88870fb0e6cad9a5fa021f1bef",
+    "raw_tensor_sha256": "91174de2ea346d53a0c44eee787d9d7eed7b7e2351662de75564680e74737c15",
+    "ema_tensor_sha256": "72b7c89269a529286a31ec8926da2a909ed6bb522d4b14fcdbe95c70b2d22e61"
+  },
+  "runtime": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.13.5",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "cudnn": 90701,
+    "gpu": "NVIDIA GeForce RTX 3080 Ti",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "driver": [
+      "591.86"
+    ],
+    "device_index": 0,
+    "numpy": "2.5.4",
+    "soundfile": "0.14.0",
+    "libsndfile": "1.2.2",
+    "threads": 4,
+    "cublas_workspace": ":4096:8",
+    "deterministic_algorithms": 1,
+    "cudnn_deterministic": 1,
+    "cudnn_benchmark": 0,
+    "allow_tf32_matmul": 0,
+    "allow_tf32_cudnn": 0,
+    "attention_backends": [
+      "EFFICIENT_ATTENTION",
+      "MATH"
+    ],
+    "free_vram_gib": 10.810546875,
+    "total_vram_gib": 11.99951171875,
+    "free_disk_gib": 215.36286163330078
+  },
+  "archive_path": "D:\\moisesdb.zip",
+  "song0_parity": {
+    "raw": {
+      "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+      "chunks": 124,
+      "inference_seconds": 9.930069099995308,
+      "max_abs_parity_delta": 0.0,
+      "field_parity_deltas": {
+        "vocal_sdr_db": 0.0,
+        "instrumental_sdr_db": 0.0,
+        "v_side_sdr_db": 0.0,
+        "i_side_sdr_db": 0.0,
+        "abs_vocal_bleed_coeff": 0.0,
+        "signed_vocal_bleed_coeff": 0.0,
+        "mixture_max_abs": 0.0
+      },
+      "base_metrics": {
+        "vocal_sdr_db": 5.986329113143456,
+        "instrumental_sdr_db": 11.601170374315188,
+        "v_side_sdr_db": 2.55020804277311,
+        "i_side_sdr_db": 7.0080702444913126,
+        "abs_vocal_bleed_coeff": 0.23549651364509597,
+        "signed_vocal_bleed_coeff": 0.23549651364509597,
+        "vocal_active_frames": 174,
+        "instrumental_active_frames": 242,
+        "mixture_max_abs": 1.4901161193847656e-08
+      }
+    },
+    "ema": {
+      "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+      "chunks": 124,
+      "inference_seconds": 9.991554900014307,
+      "max_abs_parity_delta": 0.0,
+      "field_parity_deltas": {
+        "vocal_sdr_db": 0.0,
+        "instrumental_sdr_db": 0.0,
+        "v_side_sdr_db": 0.0,
+        "i_side_sdr_db": 0.0,
+        "abs_vocal_bleed_coeff": 0.0,
+        "signed_vocal_bleed_coeff": 0.0,
+        "mixture_max_abs": 0.0
+      },
+      "base_metrics": {
+        "vocal_sdr_db": 5.8839902481918305,
+        "instrumental_sdr_db": 11.326533648969427,
+        "v_side_sdr_db": 2.4250517441570882,
+        "i_side_sdr_db": 6.882914284428631,
+        "abs_vocal_bleed_coeff": 0.21835347905413724,
+        "signed_vocal_bleed_coeff": 0.21835347905413724,
+        "vocal_active_frames": 174,
+        "instrumental_active_frames": 242,
+        "mixture_max_abs": 1.4901161193847656e-08
+      }
+    }
+  },
+  "song0_extended_sanity": {
+    "raw": {
+      "vocal_si_sdr_db": 4.857135780134572,
+      "instrumental_si_sdr_db": 11.408426493598963,
+      "active_only_v_side_sdr_db": 2.8770983938655292,
+      "inactive_side_error_fraction": 0.0750080535477515,
+      "dead_zone_pos_0_to_0p05_fraction": 0.017241379310344827,
+      "overall_ipd_error": 0.22094747292914585
+    },
+    "ema": {
+      "vocal_si_sdr_db": 4.743085165235707,
+      "instrumental_si_sdr_db": 11.159850923665395,
+      "active_only_v_side_sdr_db": 2.7415129831560936,
+      "inactive_side_error_fraction": 0.07278230754443359,
+      "dead_zone_pos_0_to_0p05_fraction": 0.005747126436781609,
+      "overall_ipd_error": 0.22368623107548152
+    }
+  },
+  "mask_extraction_check": {
+    "reconstruction_max_abs_error": 0.0,
+    "mask_shape": [
+      1,
+      2,
+      1025,
+      401
+    ],
+    "leftover_forward_hooks": 0
+  },
+  "train_batch_probe_summary": {
+    "train_uuid": "014f3712-293b-42af-9f29-0ed1785be792",
+    "batch_size": 4,
+    "starts": [
+      3455474,
+      11139736,
+      6668029,
+      10892141
+    ],
+    "staging_temp_cleaned": 1,
+    "output_grad_l2": {
+      "complex_mse": 0.00593710406870611,
+      "logmag_l1": 0.01156591398763614,
+      "wave_l1": 0.018125062226030664,
+      "side_l1": 0.018125062226030664,
+      "leakage": 0.12744333593855348,
+      "exp10_total": 0.058201727941057935,
+      "asym_leak": 0.015623662840523118,
+      "inact_l2_45": 0.0018330628120907051,
+      "inact_l2_55": 0.00018278465148725313,
+      "inact_l2_80": 6.414738510792464e-05,
+      "reflect_mr_ms_logmag": 0.011406535921535869
+    },
+    "param_grad_l2": {
+      "complex_mse": 0.03361699359407921,
+      "logmag_l1": 0.01204386570542142,
+      "wave_l1": 0.04850936628823563,
+      "side_l1": 0.0474483586361187,
+      "leakage": 0.7801906545286528,
+      "exp10_total": 0.23344420046562853,
+      "asym_leak": 0.3381330021586438,
+      "inact_l2_45": 0.003812099651386536,
+      "inact_l2_55": 3.126603961445701e-05,
+      "inact_l2_80": 3.64812428928332e-05,
+      "reflect_mr_ms_logmag": 0.009039790923877543
+    },
+    "cirm_active_tf_bins": 1304464,
+    "cirm_oracle_cap2_vs_cap4_sdr_loss_db": 6.85005464432945,
+    "boundary_edge_to_interior_ratio": 1.5939788289028363
+  },
+  "measured_preflight_resources": {
+    "total_preflight_seconds": 52.5363988999743,
+    "song0_raw_inference_seconds": 9.930069099995308,
+    "song0_ema_inference_seconds": 9.991554900014307,
+    "single_train_song_stage_seconds": 4.46563559997594,
+    "single_batch_probe_seconds": 10.481533600017428,
+    "total_dev_frames": 129563303,
+    "total_dev_2s_chunks_per_pass": 1459,
+    "cuda_memory": {
+      "free_vram_gib": 6.181640625,
+      "total_vram_gib": 11.99951171875,
+      "peak_allocated_gib": 3.9387307167053223,
+      "peak_reserved_gib": 4.505859375,
+      "peak_allocated_mib": 4033.26025390625,
+      "peak_reserved_mib": 4614.0
+    },
+    "memory_guard_gib": 10.0,
+    "disk_free_gib": 215.36286163330078
+  },
+  "estimated_full_run_resources": {
+    "estimation_basis": "Timing scaled linearly from measured song-0 per-chunk inference time, single-song ZIP staging time, and single-batch gradient/audit probe time. Peak VRAM reflects single-song evaluation and uncheckpointed B=4 probe.",
+    "estimated_stage1_dev_5arms_seconds": 467.35389731913403,
+    "estimated_stage2_60song_staging_seconds": 267.9381359985564,
+    "estimated_stage2_16artist_train_eval_seconds": 233.67694865956702,
+    "estimated_stage3_48_gradient_probes_seconds": 503.11361280083656,
+    "estimated_total_seconds": 1472.082594778094,
+    "estimated_total_minutes": 24.534709912968236,
+    "estimated_peak_vram_reserved_gib": 4.505859375,
+    "estimated_peak_temp_disk_gib": 1.2
+  },
+  "untouched_verification": {
+    "verified_at_utc": "2026-11-27T20:18:53.891530+00:00",
+    "untouched_file_count": 36,
+    "all_match": 1
+  }
+}

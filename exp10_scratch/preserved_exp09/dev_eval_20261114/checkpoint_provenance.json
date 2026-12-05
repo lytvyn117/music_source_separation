@@ -1,0 +1,59 @@
+{
+  "exp09": {
+    "path": "C:\\Users\\pasha\\music_source_separation_exp09_scratch\\dev_eval_20261114\\exp09_step24000.pt",
+    "sha256": "f4b8888aa68720778c447b926e185a9114f37f3c8f73e44746eb94a8ad230f4d",
+    "index": 24000,
+    "signature": {
+      "version": 1,
+      "data": "f4a1a3bd8e7a81091ce571c0a7e1e07845dc1b10145b5af60e140f16c6edeadb",
+      "seed": 909,
+      "amp": true,
+      "weights": {
+        "complex_mse": 1.0,
+        "logmag_l1": 0.5,
+        "wave_l1": 2.0,
+        "side_l1": 0.25,
+        "leakage": 0.25
+      },
+      "lr": 0.0003,
+      "total": 24000,
+      "objective": "normalized_mse_bleed",
+      "checkpoint_blocks": true,
+      "group_chunk": 0,
+      "deterministic": true
+    },
+    "readonly": true
+  },
+  "baselines": {
+    "exp04": {
+      "path": "C:\\Users\\pasha\\music_source_separation\\models\\experiments\\exp04_asymmetric_leakage\\best.pt",
+      "sha256": "c2bddec2b084a4c022b269aa19c8460c6273dda91bf1cfe1256065edf3a8427f"
+    },
+    "exp08": {
+      "path": "C:\\Users\\pasha\\music_source_separation\\models\\experiments\\exp08_subband\\full_20261111_seed42\\best.pt",
+      "sha256": "195ec1db7ed67776be0397bcfccb312031207505ba6c5ce8a70f1633dfbb4ba3"
+    }
+  },
+  "baseline_code": {
+    "src/experiments/exp04_exp08_hybrid/inference.py": "3fab64d137cd5ebf8e0fdbe55207c1c8d2f99cfbc633e51ee2de1b334fd4a783",
+    "src/experiments/exp08_subband/train.py": "02c9e6c63f7f65e5e2605128fc1bec3c8dfd07a6ba07a30bc814b7ca1fbedff4",
+    "src/experiments/exp08_subband/inference.py": "4bdbf8d976272a40d9497c978f2219bb1bc49b5d46711e598a3e286e0fe436a1",
+    "src/experiments/exp08_subband/model.py": "73a212b958ba9462399d6c510ce9b100697f3c1dac56ab59cd7194ca9e7a4e50",
+    "src/experiments/exp07_phase_aware_residual/chunking.py": "dc8bdced74bbaad327d8f09bdbfb5b72ba11e0805c6ef4e884630364962ba8ff",
+    "src/inference/separate_track.py": "b94bbdfabbcaf8386744cac8afeac572bb69a64a991ee0c9633d3958f58da4ac",
+    "src/audio/stft.py": "2d9b617b1420a1e8481a7f6e5c7823145b1f3cb25defe25223864e42516eed45",
+    "src/audio/separation.py": "7234d6913a8e4e09a160e9a2870dc23e07d5ed6cd6096b741aeed4c499855566",
+    "src/models/unet.py": "04eb765e1d8f8d7598f630fd28c1bdd8118b410c2572df36e5bf5b5192fc0776",
+    "src/models/unet_v2.py": "dda274e8e4145201b565ce01c123c7ffc83e9ff24747d22b07b69df071cb1641",
+    "src/evaluation/metrics.py": "b5330f9d32566b0a45327300aa2a09454eac0f928fcbff27f3f1a4dceb043b8b",
+    "src/experiments/exp08_subband/evaluate.py": "694e3deb74bd20b8b3c1085e5ddef5ef1856317f2f2d1b78dcfc016364f4636f",
+    "config.py": "f5c411039524ed613f635a45e2379acee468286d65d43ebe67b0652cbf3c3d18"
+  },
+  "training_identity": "f4a1a3bd8e7a81091ce571c0a7e1e07845dc1b10145b5af60e140f16c6edeadb",
+  "inputs": {
+    "manifest.json": "dc1622a6df430158e766fbb82ae0c8c23caca85f8247c5a0dae08bf1cb61516b",
+    "split_external_final.json": "65203d5aec22506ab71d8ecd847d834dcec293c7516fecda6296fbcc68bdb4d4",
+    "training_eligibility.json": "b5bc4fe0af6b9aedcad20bec13bd0f658f397195c337babdbc7f6f77c2bc146d",
+    "training_shards.json": "361e61a9dfaab692d3a538b41cfff5a968657bf7a9dd41f4cd4e8301b96a66af"
+  }
+}

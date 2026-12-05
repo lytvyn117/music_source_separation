@@ -1,0 +1,97 @@
+{
+  "random_model_sha256": "7435ad43ee0c221947b359befcfdd50ed35ad5a5cd1f1484c75be86b5edda557",
+  "signature": {
+    "version": 1,
+    "data": "f4a1a3bd8e7a81091ce571c0a7e1e07845dc1b10145b5af60e140f16c6edeadb",
+    "seed": 909,
+    "amp": true,
+    "weights": {
+      "complex_mse": 1.0,
+      "logmag_l1": 0.5,
+      "wave_l1": 2.0,
+      "side_l1": 0.25,
+      "leakage": 0.25
+    },
+    "lr": 0.0003,
+    "total": 24000,
+    "objective": "normalized_mse_bleed",
+    "checkpoint_blocks": true,
+    "group_chunk": 0,
+    "deterministic": true
+  },
+  "resumed_checkpoint_step": 2,
+  "launcher_updates": [
+    {
+      "step": 1,
+      "seconds": 1.4662283998914063,
+      "shard": 2,
+      "crops": [
+        [
+          "8e2d0c5c-6764-4d74-a740-391d7931ffd7",
+          4374834
+        ],
+        [
+          "a0b9a4e4-51f5-4c98-a090-0317fb891056",
+          6391145
+        ],
+        [
+          "ea898682-08e7-4818-b516-8c0e10a4c20a",
+          7474870
+        ],
+        [
+          "6e50565e-8179-4913-af54-a2a7f0dcab2f",
+          6123988
+        ]
+      ],
+      "memory": {
+        "free_gib": 7.845703125,
+        "total_gib": 11.99951171875,
+        "peak_allocated_gib": 2.0024871826171875,
+        "peak_reserved_gib": 2.890625
+      },
+      "complex_mse": 0.1248556524515152,
+      "logmag_l1": 0.04090424254536629,
+      "wave_l1": 0.18671932816505432,
+      "side_l1": 0.07469217479228973,
+      "leakage": 0.9022748470306396,
+      "loss": 0.7629881855100393,
+      "gradient_l2": 0.17074258625507355
+    },
+    {
+      "step": 2,
+      "seconds": 2.3881718004122376,
+      "shard": 2,
+      "crops": [
+        [
+          "7dd515b0-e218-425d-b8bf-a75056237d6a",
+          1386615
+        ],
+        [
+          "0d528a19-cb0f-4421-b250-444f9343e51c",
+          3219909
+        ],
+        [
+          "ea898682-08e7-4818-b516-8c0e10a4c20a",
+          1583911
+        ],
+        [
+          "04204031-4f98-44ba-9c47-98c2f2e6b8fc",
+          1844896
+        ]
+      ],
+      "memory": {
+        "free_gib": 7.826171875,
+        "total_gib": 11.99951171875,
+        "peak_allocated_gib": 2.089423179626465,
+        "peak_reserved_gib": 2.91015625
+      },
+      "complex_mse": 0.4199649393558502,
+      "logmag_l1": 0.05836164578795433,
+      "wave_l1": 0.44121846556663513,
+      "side_l1": 0.07496277987957001,
+      "leakage": 0.8866297602653503,
+      "loss": 1.5719808284193277,
+      "gradient_l2": 0.4369385838508606
+    }
+  ]
+}

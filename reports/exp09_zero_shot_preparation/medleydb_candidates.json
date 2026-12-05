@@ -1,0 +1,261 @@
+{
+  "state": "metadata shortlist only; audio, eligibility, and panel assignment pending",
+  "dataset": "MedleyDB 2.0",
+  "zenodo_record": 1715175,
+  "license": "CC BY-NC-SA 4.0 for noncommercial research",
+  "unauthenticated_file_listing_http_status": 403,
+  "public_metadata_count": 74,
+  "artist_count": 16,
+  "normalized_metadata_overlap": {
+    "train": {
+      "reference_count": 85,
+      "artist_title_matches": []
+    },
+    "dev": {
+      "reference_count": 15,
+      "artist_title_matches": []
+    },
+    "test": {
+      "reference_count": 50,
+      "artist_title_matches": []
+    }
+  },
+  "tracks": [
+    {
+      "id": "BarefootSisters_RedJetta",
+      "artist": "Barefoot Sisters",
+      "title": "Red Jetta",
+      "genre": "Singer/Songwriter",
+      "origin": "Dolan Studio",
+      "metadata_git_blob_sha1": "601d7914bfee38575f1eda0e70dda4cf995ef2eb",
+      "vocal_stems": [
+        "S01"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "CassandraJenkins_PerfectDay",
+      "artist": "Cassandra Jenkins",
+      "title": "Perfect Day",
+      "genre": "Pop",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "6e04239a178bbd67005cc2e85581b806b15008cb",
+      "vocal_stems": [
+        "S07"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "CatMartino_IPromise",
+      "artist": "Cat Martino",
+      "title": "I Promise",
+      "genre": "Electronic/Fusion",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "3b10403a7fd74c95524da9a3818353f4751f959a",
+      "vocal_stems": [
+        "S06",
+        "S08",
+        "S11",
+        "S12"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "Cayetana_MissThing",
+      "artist": "Cayetana",
+      "title": "Miss Thing",
+      "genre": "Rock",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "cde0e495064dc610b1a6c0df3aefba3c67e11377",
+      "vocal_stems": [
+        "S05",
+        "S07"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "DeadMilkmen_PrisonersCinema",
+      "artist": "Dead Milkmen",
+      "title": "Prisoners Cinema",
+      "genre": "Rock",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "261dbcb0a902ba19d96baf840e8fadf1633d3dc5",
+      "vocal_stems": [
+        "S12",
+        "S15"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "FilthyBird_IdLikeToKnow",
+      "artist": "Filthy Bird",
+      "title": "Id Like To Know",
+      "genre": "Rock",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "a21e39f8321e5e66797849a2040a4e3765f3c2fc",
+      "vocal_stems": [
+        "S02",
+        "S09"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "FruitCathedral_KeepMeRunnin",
+      "artist": "Fruit Cathedral",
+      "title": "Keep Me Runnin",
+      "genre": "Singer/Songwriter",
+      "origin": "Dolan Studio",
+      "metadata_git_blob_sha1": "6b4db4b50728e19acdb8e4c1dc88fb035502b98a",
+      "vocal_stems": [
+        "S04"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "LittleTybee_TheAlchemist",
+      "artist": "Little Tybee",
+      "title": "The Alchemist",
+      "genre": "Rock",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "db05f15fafde4cce9d0477993aadcd5f60876537",
+      "vocal_stems": [
+        "S07"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "MidnightBlue_HuntingSeason",
+      "artist": "Midnight Blue",
+      "title": "Hunting Season",
+      "genre": "Rock",
+      "origin": "Dolan Studio",
+      "metadata_git_blob_sha1": "70a87f1cf22857a532ed076b0b70340ac4727711",
+      "vocal_stems": [
+        "S01",
+        "S02"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "MidnightBlue_StarsAreScreaming",
+      "artist": "Midnight Blue",
+      "title": "Stars Are Screaming",
+      "genre": "Rock",
+      "origin": "Dolan Studio",
+      "metadata_git_blob_sha1": "25b220cbfd4655a28e98eda21e5a82b1dacaa62c",
+      "vocal_stems": [
+        "S06",
+        "S07"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "MutualBenefit_NotForNothing",
+      "artist": "Mutual Benefit",
+      "title": "Not For Nothing",
+      "genre": "Singer/Songwriter",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "35897560a58d98ba9145449f2b4c6dfa59732d1e",
+      "vocal_stems": [
+        "S01",
+        "S06"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "PatternIsMovement_SaveMe",
+      "artist": "Pattern Is Movement",
+      "title": "Save Me",
+      "genre": "Electronic/Fusion",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "55a9f8b7be498de1901828fc724bfdd0adee6d8b",
+      "vocal_stems": [
+        "S04",
+        "S07"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "PeterMatthewBauer_YouAlwaysLookForSomeoneLost",
+      "artist": "Peter Matthew Bauer",
+      "title": "You Always Look For Someone Lost",
+      "genre": "Singer/Songwriter",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "399e094ce2aeef9bd8f13171c3e71493dcddb99d",
+      "vocal_stems": [
+        "S05"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "TheKitchenettes_Alive",
+      "artist": "The Kitchenettes",
+      "title": "Alive",
+      "genre": "Pop",
+      "origin": "Dolan Studio",
+      "metadata_git_blob_sha1": "bc40eddbe14649a6a9f34bc19d358976d8b9a33f",
+      "vocal_stems": [
+        "S01",
+        "S08"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "TheTonTons_Lush",
+      "artist": "The Ton Tons",
+      "title": "Lush",
+      "genre": "Rock",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "39821ac92398eba9db33aaed35b2cb2427841c02",
+      "vocal_stems": [
+        "S01",
+        "S10"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "Torres_NewSkin",
+      "artist": "Torres",
+      "title": "New Skin",
+      "genre": "Rock",
+      "origin": "Weathervane Music",
+      "metadata_git_blob_sha1": "5bc52557a3508a7de3110eae99e8328b17370e08",
+      "vocal_stems": [
+        "S02",
+        "S03",
+        "S05",
+        "S10"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    },
+    {
+      "id": "TrevorAndTheSoundwaves_AloneAndSad",
+      "artist": "Trevor and the Soundwaves",
+      "title": "Alone and Sad",
+      "genre": "Rock",
+      "origin": "Dolan Studio",
+      "metadata_git_blob_sha1": "e6957be5afc4b8d264691b95a7b3f7bcf3fd361a",
+      "vocal_stems": [
+        "S01"
+      ],
+      "panel": null,
+      "audio_sha256": null
+    }
+  ]
+}

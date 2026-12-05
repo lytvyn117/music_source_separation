@@ -1,0 +1,26 @@
+{
+  "track_name": "Lushlife - Toynbee Suite.stem",
+  "category": "challenging_overlap",
+  "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\challenging_overlap__Lushlife_-_Toynbee_Suite.stem",
+  "start_seconds": 180.0,
+  "duration_seconds": 20.0,
+  "vocal_rms": 0.05706694830142553,
+  "instrumental_rms": 0.15938117614369665,
+  "overlap_score": 0.09536979259289984,
+  "full_track_exp05_minus_exp04": {
+    "vocals_median_sdr_db": 0.05101525118002126,
+    "inst_median_sdr_db": -0.7650739001757714,
+    "vocals_median_si_sdr_db": 0.09577937661390301,
+    "vocal_to_inst_bleed_coeff": 4.3365992120458774e-05,
+    "vocal_to_inst_bleed_energy_pct": 0.002979631318938303
+  },
+  "files": [
+    "mixture.wav",
+    "ground_truth_vocals.wav",
+    "ground_truth_instrumental.wav",
+    "exp04_vocals.wav",
+    "exp04_instrumental.wav",
+    "exp05_vocals.wav",
+    "exp05_instrumental.wav"
+  ]
+}

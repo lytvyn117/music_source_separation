@@ -1,0 +1,172 @@
+{
+  "description": "Matched, unnormalized 20-second excerpts for Exp04 vs Exp05",
+  "sample_rate": 44100,
+  "duration_seconds": 20.0,
+  "gain_or_normalization": "none; source and predictions written at native floating-point gain",
+  "inference": {
+    "segment_length_seconds": 6.0,
+    "overlap_ratio": 0.5,
+    "batch_size": 8
+  },
+  "exp04_checkpoint": "C:\\Users\\pasha\\music_source_separation\\models\\experiments\\exp04_asymmetric_leakage\\best.pt",
+  "exp05_checkpoint": "C:\\Users\\pasha\\music_source_separation\\models\\experiments\\exp05_stronger_leakage\\best_eval.pt",
+  "selection": "Per-track role from full-track metric deltas; within-track window maximizes geometric mean of vocal and instrumental RMS on a 5 s grid.",
+  "tracks": [
+    {
+      "track_name": "Traffic Experiment - Once More (With Feeling).stem",
+      "category": "improvement",
+      "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\improvement__Traffic_Experiment_-_Once_More_With_Feeling_.stem",
+      "start_seconds": 70.0,
+      "duration_seconds": 20.0,
+      "vocal_rms": 0.0649390503993702,
+      "instrumental_rms": 0.12105875261453002,
+      "overlap_score": 0.0886647643504445,
+      "full_track_exp05_minus_exp04": {
+        "vocals_median_sdr_db": 0.11103897519096151,
+        "inst_median_sdr_db": 0.1134914368811728,
+        "vocals_median_si_sdr_db": 0.18449353163275584,
+        "vocal_to_inst_bleed_coeff": -0.002777785260469179,
+        "vocal_to_inst_bleed_energy_pct": -0.23814281357531186
+      },
+      "files": [
+        "mixture.wav",
+        "ground_truth_vocals.wav",
+        "ground_truth_instrumental.wav",
+        "exp04_vocals.wav",
+        "exp04_instrumental.wav",
+        "exp05_vocals.wav",
+        "exp05_instrumental.wav"
+      ]
+    },
+    {
+      "track_name": "Spike Mullings - Mike_s Sulking.stem",
+      "category": "improvement",
+      "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\improvement__Spike_Mullings_-_Mike_s_Sulking.stem",
+      "start_seconds": 105.0,
+      "duration_seconds": 20.0,
+      "vocal_rms": 0.08935631856468378,
+      "instrumental_rms": 0.1394787169340315,
+      "overlap_score": 0.11163917172458183,
+      "full_track_exp05_minus_exp04": {
+        "vocals_median_sdr_db": 0.08378229619626776,
+        "inst_median_sdr_db": 0.12621416759826154,
+        "vocals_median_si_sdr_db": -0.04544982070994763,
+        "vocal_to_inst_bleed_coeff": -0.003535413096426382,
+        "vocal_to_inst_bleed_energy_pct": -0.17651215025514944
+      },
+      "files": [
+        "mixture.wav",
+        "ground_truth_vocals.wav",
+        "ground_truth_instrumental.wav",
+        "exp04_vocals.wav",
+        "exp04_instrumental.wav",
+        "exp05_vocals.wav",
+        "exp05_instrumental.wav"
+      ]
+    },
+    {
+      "track_name": "Patrick Talbot - Set Me Free.stem",
+      "category": "regression",
+      "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\regression__Patrick_Talbot_-_Set_Me_Free.stem",
+      "start_seconds": 170.0,
+      "duration_seconds": 20.0,
+      "vocal_rms": 0.10711870493173409,
+      "instrumental_rms": 0.08486366293964198,
+      "overlap_score": 0.09534403845997738,
+      "full_track_exp05_minus_exp04": {
+        "vocals_median_sdr_db": -0.3502229165201518,
+        "inst_median_sdr_db": -0.0245158353062358,
+        "vocals_median_si_sdr_db": -0.4632343240394379,
+        "vocal_to_inst_bleed_coeff": 0.017523200045210574,
+        "vocal_to_inst_bleed_energy_pct": 0.7804410124832541
+      },
+      "files": [
+        "mixture.wav",
+        "ground_truth_vocals.wav",
+        "ground_truth_instrumental.wav",
+        "exp04_vocals.wav",
+        "exp04_instrumental.wav",
+        "exp05_vocals.wav",
+        "exp05_instrumental.wav"
+      ]
+    },
+    {
+      "track_name": "Music Delta - Beatles.stem",
+      "category": "regression",
+      "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\regression__Music_Delta_-_Beatles.stem",
+      "start_seconds": 15.0,
+      "duration_seconds": 20.0,
+      "vocal_rms": 0.10020180021741008,
+      "instrumental_rms": 0.15290419356238422,
+      "overlap_score": 0.12377913982469835,
+      "full_track_exp05_minus_exp04": {
+        "vocals_median_sdr_db": -0.2597560491763975,
+        "inst_median_sdr_db": -0.05778242093314745,
+        "vocals_median_si_sdr_db": -0.644039101444351,
+        "vocal_to_inst_bleed_coeff": 0.010527322088639851,
+        "vocal_to_inst_bleed_energy_pct": 0.3471881487187143
+      },
+      "files": [
+        "mixture.wav",
+        "ground_truth_vocals.wav",
+        "ground_truth_instrumental.wav",
+        "exp04_vocals.wav",
+        "exp04_instrumental.wav",
+        "exp05_vocals.wav",
+        "exp05_instrumental.wav"
+      ]
+    },
+    {
+      "track_name": "Lushlife - Toynbee Suite.stem",
+      "category": "challenging_overlap",
+      "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\challenging_overlap__Lushlife_-_Toynbee_Suite.stem",
+      "start_seconds": 180.0,
+      "duration_seconds": 20.0,
+      "vocal_rms": 0.05706694830142553,
+      "instrumental_rms": 0.15938117614369665,
+      "overlap_score": 0.09536979259289984,
+      "full_track_exp05_minus_exp04": {
+        "vocals_median_sdr_db": 0.05101525118002126,
+        "inst_median_sdr_db": -0.7650739001757714,
+        "vocals_median_si_sdr_db": 0.09577937661390301,
+        "vocal_to_inst_bleed_coeff": 4.3365992120458774e-05,
+        "vocal_to_inst_bleed_energy_pct": 0.002979631318938303
+      },
+      "files": [
+        "mixture.wav",
+        "ground_truth_vocals.wav",
+        "ground_truth_instrumental.wav",
+        "exp04_vocals.wav",
+        "exp04_instrumental.wav",
+        "exp05_vocals.wav",
+        "exp05_instrumental.wav"
+      ]
+    },
+    {
+      "track_name": "Port St Willow - Stay Even.stem",
+      "category": "challenging_overlap",
+      "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\challenging_overlap__Port_St_Willow_-_Stay_Even.stem",
+      "start_seconds": 135.0,
+      "duration_seconds": 20.0,
+      "vocal_rms": 0.07077978365403301,
+      "instrumental_rms": 0.11700486803427514,
+      "overlap_score": 0.09100318261431671,
+      "full_track_exp05_minus_exp04": {
+        "vocals_median_sdr_db": -0.07513108671949542,
+        "inst_median_sdr_db": -0.4026142039538225,
+        "vocals_median_si_sdr_db": 0.009387762874806693,
+        "vocal_to_inst_bleed_coeff": -0.0037155849697895482,
+        "vocal_to_inst_bleed_energy_pct": -0.1739297646373652
+      },
+      "files": [
+        "mixture.wav",
+        "ground_truth_vocals.wav",
+        "ground_truth_instrumental.wav",
+        "exp04_vocals.wav",
+        "exp04_instrumental.wav",
+        "exp05_vocals.wav",
+        "exp05_instrumental.wav"
+      ]
+    }
+  ]
+}

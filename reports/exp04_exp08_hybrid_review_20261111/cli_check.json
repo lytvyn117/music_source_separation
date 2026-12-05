@@ -1,0 +1,12 @@
+{
+  "track": "Music Delta - Rock.stem",
+  "sample_rate": 44100,
+  "channels": 2,
+  "samples": 568493,
+  "subtype": "FLOAT",
+  "saved_excerpt_peak_difference": {
+    "vocals": 0.0,
+    "instrumental": 0.0
+  },
+  "mixture_residual_peak": 5.960464477539063e-08
+}

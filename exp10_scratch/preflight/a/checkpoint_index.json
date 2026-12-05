@@ -1,0 +1,10 @@
+{
+  "latest": {
+    "step": 12,
+    "identity": "c80ee26f682474d5c195f3fc19e4ef8477d7bb2bade2d89522d462fe36668076",
+    "bytes": 187203801,
+    "sha256": "295c1dc5ddd1160dedd86bb7fd216847278f44ac83423e724154b6a9aeb53c66",
+    "file": "checkpoints/step_000012/state.pt"
+  },
+  "best": null
+}

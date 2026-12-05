@@ -1,0 +1,20 @@
+{
+  "latest": {
+    "step": 6000,
+    "identity": "3be8c4cd03d7621688df2f30fefda474ddcfe3124a4db320651e98667fc902f8",
+    "bytes": 187230233,
+    "sha256": "2ac586570da42cc226df9c0e8eb208f3a0566a0f52ab781f764d6e8fafec2495",
+    "file": "checkpoints/step_006000/state.pt"
+  },
+  "qualification_status": "no_candidate_qualified",
+  "best_overall": {
+    "step": 6000,
+    "identity": "3be8c4cd03d7621688df2f30fefda474ddcfe3124a4db320651e98667fc902f8",
+    "bytes": 187230233,
+    "sha256": "2ac586570da42cc226df9c0e8eb208f3a0566a0f52ab781f764d6e8fafec2495",
+    "file": "checkpoints/step_006000/state.pt",
+    "weights": "ema",
+    "vocal_sdr_db": 6.117641854491365
+  },
+  "best_qualified": null
+}

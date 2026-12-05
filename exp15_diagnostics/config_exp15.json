@@ -1,0 +1,23 @@
+{
+  "expected_checkpoint_sha256": "bcad32866b37f98a19e1add45ae28c59f2740f88870fb0e6cad9a5fa021f1bef",
+  "expected_raw_tensor_sha256": "91174de2ea346d53a0c44eee787d9d7eed7b7e2351662de75564680e74737c15",
+  "expected_run_identity": "6a808d7c04d8cfd66027048ab62ef0b847c47e503bcc0444ef3e02ae79a565d7",
+  "expected_initial_model_sha256": "7435ad43ee0c221947b359befcfdd50ed35ad5a5cd1f1484c75be86b5edda557",
+  "parity_atol": 1e-6,
+  "memory_guard_gib": 10.0,
+  "seed": 909,
+  "checkpoint_step": 24000,
+  "hop_seconds": 2,
+  "batch_size": 4,
+  "train_panel_artists": 16,
+  "gradient_batches_per_stratum": 8,
+  "scale_factors": [0.25, 0.5, 1.0, 2.0, 4.0],
+  "mr_stft_resolutions": [512, 1024, 2048, 4096],
+  "blend_alpha": 0.5,
+  "inactive_thresholds_dbfs": [-45.0, -55.0, -80.0],
+  "moisesdb_archive_candidates": [
+    "C:/Users/pasha/Downloads/moisesdb.zip",
+    "D:/moisesdb.zip"
+  ],
+  "expected_archive_bytes": 88822120667
+}

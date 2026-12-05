@@ -1,0 +1,52 @@
+{
+  "scope": "synthetic compatibility only",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "flash_compiled": false,
+  "native_flash_error": "No available kernel. Aborting execution.",
+  "working_backend": "EFFICIENT_ATTENTION",
+  "precision": "FP32",
+  "chunk_samples": 176400,
+  "overlap_samples": 88200,
+  "batch_size": 1,
+  "parameters": 12126676,
+  "trainable_parameters": 12126652,
+  "frequency_bands": 62,
+  "weight_sha256": "e7a705d67408f177e470b390802bd38dab9936335096ffc73eb517665e3da3ae",
+  "config_sha256": "29e7e5f5d4b191846edd61a0a962e7414483809f92702a777e18ae7f828bf9c5",
+  "wheel_sha256": {
+    "beartype-0.22.9-py3-none-any.whl": "d16c9bbc61ea14637596c5f6fbff2ee99cbe3573e46a716401734ef50c3060c2",
+    "einops-0.8.1-py3-none-any.whl": "919387eb55330f5757c6bea9165c5ff5cfe63a642682ea788a6d472576d81737",
+    "hyper_connections-0.4.11-py3-none-any.whl": "92a8d24340ef6dbf2a356b1f2e74ebb877d680aa96afc6f9f1cff636ab2e55f0",
+    "rotary_embedding_torch-0.8.9-py3-none-any.whl": "700e8de9dfbefba5f9117a66652a2520648dcc60136895f0068b6a85347cab02",
+    "torch_einops_utils-0.0.20-py3-none-any.whl": "babb960422982fe95b64a4c71f5e97c4bdb0f352da0fae03ebb974d6b860fb4d"
+  },
+  "synthetic_cases": {
+    "silence": {
+      "samples": 4410,
+      "first_timed_seconds": 0.04919629963114858,
+      "peak": 0.0,
+      "peak_additivity_residual": 0.0,
+      "exact_repeat": true
+    },
+    "short": {
+      "samples": 44101,
+      "first_timed_seconds": 0.04844170017167926,
+      "peak": 0.271989643573761,
+      "peak_additivity_residual": 2.9802322387695312e-08,
+      "exact_repeat": true
+    },
+    "irregular_tail": {
+      "samples": 220517,
+      "first_timed_seconds": 0.14026380004361272,
+      "peak": 0.2723976671695709,
+      "peak_additivity_residual": 1.4901161193847656e-08,
+      "exact_repeat": true
+    }
+  },
+  "direct_upstream_vocal_parity": "exact",
+  "math_backend_max_abs_delta": 1.4901161193847656e-07,
+  "selected_backend_peak_allocated_bytes": 467352064,
+  "selected_backend_peak_reserved_bytes": 614465536
+}

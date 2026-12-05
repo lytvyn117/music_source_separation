@@ -1,0 +1,94 @@
+{
+  "generated_utc": "2026-12-03T16:08:31.544644+00:00",
+  "train_cache_dir": "D:\\music_source_separation_cache\\exp21_train_cache",
+  "train_cache_readonly": true,
+  "train_cache_songs": 258,
+  "train_cache_artists": 96,
+  "train_cache_hours": 16.412862370874276,
+  "train_cache_bytes": 41691329504,
+  "sampling_weight_shares": {
+    "total_songs": 258,
+    "vocal_active_songs": 258,
+    "zero_vocal_songs": 0,
+    "all_song_sampler": {
+      "by_source": {
+        "moisesdb_inst_bleed": 0.1736731838575627,
+        "moisesdb_silent_tail": 0.050379116009768674,
+        "moisesdb_strict": 0.20784562367701692,
+        "musdb18hq_train": 0.5681020764556522
+      },
+      "by_family": {
+        "moisesdb": 0.4318979235443481,
+        "musdb18hq": 0.5681020764556522
+      }
+    },
+    "vocal_donor_sampler": {
+      "by_source": {
+        "moisesdb_inst_bleed": 0.1736731838575627,
+        "moisesdb_silent_tail": 0.050379116009768674,
+        "moisesdb_strict": 0.20784562367701692,
+        "musdb18hq_train": 0.5681020764556522
+      },
+      "by_family": {
+        "moisesdb": 0.4318979235443481,
+        "musdb18hq": 0.5681020764556522
+      }
+    }
+  },
+  "development_cache_count": 16,
+  "song0_uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+  "song0_mixture_residual": 7.450580596923828e-09,
+  "smoke": {
+    "initial_model_sha256": "aae29706efc0ea7d6adc7eec941b920571fab048b2ae0656302e585316200402",
+    "model_parameters": 31716740,
+    "smoke_songs": [
+      "0d528a19-cb0f-4421-b250-444f9343e51c",
+      "1e957e76-d7a2-4b84-bc4a-afa87979ff57",
+      "9ce23a79-20eb-431a-80d2-eda3260ef503",
+      "musdb18hq_a_classic_education_nightowl_a4b17b33",
+      "musdb18hq_smoke_zero_vocal_00000000"
+    ],
+    "probe_64_draws": {
+      "pure_inst_count": 8,
+      "paired_count": 127,
+      "cross_mix_count": 121,
+      "musdb_count": 121,
+      "vocal_active_count": 220,
+      "eq_aug_count": 71,
+      "sat_aug_count": 46,
+      "max_linearity_err": 0.0,
+      "max_mixture_peak": 0.989998996257782
+    },
+    "step_times_s": [
+      1.9012726000510156,
+      1.1194099999265745,
+      1.1047204000642523,
+      1.10718289995566
+    ],
+    "mean_warm_step_s": 1.110437766648829,
+    "losses": [
+      1.388965343683958,
+      1.6506169494241476,
+      1.5237208146601915,
+      1.6350811757147312
+    ],
+    "grad_norms": [
+      0.39835599064826965,
+      0.5410873293876648,
+      0.616992175579071,
+      0.5315490961074829
+    ],
+    "lrs_applied": [
+      1.8e-05,
+      1.8162e-05,
+      1.8324e-05,
+      1.8486e-05
+    ],
+    "peak_allocated_gib": 3.650477409362793,
+    "peak_reserved_gib": 4.294921875,
+    "resume_parity_sha256": "368f91fa2484c0b8cc12afb61f380952749e23ecb0aaf3ff7c81c111d4ebee85",
+    "resume_ema_parity_sha256": "3651aed8e61d3ec29cd66afe8b3157e3096de314e99afb6dca40ac942f471e33",
+    "estimated_6k_train_hours": 1.8507296110813816,
+    "estimated_36k_train_hours": 11.10437766648829
+  }
+}

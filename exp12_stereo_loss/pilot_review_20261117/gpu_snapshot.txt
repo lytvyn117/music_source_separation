@@ -1,0 +1,33 @@
+Tue Nov 17 10:13:12 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 591.86                 Driver Version: 591.86         CUDA Version: 13.1     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 Ti   WDDM  |   00000000:06:00.0  On |                  N/A |
+|  0%   41C    P8             35W /  370W |    1288MiB /  12288MiB |     12%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A             616    C+G   ...5n1h2txyewy\TextInputHost.exe      N/A      |
+|    0   N/A  N/A            8128    C+G   ...\codex-computer-use-swift.exe      N/A      |
+|    0   N/A  N/A           10252    C+G   ...8bbwe\PhoneExperienceHost.exe      N/A      |
+|    0   N/A  N/A           12936    C+G   C:\Windows\explorer.exe               N/A      |
+|    0   N/A  N/A           20048    C+G   ...indows\System32\ShellHost.exe      N/A      |
+|    0   N/A  N/A           23824    C+G   ...Telegram Desktop\Telegram.exe      N/A      |
+|    0   N/A  N/A           24644    C+G   ..._cw5n1h2txyewy\SearchHost.exe      N/A      |
+|    0   N/A  N/A           25352    C+G   ...Chrome\Application\chrome.exe      N/A      |
+|    0   N/A  N/A           26204    C+G   ...y\StartMenuExperienceHost.exe      N/A      |
+|    0   N/A  N/A           28392    C+G   ...App_cw5n1h2txyewy\LockApp.exe      N/A      |
+|    0   N/A  N/A           34144    C+G   ...m Files (x86)\Steam\steam.exe      N/A      |
+|    0   N/A  N/A           34980    C+G   ...ntrolPanel\SystemSettings.exe      N/A      |
+|    0   N/A  N/A           36308    C+G   ...em_tray\lghub_system_tray.exe      N/A      |
+|    0   N/A  N/A           36664    C+G   ...xyewy\ShellExperienceHost.exe      N/A      |
++-----------------------------------------------------------------------------------------+

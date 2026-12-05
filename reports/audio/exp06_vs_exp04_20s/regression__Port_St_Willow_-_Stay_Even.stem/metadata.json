@@ -1,0 +1,33 @@
+{
+  "track_name": "Port St Willow - Stay Even.stem",
+  "category": "regression",
+  "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp06_vs_exp04_20s\\regression__Port_St_Willow_-_Stay_Even.stem",
+  "start_seconds": 135.0,
+  "duration_seconds": 20.0,
+  "vocal_rms": 0.07077978365403301,
+  "instrumental_rms": 0.11700486803427514,
+  "overlap_selection_score": 0.09100318261431671,
+  "full_track_exp06_minus_exp04": {
+    "vocals_median_sdr_db": -0.41048565548628346,
+    "inst_median_sdr_db": 0.2760201740534036,
+    "vocals_median_si_sdr_db": -0.26792355433187864,
+    "vocal_to_inst_bleed_coeff": 0.018384385510378215,
+    "vocal_to_inst_bleed_energy_pct": 0.9012185160953212
+  },
+  "exp06_sigmoid_diagnostics": {
+    "mask_sum_energy_weighted_mean": 1.0428222985625317,
+    "mask_overlap_excess_energy_weighted": 0.042904756888151284,
+    "sum_output_gain_db": 0.36904550298347494,
+    "mixture_reconstruction_sdr_db": 23.745504338868216,
+    "mixture_reconstruction_nrmse_pct": 6.497178268900379
+  },
+  "files": [
+    "mixture.wav",
+    "ground_truth_vocals.wav",
+    "ground_truth_instrumental.wav",
+    "exp04_vocals.wav",
+    "exp04_instrumental.wav",
+    "exp06_vocals.wav",
+    "exp06_instrumental.wav"
+  ]
+}

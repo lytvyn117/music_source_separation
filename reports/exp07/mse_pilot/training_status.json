@@ -1,0 +1,15 @@
+{
+  "reason": "safety_stop",
+  "message": "PilotSafetyStop: active_amplification_change_db 3.3730 exceeds 3 dB",
+  "last_stage": {
+    "epoch": 1,
+    "batch": 368,
+    "phase": "training"
+  },
+  "elapsed_seconds": 114.57115529989824,
+  "latest_completed_epoch": 0,
+  "best_epoch": 0,
+  "peak_allocated_gib": 5.675886154174805,
+  "peak_reserved_gib": 6.228515625,
+  "protected_checkpoints_unchanged": true
+}

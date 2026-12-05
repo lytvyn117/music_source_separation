@@ -1,0 +1,24 @@
+[exp03_low_lr_finetune] Initial free disk space: 80.15 GB (safety threshold: 15.0 GB)
+[exp03_low_lr_finetune] Warm-started model weights from: models\experiments\exp02_finetune_stage2\best.pt
+[exp03_low_lr_finetune] Initial Val | Baseline L1: 0.249311 | Composite: 0.683173 | LogL1: 0.101828 | WavL1: 0.036752
+[exp03_low_lr_finetune] Epoch  1/40 (65.2s) | lr=5.00e-05 | TrainComp=0.6715 | ValComp=0.7008 | ValBaseL1=0.2570 | VRAM= 5385MB
+[exp03_low_lr_finetune] Epoch  2/40 (60.4s) | lr=4.99e-05 | TrainComp=0.6573 | ValComp=0.7002 | ValBaseL1=0.2562 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch  3/40 (60.5s) | lr=4.97e-05 | TrainComp=0.6600 | ValComp=0.6938 | ValBaseL1=0.2544 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch  4/40 (60.5s) | lr=4.94e-05 | TrainComp=0.6578 | ValComp=0.6908 | ValBaseL1=0.2522 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch  5/40 (60.5s) | lr=4.89e-05 | TrainComp=0.6625 | ValComp=0.6957 | ValBaseL1=0.2550 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch  6/40 (60.5s) | lr=4.83e-05 | TrainComp=0.6515 | ValComp=0.6958 | ValBaseL1=0.2551 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch  7/40 (60.5s) | lr=4.75e-05 | TrainComp=0.6584 | ValComp=0.6919 | ValBaseL1=0.2543 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch  8/40 (60.5s) | lr=4.67e-05 | TrainComp=0.6622 | ValComp=0.6914 | ValBaseL1=0.2525 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch  9/40 (60.6s) | lr=4.57e-05 | TrainComp=0.6590 | ValComp=0.7030 | ValBaseL1=0.2583 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 10/40 (60.5s) | lr=4.46e-05 | TrainComp=0.6516 | ValComp=0.6828 | ValBaseL1=0.2495 | VRAM= 5387MB *BEST*
+[exp03_low_lr_finetune] Epoch 11/40 (60.5s) | lr=4.34e-05 | TrainComp=0.6573 | ValComp=0.6948 | ValBaseL1=0.2549 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 12/40 (60.6s) | lr=4.21e-05 | TrainComp=0.6643 | ValComp=0.6983 | ValBaseL1=0.2564 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 13/40 (60.5s) | lr=4.07e-05 | TrainComp=0.6401 | ValComp=0.6922 | ValBaseL1=0.2540 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 14/40 (60.5s) | lr=3.93e-05 | TrainComp=0.6496 | ValComp=0.6942 | ValBaseL1=0.2544 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 15/40 (60.5s) | lr=3.77e-05 | TrainComp=0.6519 | ValComp=0.6931 | ValBaseL1=0.2540 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 16/40 (60.5s) | lr=3.61e-05 | TrainComp=0.6578 | ValComp=0.6953 | ValBaseL1=0.2544 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 17/40 (60.5s) | lr=3.45e-05 | TrainComp=0.6607 | ValComp=0.6985 | ValBaseL1=0.2565 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 18/40 (60.5s) | lr=3.28e-05 | TrainComp=0.6385 | ValComp=0.6907 | ValBaseL1=0.2535 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 19/40 (60.5s) | lr=3.10e-05 | TrainComp=0.6583 | ValComp=0.6890 | ValBaseL1=0.2528 | VRAM= 5387MB
+[exp03_low_lr_finetune] Epoch 20/40 (60.6s) | lr=2.93e-05 | TrainComp=0.6430 | ValComp=0.6912 | ValBaseL1=0.2534 | VRAM= 5387MB
+[exp03_low_lr_finetune] Early stopping triggered: validation loss did not improve for 10 epochs.

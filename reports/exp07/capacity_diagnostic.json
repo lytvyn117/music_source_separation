@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "seed": 42,
+    "steps": 200,
+    "weights": {
+      "complex": 1.0,
+      "waveform_l1": 0.2949872126844929,
+      "mr_stft": 0.031111559323815662,
+      "leakage": 0.0036724373469607455
+    },
+    "torch": "2.7.1+cu128",
+    "gpu": "NVIDIA GeForce RTX 3080 Ti",
+    "cuda_deterministic_algorithms": false,
+    "preflight_checkpoint_hashes_match": true,
+    "segment": {
+      "track": "C:\\Users\\pasha\\music_source_separation\\data\\processed\\train\\Johnny Lokke - Whisper To A Scream.stem",
+      "start_sample": 4630500,
+      "vocal_rms": 0.08419393002986908
+    },
+    "samples": 264600,
+    "batch_size": 1,
+    "scheduler": "none",
+    "augment": false,
+    "gradient_clip": 1.0,
+    "optimizer": "AdamW",
+    "lr": 0.0003,
+    "head_bf16": true,
+    "loss": "normalized complex L2"
+  },
+  "measurements": {
+    "initial_frozen_features": {
+      "shared_existing_readout": {
+        "relative_residual_rmse": 0.9957099388180661,
+        "vocal_sdr_gain_db": 0.0586085319519043
+      },
+      "frequency_grouped_offline_control": {
+        "relative_residual_rmse": 0.9862091995627639,
+        "vocal_sdr_gain_db": 0.18166637420654297
+      }
+    },
+    "after_training_frozen_features": {
+      "shared_existing_readout": {
+        "relative_residual_rmse": 0.9395183550414677,
+        "vocal_sdr_gain_db": 0.7076606750488281
+      },
+      "frequency_grouped_offline_control": {
+        "relative_residual_rmse": 0.9314062606008263,
+        "vocal_sdr_gain_db": 0.7997245788574219
+      }
+    },
+    "trace": [
+      {
+        "step": 0,
+        "complex_l2": 0.02178812026977539,
+        "relative_residual_rmse": 1.0,
+        "vocal_sdr_db": 7.8161468505859375
+      },
+      {
+        "step": 25,
+        "complex_l2": 0.021398404613137245,
+        "relative_residual_rmse": 0.9907919242824438,
+        "vocal_sdr_db": 7.923824787139893
+      },
+      {
+        "step": 50,
+        "complex_l2": 0.021133242174983025,
+        "relative_residual_rmse": 0.9844425771441833,
+        "vocal_sdr_db": 7.989814758300781
+      },
+      {
+        "step": 100,
+        "complex_l2": 0.020625656470656395,
+        "relative_residual_rmse": 0.9726544121550216,
+        "vocal_sdr_db": 8.11833381652832
+      },
+      {
+        "step": 200,
+        "complex_l2": 0.019188661128282547,
+        "relative_residual_rmse": 0.9396515852269991,
+        "vocal_sdr_db": 8.510189056396484
+      }
+    ]
+  },
+  "protected_checkpoints_unchanged": true
+}

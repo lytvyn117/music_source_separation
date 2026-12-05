@@ -1,0 +1,105 @@
+{
+  "experiment": "exp17_calibrated_loss",
+  "seed": 909,
+  "expected_initial_model_sha256": "7435ad43ee0c221947b359befcfdd50ed35ad5a5cd1f1484c75be86b5edda557",
+  "expected_model_parameters": 11662596,
+  "expected_roster_sha256": "ec972e27252bcae2941392f6a3c1144333aee66e4066e87704c6f5f26bbf1fa5",
+  "expected_exp10_run_identity": "6a808d7c04d8cfd66027048ab62ef0b847c47e503bcc0444ef3e02ae79a565d7",
+  "expected_exp10_checkpoint_sha256": "bcad32866b37f98a19e1add45ae28c59f2740f88870fb0e6cad9a5fa021f1bef",
+  "expected_exp10_validation_history_sha256": "cc997976ed2bf37a847656843d8c504292b4f3a6486067062c19add4c0ffc86d",
+  "expected_exp10_step_log_sha256": "6f9e10f2bc452623086b2c4c67156e87ab8784487ed1a1b40d25bb712fba372e",
+  "expected_exp12_validation_history_sha256": "cc642ebcd85b412a9e6e5c48706456a720dca4db394d35617f15349178576f93",
+  "archive_path": "D:/moisesdb.zip",
+  "moisesdb_archive_candidates": [
+    "D:/moisesdb.zip",
+    "C:/Users/pasha/Downloads/moisesdb.zip"
+  ],
+  "expected_archive_bytes": 88822120667,
+  "pilot_steps": 6000,
+  "t_max": 24000,
+  "batch_size": 4,
+  "accumulation": 1,
+  "segment_frames": 176400,
+  "sample_rate": 44100,
+  "activation_checkpointing": true,
+  "precision": "deterministic CUDA BF16 with FP32 spectral and loss operations",
+  "ema_decay": 0.999,
+  "memory_guard_gib": 10.0,
+  "checkpoint_every": 1000,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "clip_grad_l2": 1.0
+  },
+  "scheduler": {
+    "name": "CosineAnnealingLR",
+    "eta_min": 3e-05,
+    "T_max": 24000
+  },
+  "loss_objective": "exp17_calibrated_loss",
+  "loss_weights": {
+    "complex_mse": 1.0,
+    "logmag_l1": 0.5,
+    "wave_l1": 2.0,
+    "side_l1": 0.25,
+    "asym_leak": 0.123,
+    "reflect_mr_ms_logmag": 3.5
+  },
+  "omitted_loss_terms": [
+    "leakage",
+    "inact_l2_45",
+    "inact_l2_55",
+    "inact_l2_80"
+  ],
+  "stft_pad_mode": "reflect",
+  "mr_stft_resolutions": [
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "asym_leak_activity_dbfs": -45.0,
+  "validation": {
+    "precision": "FP32",
+    "interval": 1000,
+    "segment_frames": 176400,
+    "hop_frames": 88200,
+    "window": "positive Hann",
+    "activity_dbfs": -45,
+    "side_activity_dbfs": -50,
+    "sample_rate": 44100,
+    "songs": 16,
+    "artists": 7
+  },
+  "selection": {
+    "primary": "vocal_sdr_db",
+    "guardrails": {
+      "instrumental_sdr_db": {
+        "min": 13.731167552442512
+      },
+      "v_side_sdr_db": {
+        "min": 2.392911334605736
+      },
+      "i_side_sdr_db": {
+        "min": 10.143704158830035
+      },
+      "abs_vocal_bleed_coeff": {
+        "max": 0.18831817448623753
+      }
+    },
+    "min_updates": 16000,
+    "patience_validations": 8,
+    "min_delta_db": 0.15
+  },
+  "pilot_gates_step_6000": {
+    "v_side_sdr_db_min_delta": 0.25,
+    "abs_vocal_bleed_coeff_max_delta": -0.01,
+    "vocal_sdr_db_min_delta": 0.10,
+    "instrumental_sdr_db_min_delta": -0.05,
+    "min_artists_improved": 5,
+    "other_branch_bleed_max_delta": 0.01,
+    "nogo_bleed_worse_gt": 0.005,
+    "nogo_vocal_sdr_drop_lt": -0.05
+  }
+}

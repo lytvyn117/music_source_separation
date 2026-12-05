@@ -1,0 +1,945 @@
+{
+  "zip": "C:\\Users\\pasha\\Downloads\\moisesdb.zip",
+  "published_sha256_user_verified": "4cde33ce416ac7c868cffcb60eb31f5c741ab7ae5601cbb9d99ed498b72c48c1",
+  "zip_bytes": 88822120667,
+  "entries": 4438,
+  "uncompressed_bytes": 148948560641,
+  "metadata_count": 240,
+  "wav_entries": 2585,
+  "wav_references": 2585,
+  "distinct_references": 2585,
+  "missing_references": [],
+  "unreferenced_wavs": [],
+  "repeated_reference_paths": [],
+  "duplicate_recording_candidates": [
+    [
+      "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+      "72c6f013-11ea-4bf7-93b2-c6ef2c117718"
+    ]
+  ],
+  "duplicate_normalized_artist_title_groups": [],
+  "duplicate_wav_signature_groups": [
+    {
+      "bytes": 70288974,
+      "crc32": "a1e39abf",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/bass/d8fe3946-97f6-4f0c-92ee-a59dbba941be.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/bass/a4653d37-d6ca-4e12-a261-858eda217dcd.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "2a073b93",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/guitar/f9e2a9d3-6bce-4ec8-8046-a7abab84478f.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/guitar/5cf88737-2193-4cd2-a300-abcdbf0254c3.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "73304c2a",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/guitar/4d6d2fa0-a361-47b4-bf71-3f1beb32277e.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/guitar/aede69de-76d4-45bf-827a-f7e1456b8cd3.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "36dd25bb",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/vocals/49091fc5-4695-47c5-a3f1-463a667a6ce4.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/vocals/5c2c8b5b-84ad-438e-ac4d-eaaab92f00e5.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "a553d22b",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/drums/d7b6069c-21dd-4efc-9a4c-222efd01c41f.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/drums/8dff95fd-f81e-4e3f-bf1b-4b0785c665a5.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "f03a25f4",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/drums/fcbba1a5-4187-48c3-8179-478f8071d1fd.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/drums/54327b4a-fbf9-4cd8-818f-a2c6292a0d73.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "c99406ca",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/drums/17a927be-3842-4ca3-96a6-d501711cfd8a.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/drums/17b5532f-081c-4782-87f9-7a35f31a1363.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "1e37c3b6",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/drums/93f8b2ee-42d8-42ba-9760-2411b9dd9042.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/drums/23ee16e5-0fad-445e-aa0f-cc6b1ed4d9c5.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "d4cb89c4",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/drums/9147dba5-dd65-4724-ac9c-413a34901bb1.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/drums/863ba23e-f636-458f-91d3-bc1b4a899d9d.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "96bfe399",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/percussion/9c382c56-4b81-4c07-8694-ceeebfb56308.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/percussion/8ed19c0b-185c-417b-97a1-92743ba0c305.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "d430f09e",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/percussion/16ae31ab-7e0a-4635-9d1f-190ef961c125.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/percussion/f8d60128-0d90-480b-b800-3cfd74155351.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "759a3652",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/piano/b62dedfe-91e9-4e5e-a7ba-5e0d05999e5f.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/piano/7490e59e-b8a1-4be2-980d-cc235f46af4b.wav"
+      ]
+    },
+    {
+      "bytes": 70288974,
+      "crc32": "06025938",
+      "members": [
+        "moisesdb/moisesdb_v0.1/49ed7cef-8ffb-4833-bc96-6df7b8ff5b43/other_keys/d98005c7-7f89-4daf-8abb-eab161620772.wav",
+        "moisesdb/moisesdb_v0.1/72c6f013-11ea-4bf7-93b2-c6ef2c117718/other_keys/b0703bca-bac8-4eb1-9dad-d207e27d3d69.wav"
+      ]
+    },
+    {
+      "bytes": 66965476,
+      "crc32": "713a5304",
+      "members": [
+        "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/00463707-2445-40b5-aa67-55a89411a8a0.wav",
+        "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/f3f10f19-b4e7-4886-b524-1b796b78334b.wav"
+      ]
+    },
+    {
+      "bytes": 66965476,
+      "crc32": "36004002",
+      "members": [
+        "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/1a5fd179-fb40-4a3c-8f06-ae86ff1a2e61.wav",
+        "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/9e8c53a1-2543-46f8-926f-f5e292044ec5.wav"
+      ]
+    }
+  ],
+  "raw_artist_labels": 47,
+  "artist_groups": 42,
+  "genres": {
+    "rock": 105,
+    "electronic": 14,
+    "singer_songwriter": 45,
+    "pop": 39,
+    "blues": 4,
+    "bossa_nova": 1,
+    "rap": 17,
+    "jazz": 1,
+    "country": 3,
+    "musical_theatre": 5,
+    "reggae": 3,
+    "world_folk": 3
+  },
+  "stem_track_counts": {
+    "bass": 275,
+    "guitar": 436,
+    "vocals": 378,
+    "drums": 921,
+    "wind": 29,
+    "piano": 131,
+    "other_keys": 191,
+    "other": 43,
+    "percussion": 125,
+    "bowed_strings": 49,
+    "other_plucked": 7
+  },
+  "track_bleed_counts": {
+    "false": 2373,
+    "true": 197,
+    "none": 15
+  },
+  "song_flag_counts": {
+    "reported_bleed": 118,
+    "unknown_bleed": 12,
+    "missing_vocals": 1,
+    "shared_wav_across_recordings": 2,
+    "duplicate_recording_candidate": 2,
+    "repeated_wav_signature_within_song": 1,
+    "unusual_vocal_label": 2
+  },
+  "song_note_counts": {
+    "repeated_stem_category_blocks": 23,
+    "full_drumkit_plus_other_drum_tracks": 10
+  },
+  "songs_with_varied_wav_file_sizes": 151,
+  "musdb_roster": [
+    {
+      "split": "train",
+      "artist": "A Classic Education",
+      "title": "NightOwl"
+    },
+    {
+      "split": "train",
+      "artist": "Actions",
+      "title": "Devil_s Words"
+    },
+    {
+      "split": "train",
+      "artist": "Actions",
+      "title": "One Minute Smile"
+    },
+    {
+      "split": "train",
+      "artist": "Actions",
+      "title": "South Of The Water"
+    },
+    {
+      "split": "train",
+      "artist": "Aimee Norwich",
+      "title": "Child"
+    },
+    {
+      "split": "train",
+      "artist": "Alexander Ross",
+      "title": "Goodbye Bolero"
+    },
+    {
+      "split": "train",
+      "artist": "Alexander Ross",
+      "title": "Velvet Curtain"
+    },
+    {
+      "split": "train",
+      "artist": "Angela Thomas Wade",
+      "title": "Milk Cow Blues"
+    },
+    {
+      "split": "train",
+      "artist": "ANiMAL",
+      "title": "Clinic A"
+    },
+    {
+      "split": "train",
+      "artist": "ANiMAL",
+      "title": "Easy Tiger"
+    },
+    {
+      "split": "train",
+      "artist": "ANiMAL",
+      "title": "Rockshow"
+    },
+    {
+      "split": "train",
+      "artist": "Atlantis Bound",
+      "title": "It Was My Fault For Waiting"
+    },
+    {
+      "split": "train",
+      "artist": "Auctioneer",
+      "title": "Our Future Faces"
+    },
+    {
+      "split": "train",
+      "artist": "AvaLuna",
+      "title": "Waterduct"
+    },
+    {
+      "split": "train",
+      "artist": "BigTroubles",
+      "title": "Phantom"
+    },
+    {
+      "split": "train",
+      "artist": "Bill Chudziak",
+      "title": "Children Of No-one"
+    },
+    {
+      "split": "train",
+      "artist": "Black Bloc",
+      "title": "If You Want Success"
+    },
+    {
+      "split": "train",
+      "artist": "Celestial Shore",
+      "title": "Die For Us"
+    },
+    {
+      "split": "train",
+      "artist": "Chris Durban",
+      "title": "Celebrate"
+    },
+    {
+      "split": "train",
+      "artist": "Clara Berry And Wooldog",
+      "title": "Air Traffic"
+    },
+    {
+      "split": "train",
+      "artist": "Clara Berry And Wooldog",
+      "title": "Stella"
+    },
+    {
+      "split": "train",
+      "artist": "Clara Berry And Wooldog",
+      "title": "Waltz For My Victims"
+    },
+    {
+      "split": "train",
+      "artist": "Cnoc An Tursa",
+      "title": "Bannockburn"
+    },
+    {
+      "split": "train",
+      "artist": "Creepoid",
+      "title": "OldTree"
+    },
+    {
+      "split": "train",
+      "artist": "Dark Ride",
+      "title": "Burning Bridges"
+    },
+    {
+      "split": "train",
+      "artist": "Dreamers Of The Ghetto",
+      "title": "Heavy Love"
+    },
+    {
+      "split": "train",
+      "artist": "Drumtracks",
+      "title": "Ghost Bitch"
+    },
+    {
+      "split": "train",
+      "artist": "Faces On Film",
+      "title": "Waiting For Ga"
+    },
+    {
+      "split": "train",
+      "artist": "Fergessen",
+      "title": "Back From The Start"
+    },
+    {
+      "split": "train",
+      "artist": "Fergessen",
+      "title": "Nos Palpitants"
+    },
+    {
+      "split": "train",
+      "artist": "Fergessen",
+      "title": "The Wind"
+    },
+    {
+      "split": "train",
+      "artist": "Flags",
+      "title": "54"
+    },
+    {
+      "split": "train",
+      "artist": "Giselle",
+      "title": "Moss"
+    },
+    {
+      "split": "train",
+      "artist": "Grants",
+      "title": "PunchDrunk"
+    },
+    {
+      "split": "train",
+      "artist": "Helado Negro",
+      "title": "Mitad Del Mundo"
+    },
+    {
+      "split": "train",
+      "artist": "Hezekiah Jones",
+      "title": "Borrowed Heart"
+    },
+    {
+      "split": "train",
+      "artist": "Hollow Ground",
+      "title": "Left Blind"
+    },
+    {
+      "split": "train",
+      "artist": "Hop Along",
+      "title": "Sister Cities"
+    },
+    {
+      "split": "train",
+      "artist": "Invisible Familiars",
+      "title": "Disturbing Wildlife"
+    },
+    {
+      "split": "train",
+      "artist": "James May",
+      "title": "All Souls Moon"
+    },
+    {
+      "split": "train",
+      "artist": "James May",
+      "title": "Dont Let Go"
+    },
+    {
+      "split": "train",
+      "artist": "James May",
+      "title": "If You Say"
+    },
+    {
+      "split": "train",
+      "artist": "James May",
+      "title": "On The Line"
+    },
+    {
+      "split": "train",
+      "artist": "Jay Menon",
+      "title": "Through My Eyes"
+    },
+    {
+      "split": "train",
+      "artist": "Johnny Lokke",
+      "title": "Promises & Lies"
+    },
+    {
+      "split": "train",
+      "artist": "Johnny Lokke",
+      "title": "Whisper To A Scream"
+    },
+    {
+      "split": "train",
+      "artist": "Jokers, Jacks & Kings",
+      "title": "Sea Of Leaves"
+    },
+    {
+      "split": "train",
+      "artist": "Leaf",
+      "title": "Come Around"
+    },
+    {
+      "split": "train",
+      "artist": "Leaf",
+      "title": "Summerghost"
+    },
+    {
+      "split": "train",
+      "artist": "Leaf",
+      "title": "Wicked"
+    },
+    {
+      "split": "train",
+      "artist": "Lushlife",
+      "title": "Toynbee Suite"
+    },
+    {
+      "split": "train",
+      "artist": "Matthew Entwistle",
+      "title": "Dont You Ever"
+    },
+    {
+      "split": "train",
+      "artist": "Meaxic",
+      "title": "Take A Step"
+    },
+    {
+      "split": "train",
+      "artist": "Meaxic",
+      "title": "You Listen"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "80s Rock"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Beatles"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Britpop"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Country1"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Country2"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Disco"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Gospel"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Grunge"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Hendrix"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Punk"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Reggae"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Rock"
+    },
+    {
+      "split": "train",
+      "artist": "Music Delta",
+      "title": "Rockabilly"
+    },
+    {
+      "split": "train",
+      "artist": "Night Panther",
+      "title": "Fire"
+    },
+    {
+      "split": "train",
+      "artist": "North To Alaska",
+      "title": "All The Same"
+    },
+    {
+      "split": "train",
+      "artist": "Patrick Talbot",
+      "title": "A Reason To Leave"
+    },
+    {
+      "split": "train",
+      "artist": "Patrick Talbot",
+      "title": "Set Me Free"
+    },
+    {
+      "split": "train",
+      "artist": "Phre The Eon",
+      "title": "Everybody_s Falling Apart"
+    },
+    {
+      "split": "train",
+      "artist": "Port St Willow",
+      "title": "Stay Even"
+    },
+    {
+      "split": "train",
+      "artist": "Remember December",
+      "title": "C U Next Time"
+    },
+    {
+      "split": "train",
+      "artist": "Secret Mountains",
+      "title": "High Horse"
+    },
+    {
+      "split": "train",
+      "artist": "Skelpolu",
+      "title": "Human Mistakes"
+    },
+    {
+      "split": "train",
+      "artist": "Skelpolu",
+      "title": "Together Alone"
+    },
+    {
+      "split": "train",
+      "artist": "Snowmine",
+      "title": "Curfews"
+    },
+    {
+      "split": "train",
+      "artist": "Spike Mullings",
+      "title": "Mike_s Sulking"
+    },
+    {
+      "split": "train",
+      "artist": "St Vitus",
+      "title": "Word Gets Around"
+    },
+    {
+      "split": "train",
+      "artist": "Steven Clark",
+      "title": "Bounty"
+    },
+    {
+      "split": "train",
+      "artist": "Strand Of Oaks",
+      "title": "Spacestation"
+    },
+    {
+      "split": "train",
+      "artist": "Sweet Lights",
+      "title": "You Let Me Down"
+    },
+    {
+      "split": "train",
+      "artist": "Swinging Steaks",
+      "title": "Lost My Way"
+    },
+    {
+      "split": "train",
+      "artist": "The Districts",
+      "title": "Vermont"
+    },
+    {
+      "split": "train",
+      "artist": "The Long Wait",
+      "title": "Back Home To Blue"
+    },
+    {
+      "split": "train",
+      "artist": "The Scarlet Brand",
+      "title": "Les Fleurs Du Mal"
+    },
+    {
+      "split": "train",
+      "artist": "The So So Glos",
+      "title": "Emergency"
+    },
+    {
+      "split": "train",
+      "artist": "The Wrong_Uns",
+      "title": "Rothko"
+    },
+    {
+      "split": "train",
+      "artist": "Tim Taler",
+      "title": "Stalker"
+    },
+    {
+      "split": "train",
+      "artist": "Titanium",
+      "title": "Haunted Age"
+    },
+    {
+      "split": "train",
+      "artist": "Traffic Experiment",
+      "title": "Once More (With Feeling)"
+    },
+    {
+      "split": "train",
+      "artist": "Traffic Experiment",
+      "title": "Sirens"
+    },
+    {
+      "split": "train",
+      "artist": "Triviul",
+      "title": "Angelsaint"
+    },
+    {
+      "split": "train",
+      "artist": "Triviul",
+      "title": "Dorothy"
+    },
+    {
+      "split": "train",
+      "artist": "Voelund",
+      "title": "Comfort Lives In Belief"
+    },
+    {
+      "split": "train",
+      "artist": "Wall Of Death",
+      "title": "Femme"
+    },
+    {
+      "split": "train",
+      "artist": "Young Griffo",
+      "title": "Blood To Bone"
+    },
+    {
+      "split": "train",
+      "artist": "Young Griffo",
+      "title": "Facade"
+    },
+    {
+      "split": "train",
+      "artist": "Young Griffo",
+      "title": "Pennies"
+    },
+    {
+      "split": "test",
+      "artist": "Al James",
+      "title": "Schoolboy Facination"
+    },
+    {
+      "split": "test",
+      "artist": "AM Contra",
+      "title": "Heart Peripheral"
+    },
+    {
+      "split": "test",
+      "artist": "Angels In Amplifiers",
+      "title": "I_m Alright"
+    },
+    {
+      "split": "test",
+      "artist": "Arise",
+      "title": "Run Run Run"
+    },
+    {
+      "split": "test",
+      "artist": "Ben Carrigan",
+      "title": "We_ll Talk About It All Tonight"
+    },
+    {
+      "split": "test",
+      "artist": "BKS",
+      "title": "Bulldozer"
+    },
+    {
+      "split": "test",
+      "artist": "BKS",
+      "title": "Too Much"
+    },
+    {
+      "split": "test",
+      "artist": "Bobby Nobody",
+      "title": "Stitch Up"
+    },
+    {
+      "split": "test",
+      "artist": "Buitraker",
+      "title": "Revo X"
+    },
+    {
+      "split": "test",
+      "artist": "Carlos Gonzalez",
+      "title": "A Place For Us"
+    },
+    {
+      "split": "test",
+      "artist": "Cristina Vane",
+      "title": "So Easy"
+    },
+    {
+      "split": "test",
+      "artist": "Detsky Sad",
+      "title": "Walkie Talkie"
+    },
+    {
+      "split": "test",
+      "artist": "Enda Reilly",
+      "title": "Cur An Long Ag Seol"
+    },
+    {
+      "split": "test",
+      "artist": "Forkupines",
+      "title": "Semantics"
+    },
+    {
+      "split": "test",
+      "artist": "Georgia Wonder",
+      "title": "Siren"
+    },
+    {
+      "split": "test",
+      "artist": "Girls Under Glass",
+      "title": "We Feel Alright"
+    },
+    {
+      "split": "test",
+      "artist": "Hollow Ground",
+      "title": "Ill Fate"
+    },
+    {
+      "split": "test",
+      "artist": "James Elder & Mark M Thompson",
+      "title": "The English Actor"
+    },
+    {
+      "split": "test",
+      "artist": "Juliet_s Rescue",
+      "title": "Heartbeats"
+    },
+    {
+      "split": "test",
+      "artist": "Little Chicago_s Finest",
+      "title": "My Own"
+    },
+    {
+      "split": "test",
+      "artist": "Louis Cressy Band",
+      "title": "Good Time"
+    },
+    {
+      "split": "test",
+      "artist": "Lyndsey Ollard",
+      "title": "Catching Up"
+    },
+    {
+      "split": "test",
+      "artist": "M.E.R.C. Music",
+      "title": "Knockout"
+    },
+    {
+      "split": "test",
+      "artist": "Moosmusic",
+      "title": "Big Dummy Shake"
+    },
+    {
+      "split": "test",
+      "artist": "Motor Tapes",
+      "title": "Shore"
+    },
+    {
+      "split": "test",
+      "artist": "Mu",
+      "title": "Too Bright"
+    },
+    {
+      "split": "test",
+      "artist": "Nerve 9",
+      "title": "Pray For The Rain"
+    },
+    {
+      "split": "test",
+      "artist": "PR",
+      "title": "Happy Daze"
+    },
+    {
+      "split": "test",
+      "artist": "PR",
+      "title": "Oh No"
+    },
+    {
+      "split": "test",
+      "artist": "Punkdisco",
+      "title": "Oral Hygiene"
+    },
+    {
+      "split": "test",
+      "artist": "Raft Monk",
+      "title": "Tiring"
+    },
+    {
+      "split": "test",
+      "artist": "Sambasevam Shanmugam",
+      "title": "Kaathaadi"
+    },
+    {
+      "split": "test",
+      "artist": "Secretariat",
+      "title": "Borderline"
+    },
+    {
+      "split": "test",
+      "artist": "Secretariat",
+      "title": "Over The Top"
+    },
+    {
+      "split": "test",
+      "artist": "Side Effects Project",
+      "title": "Sing With Me"
+    },
+    {
+      "split": "test",
+      "artist": "Signe Jakobsen",
+      "title": "What Have You Done To Me"
+    },
+    {
+      "split": "test",
+      "artist": "Skelpolu",
+      "title": "Resurrection"
+    },
+    {
+      "split": "test",
+      "artist": "Speak Softly",
+      "title": "Broken Man"
+    },
+    {
+      "split": "test",
+      "artist": "Speak Softly",
+      "title": "Like Horses"
+    },
+    {
+      "split": "test",
+      "artist": "The Doppler Shift",
+      "title": "Atrophy"
+    },
+    {
+      "split": "test",
+      "artist": "The Easton Ellises (Baumi)",
+      "title": "SDRNR"
+    },
+    {
+      "split": "test",
+      "artist": "The Easton Ellises",
+      "title": "Falcon 69"
+    },
+    {
+      "split": "test",
+      "artist": "The Long Wait",
+      "title": "Dark Horses"
+    },
+    {
+      "split": "test",
+      "artist": "The Mountaineering Club",
+      "title": "Mallory"
+    },
+    {
+      "split": "test",
+      "artist": "The Sunshine Garcia Band",
+      "title": "For I Am The Moon"
+    },
+    {
+      "split": "test",
+      "artist": "Timboz",
+      "title": "Pony"
+    },
+    {
+      "split": "test",
+      "artist": "Tom McKenzie",
+      "title": "Directions"
+    },
+    {
+      "split": "test",
+      "artist": "Triviul feat. The Fiend",
+      "title": "Widow"
+    },
+    {
+      "split": "test",
+      "artist": "We Fell From The Sky",
+      "title": "Not You"
+    },
+    {
+      "split": "test",
+      "artist": "Zeno",
+      "title": "Signs"
+    }
+  ],
+  "musdb_normalized_artist_count": 108,
+  "musdb_fuzzy_artist_candidates": []
+}

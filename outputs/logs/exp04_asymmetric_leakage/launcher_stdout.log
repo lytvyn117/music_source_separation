@@ -1,0 +1,35 @@
+[exp04_asymmetric_leakage] Initial free disk space: 79.76 GB (safety threshold: 15.0 GB)
+[exp04_asymmetric_leakage] Warm-started model weights from: models\experiments\exp03_low_lr_finetune\best.pt
+[exp04_asymmetric_leakage] Initial Val | Baseline L1: 0.249495 | Composite: 0.688169 | LogL1: 0.101807 | WavL1: 0.036710  | Leak: 0.005345 | Total: 0.688169
+[exp04_asymmetric_leakage] Epoch  1/60 (100.2s) | lr=7.00e-05 | TrainComp=0.6458 | ValComp=0.6970 | ValBaseL1=0.2545 | VRAM= 5465MB BaseComp=0.6925 | Leak=0.0045 | Total=0.6970
+[exp04_asymmetric_leakage] Epoch  2/60 (96.7s) | lr=7.00e-05 | TrainComp=0.6539 | ValComp=0.7023 | ValBaseL1=0.2566 | VRAM= 5465MB BaseComp=0.6978 | Leak=0.0045 | Total=0.7023
+[exp04_asymmetric_leakage] Epoch  3/60 (96.8s) | lr=6.98e-05 | TrainComp=0.6407 | ValComp=0.6993 | ValBaseL1=0.2548 | VRAM= 5465MB BaseComp=0.6947 | Leak=0.0046 | Total=0.6993
+[exp04_asymmetric_leakage] Epoch  4/60 (96.8s) | lr=6.96e-05 | TrainComp=0.6531 | ValComp=0.6952 | ValBaseL1=0.2531 | VRAM= 5465MB BaseComp=0.6907 | Leak=0.0045 | Total=0.6952
+[exp04_asymmetric_leakage] Epoch  5/60 (96.7s) | lr=6.93e-05 | TrainComp=0.6500 | ValComp=0.6957 | ValBaseL1=0.2538 | VRAM= 5465MB BaseComp=0.6912 | Leak=0.0045 | Total=0.6957
+[exp04_asymmetric_leakage] Epoch  6/60 (96.8s) | lr=6.89e-05 | TrainComp=0.6522 | ValComp=0.6923 | ValBaseL1=0.2523 | VRAM= 5465MB BaseComp=0.6880 | Leak=0.0044 | Total=0.6923
+[exp04_asymmetric_leakage] Epoch  7/60 (96.8s) | lr=6.85e-05 | TrainComp=0.6613 | ValComp=0.6984 | ValBaseL1=0.2546 | VRAM= 5465MB BaseComp=0.6939 | Leak=0.0045 | Total=0.6984
+[exp04_asymmetric_leakage] Epoch  8/60 (96.8s) | lr=6.79e-05 | TrainComp=0.6507 | ValComp=0.6999 | ValBaseL1=0.2554 | VRAM= 5465MB BaseComp=0.6955 | Leak=0.0044 | Total=0.6999
+[exp04_asymmetric_leakage] Epoch  9/60 (96.8s) | lr=6.73e-05 | TrainComp=0.6515 | ValComp=0.7008 | ValBaseL1=0.2557 | VRAM= 5465MB BaseComp=0.6964 | Leak=0.0043 | Total=0.7008
+[exp04_asymmetric_leakage] Epoch 10/60 (96.8s) | lr=6.66e-05 | TrainComp=0.6555 | ValComp=0.6923 | ValBaseL1=0.2518 | VRAM= 5465MB BaseComp=0.6875 | Leak=0.0048 | Total=0.6923
+[exp04_asymmetric_leakage] Epoch 11/60 (96.8s) | lr=6.58e-05 | TrainComp=0.6429 | ValComp=0.6991 | ValBaseL1=0.2549 | VRAM= 5465MB BaseComp=0.6946 | Leak=0.0045 | Total=0.6991
+[exp04_asymmetric_leakage] Epoch 12/60 (97.7s) | lr=6.49e-05 | TrainComp=0.6412 | ValComp=0.6862 | ValBaseL1=0.2494 | VRAM= 5465MB *BEST* BaseComp=0.6814 | Leak=0.0048 | Total=0.6862
+[exp04_asymmetric_leakage] Epoch 13/60 (96.8s) | lr=6.40e-05 | TrainComp=0.6488 | ValComp=0.6901 | ValBaseL1=0.2507 | VRAM= 5465MB BaseComp=0.6852 | Leak=0.0048 | Total=0.6901
+[exp04_asymmetric_leakage] Epoch 14/60 (96.8s) | lr=6.30e-05 | TrainComp=0.6375 | ValComp=0.6997 | ValBaseL1=0.2550 | VRAM= 5465MB BaseComp=0.6953 | Leak=0.0043 | Total=0.6997
+[exp04_asymmetric_leakage] Epoch 15/60 (96.8s) | lr=6.19e-05 | TrainComp=0.6432 | ValComp=0.6990 | ValBaseL1=0.2555 | VRAM= 5465MB BaseComp=0.6946 | Leak=0.0044 | Total=0.6990
+[exp04_asymmetric_leakage] Epoch 16/60 (96.8s) | lr=6.08e-05 | TrainComp=0.6468 | ValComp=0.6990 | ValBaseL1=0.2545 | VRAM= 5465MB BaseComp=0.6946 | Leak=0.0044 | Total=0.6990
+[exp04_asymmetric_leakage] Epoch 17/60 (96.8s) | lr=5.96e-05 | TrainComp=0.6308 | ValComp=0.6942 | ValBaseL1=0.2529 | VRAM= 5465MB BaseComp=0.6897 | Leak=0.0045 | Total=0.6942
+[exp04_asymmetric_leakage] Epoch 18/60 (96.8s) | lr=5.83e-05 | TrainComp=0.6377 | ValComp=0.6934 | ValBaseL1=0.2510 | VRAM= 5465MB BaseComp=0.6881 | Leak=0.0053 | Total=0.6934
+[exp04_asymmetric_leakage] Epoch 19/60 (96.8s) | lr=5.70e-05 | TrainComp=0.6346 | ValComp=0.6853 | ValBaseL1=0.2495 | VRAM= 5465MB *BEST* BaseComp=0.6806 | Leak=0.0047 | Total=0.6853
+[exp04_asymmetric_leakage] Epoch 20/60 (96.8s) | lr=5.57e-05 | TrainComp=0.6417 | ValComp=0.6915 | ValBaseL1=0.2519 | VRAM= 5465MB BaseComp=0.6871 | Leak=0.0044 | Total=0.6915
+[exp04_asymmetric_leakage] Epoch 21/60 (96.9s) | lr=5.42e-05 | TrainComp=0.6400 | ValComp=0.7001 | ValBaseL1=0.2558 | VRAM= 5465MB BaseComp=0.6961 | Leak=0.0040 | Total=0.7001
+[exp04_asymmetric_leakage] Epoch 22/60 (96.8s) | lr=5.28e-05 | TrainComp=0.6485 | ValComp=0.6945 | ValBaseL1=0.2533 | VRAM= 5465MB BaseComp=0.6903 | Leak=0.0042 | Total=0.6945
+[exp04_asymmetric_leakage] Epoch 23/60 (96.8s) | lr=5.13e-05 | TrainComp=0.6292 | ValComp=0.6911 | ValBaseL1=0.2522 | VRAM= 5465MB BaseComp=0.6869 | Leak=0.0043 | Total=0.6911
+[exp04_asymmetric_leakage] Epoch 24/60 (96.8s) | lr=4.98e-05 | TrainComp=0.6453 | ValComp=0.6985 | ValBaseL1=0.2549 | VRAM= 5465MB BaseComp=0.6942 | Leak=0.0043 | Total=0.6985
+[exp04_asymmetric_leakage] Epoch 25/60 (96.8s) | lr=4.82e-05 | TrainComp=0.6391 | ValComp=0.6973 | ValBaseL1=0.2544 | VRAM= 5465MB BaseComp=0.6932 | Leak=0.0041 | Total=0.6973
+[exp04_asymmetric_leakage] Epoch 26/60 (96.8s) | lr=4.67e-05 | TrainComp=0.6367 | ValComp=0.6892 | ValBaseL1=0.2511 | VRAM= 5465MB BaseComp=0.6849 | Leak=0.0043 | Total=0.6892
+[exp04_asymmetric_leakage] Epoch 27/60 (96.8s) | lr=4.50e-05 | TrainComp=0.6410 | ValComp=0.6938 | ValBaseL1=0.2532 | VRAM= 5465MB BaseComp=0.6894 | Leak=0.0044 | Total=0.6938
+[exp04_asymmetric_leakage] Epoch 28/60 (96.8s) | lr=4.34e-05 | TrainComp=0.6376 | ValComp=0.6913 | ValBaseL1=0.2531 | VRAM= 5465MB BaseComp=0.6873 | Leak=0.0040 | Total=0.6913
+[exp04_asymmetric_leakage] Epoch 29/60 (96.8s) | lr=4.18e-05 | TrainComp=0.6330 | ValComp=0.6944 | ValBaseL1=0.2534 | VRAM= 5465MB BaseComp=0.6902 | Leak=0.0043 | Total=0.6944
+[exp04_asymmetric_leakage] Epoch 30/60 (96.9s) | lr=4.01e-05 | TrainComp=0.6249 | ValComp=0.6852 | ValBaseL1=0.2498 | VRAM= 5465MB BaseComp=0.6810 | Leak=0.0043 | Total=0.6852
+[exp04_asymmetric_leakage] Epoch 31/60 (96.8s) | lr=3.85e-05 | TrainComp=0.6344 | ValComp=0.6889 | ValBaseL1=0.2510 | VRAM= 5465MB BaseComp=0.6846 | Leak=0.0044 | Total=0.6889
+[exp04_asymmetric_leakage] Early stopping triggered: validation loss did not improve for 12 epochs.

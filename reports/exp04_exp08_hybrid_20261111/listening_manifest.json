@@ -1,0 +1,278 @@
+[
+  {
+    "track": "James May - On The Line.stem",
+    "clip": "clip01",
+    "start_sample": 7808100,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "James May - If You Say.stem",
+    "clip": "clip02",
+    "start_sample": 2627257,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Traffic Experiment - Once More (With Feeling).stem",
+    "clip": "clip03",
+    "start_sample": 13728203,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "ANiMAL - Easy Tiger.stem",
+    "clip": "clip04",
+    "start_sample": 2044674,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Music Delta - Rock.stem",
+    "clip": "clip05",
+    "start_sample": 0,
+    "samples": 568493,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Lushlife - Toynbee Suite.stem",
+    "clip": "clip06",
+    "start_sample": 13414294,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Actions - Devil_s Words.stem",
+    "clip": "clip07",
+    "start_sample": 1947102,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Patrick Talbot - Set Me Free.stem",
+    "clip": "clip08",
+    "start_sample": 11897386,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Bill Chudziak - Children Of No-one.stem",
+    "clip": "clip09",
+    "start_sample": 6969993,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Spike Mullings - Mike_s Sulking.stem",
+    "clip": "clip10",
+    "start_sample": 2609342,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "Remember December - C U Next Time.stem",
+    "clip": "clip11",
+    "start_sample": 2453213,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  },
+  {
+    "track": "ANiMAL - Rockshow.stem",
+    "clip": "clip12",
+    "start_sample": 1604100,
+    "samples": 882000,
+    "component_replay_max_abs": {
+      "exp04_vocals": 0.0,
+      "exp04_instrumental": 0.0,
+      "exp08_vocals": 0.0,
+      "exp08_instrumental": 0.0
+    },
+    "export_files": [
+      "mixture",
+      "reference_vocals",
+      "reference_instrumental",
+      "exp04_vocals",
+      "exp04_instrumental",
+      "exp08_vocals",
+      "exp08_instrumental",
+      "hybrid_vocals",
+      "hybrid_instrumental"
+    ]
+  }
+]

@@ -1,0 +1,1458 @@
+{
+  "update_count": 24000,
+  "validated_updates": [
+    1000,
+    2000,
+    3000,
+    4000,
+    5000,
+    6000,
+    7000,
+    8000,
+    9000,
+    10000,
+    11000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000,
+    18000,
+    19000,
+    20000,
+    21000,
+    22000,
+    23000,
+    24000
+  ],
+  "loss_scales": {
+    "complex_mse": {
+      "coefficient": 1.0,
+      "all_updates": {
+        "p05": 0.01370745343156159,
+        "p50": 0.039087701588869095,
+        "p95": 0.09577727131545541
+      },
+      "last_1000_updates": {
+        "p05": 0.011033843737095594,
+        "p50": 0.02973663993179798,
+        "p95": 0.05496020223945379
+      },
+      "weighted_all_updates": {
+        "p05": 0.01370745343156159,
+        "p50": 0.039087701588869095,
+        "p95": 0.09577727131545541
+      }
+    },
+    "logmag_l1": {
+      "coefficient": 0.5,
+      "all_updates": {
+        "p05": 0.008763399673625827,
+        "p50": 0.022657165303826332,
+        "p95": 0.041733664274215695
+      },
+      "last_1000_updates": {
+        "p05": 0.007813526596874,
+        "p50": 0.019602645188570023,
+        "p95": 0.033602194488048555
+      },
+      "weighted_all_updates": {
+        "p05": 0.004381699836812913,
+        "p50": 0.011328582651913166,
+        "p95": 0.020866832137107848
+      }
+    },
+    "wave_l1": {
+      "coefficient": 2.0,
+      "all_updates": {
+        "p05": 0.0505531083792448,
+        "p50": 0.12109895795583725,
+        "p95": 0.21237760633230204
+      },
+      "last_1000_updates": {
+        "p05": 0.04409680049866438,
+        "p50": 0.104397963732481,
+        "p95": 0.1645823813974857
+      },
+      "weighted_all_updates": {
+        "p05": 0.1011062167584896,
+        "p50": 0.2421979159116745,
+        "p95": 0.4247552126646041
+      }
+    },
+    "side_l1": {
+      "coefficient": 0.25,
+      "all_updates": {
+        "p05": 0.018498103879392148,
+        "p50": 0.05040849559009075,
+        "p95": 0.09116912074387074
+      },
+      "last_1000_updates": {
+        "p05": 0.017710055597126483,
+        "p50": 0.044156378135085106,
+        "p95": 0.07784919776022434
+      },
+      "weighted_all_updates": {
+        "p05": 0.004624525969848037,
+        "p50": 0.012602123897522688,
+        "p95": 0.022792280185967684
+      }
+    },
+    "leakage": {
+      "coefficient": 0.25,
+      "all_updates": {
+        "p05": 0.005528998770751059,
+        "p50": 0.034026013687253,
+        "p95": 0.25223309397697435
+      },
+      "last_1000_updates": {
+        "p05": 0.0036726745660416783,
+        "p50": 0.016967913135886192,
+        "p95": 0.07840292118489739
+      },
+      "weighted_all_updates": {
+        "p05": 0.0013822496926877647,
+        "p50": 0.00850650342181325,
+        "p95": 0.06305827349424359
+      }
+    },
+    "loss": {
+      "coefficient": null,
+      "all_updates": {
+        "p05": 0.13634569101268426,
+        "p50": 0.3184938943013549,
+        "p95": 0.6009622024372218
+      },
+      "last_1000_updates": {
+        "p05": 0.1137551179737784,
+        "p50": 0.2662953125545755,
+        "p95": 0.4221283286111429
+      },
+      "weighted_all_updates": null
+    },
+    "gradient_l2": {
+      "coefficient": null,
+      "all_updates": {
+        "p05": 0.12429489232599736,
+        "p50": 0.2755523920059204,
+        "p95": 1.2889769315719604
+      },
+      "last_1000_updates": {
+        "p05": 0.10062604285776615,
+        "p50": 0.18658629059791565,
+        "p95": 0.43655523657798767
+      },
+      "weighted_all_updates": null
+    }
+  },
+  "Exp09_Exp10_nonidentical_steps": {
+    "complex_mse": 0,
+    "crops": 0,
+    "gradient_l2": 0,
+    "leakage": 0,
+    "logmag_l1": 0,
+    "loss": 0,
+    "shard": 0,
+    "side_l1": 0,
+    "wave_l1": 0
+  },
+  "guardrail_limits": {
+    "instrumental_sdr_db": {
+      "min": 13.731167552442512
+    },
+    "v_side_sdr_db": {
+      "min": 2.392911334605736
+    },
+    "i_side_sdr_db": {
+      "min": 10.143704158830035
+    },
+    "abs_vocal_bleed_coeff": {
+      "max": 0.18831817448623753
+    }
+  },
+  "guardrail_misses": {
+    "raw": {
+      "instrumental_sdr_db": 23,
+      "v_side_sdr_db": 24,
+      "i_side_sdr_db": 24,
+      "abs_vocal_bleed_coeff": 10
+    },
+    "ema": {
+      "instrumental_sdr_db": 21,
+      "v_side_sdr_db": 24,
+      "i_side_sdr_db": 24,
+      "abs_vocal_bleed_coeff": 11
+    }
+  },
+  "total_guardrail_misses": {
+    "instrumental_sdr_db": 44,
+    "v_side_sdr_db": 48,
+    "i_side_sdr_db": 48,
+    "abs_vocal_bleed_coeff": 21
+  },
+  "pilot_baseline": {
+    "step": 6000,
+    "validation": {
+      "raw": {
+        "songs": [
+          {
+            "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+            "artist_key": "horizon",
+            "chunks": 124,
+            "vocal_sdr_db": 5.352885802909908,
+            "instrumental_sdr_db": 10.296142062432612,
+            "v_side_sdr_db": 2.011536859683018,
+            "i_side_sdr_db": 6.469399699015723,
+            "abs_vocal_bleed_coeff": 0.2364963406229281,
+            "signed_vocal_bleed_coeff": 0.2364963406229281,
+            "vocal_active_frames": 174,
+            "instrumental_active_frames": 242,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+            "artist_key": "sunnysideup",
+            "chunks": 28,
+            "vocal_sdr_db": 8.328082845573949,
+            "instrumental_sdr_db": 9.57786651552607,
+            "v_side_sdr_db": -1.1169549065919195,
+            "i_side_sdr_db": 8.993564112439715,
+            "abs_vocal_bleed_coeff": 0.07168037118601199,
+            "signed_vocal_bleed_coeff": 0.07168037118601199,
+            "vocal_active_frames": 40,
+            "instrumental_active_frames": 53,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+            "artist_key": "sunnysideup",
+            "chunks": 80,
+            "vocal_sdr_db": 13.367606529188745,
+            "instrumental_sdr_db": 13.110398247036738,
+            "v_side_sdr_db": -0.05722972066770485,
+            "i_side_sdr_db": 9.593575565973634,
+            "abs_vocal_bleed_coeff": 0.039500867311407686,
+            "signed_vocal_bleed_coeff": 0.039500867311407686,
+            "vocal_active_frames": 124,
+            "instrumental_active_frames": 157,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "1ee489e8-55ad-4d4a-8277-24051b85c02d",
+            "artist_key": "strugzy",
+            "chunks": 96,
+            "vocal_sdr_db": 6.342242044423535,
+            "instrumental_sdr_db": 12.312136044674617,
+            "v_side_sdr_db": 4.54485358535507,
+            "i_side_sdr_db": 5.945359447006499,
+            "abs_vocal_bleed_coeff": 0.23529906799008238,
+            "signed_vocal_bleed_coeff": 0.23529906799008238,
+            "vocal_active_frames": 161,
+            "instrumental_active_frames": 188,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 11.015949667888096,
+            "instrumental_sdr_db": 14.843956261915213,
+            "v_side_sdr_db": 0.9238383895724122,
+            "i_side_sdr_db": 13.923566618658558,
+            "abs_vocal_bleed_coeff": 0.05897695681692688,
+            "signed_vocal_bleed_coeff": 0.05897695681692688,
+            "vocal_active_frames": 53,
+            "instrumental_active_frames": 89,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "378742ba-5ba8-44c2-9cfd-8a609decca57",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 9.57638633234122,
+            "instrumental_sdr_db": 14.510878538861853,
+            "v_side_sdr_db": 0.48870650090907125,
+            "i_side_sdr_db": 11.310061170706657,
+            "abs_vocal_bleed_coeff": 0.06237662640321015,
+            "signed_vocal_bleed_coeff": 0.06237662640321015,
+            "vocal_active_frames": 54,
+            "instrumental_active_frames": 87,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "4999a0bf-a753-4e0e-85b1-690259dabf96",
+            "artist_key": "strugzy",
+            "chunks": 106,
+            "vocal_sdr_db": 5.408464571617629,
+            "instrumental_sdr_db": 11.375623863860962,
+            "v_side_sdr_db": 2.799030955057159,
+            "i_side_sdr_db": 8.447893519130679,
+            "abs_vocal_bleed_coeff": 0.23604016108772852,
+            "signed_vocal_bleed_coeff": 0.23604016108772852,
+            "vocal_active_frames": 175,
+            "instrumental_active_frames": 202,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "793b98a0-c776-4943-87eb-b7e07e50f531",
+            "artist_key": "evolvinghabits",
+            "chunks": 96,
+            "vocal_sdr_db": 6.126322447458481,
+            "instrumental_sdr_db": 15.513677845474131,
+            "v_side_sdr_db": 3.970305151523158,
+            "i_side_sdr_db": 9.489968471016645,
+            "abs_vocal_bleed_coeff": 0.14504029271654278,
+            "signed_vocal_bleed_coeff": 0.14504029271654278,
+            "vocal_active_frames": 97,
+            "instrumental_active_frames": 191,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "810d7318-4c9e-4160-b147-bbdb65d41861",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 3.694074965449105,
+            "instrumental_sdr_db": 10.061180369576686,
+            "v_side_sdr_db": 1.030994769433653,
+            "i_side_sdr_db": 7.094822610393189,
+            "abs_vocal_bleed_coeff": 0.3367262983181959,
+            "signed_vocal_bleed_coeff": 0.3367262983181959,
+            "vocal_active_frames": 246,
+            "instrumental_active_frames": 288,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+            "artist_key": "sunnysideup",
+            "chunks": 53,
+            "vocal_sdr_db": 9.197284710989422,
+            "instrumental_sdr_db": 27.481373691757106,
+            "v_side_sdr_db": -0.2907608399711737,
+            "i_side_sdr_db": 13.844388275727148,
+            "abs_vocal_bleed_coeff": 0.0676701937018967,
+            "signed_vocal_bleed_coeff": 0.0676701937018967,
+            "vocal_active_frames": 45,
+            "instrumental_active_frames": 104,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "9653a690-c28c-4e8f-962e-ff7ed18b8ee9",
+            "artist_key": "prorata",
+            "chunks": 136,
+            "vocal_sdr_db": 4.939734019883849,
+            "instrumental_sdr_db": 10.822276415025131,
+            "v_side_sdr_db": -0.45351449952878437,
+            "i_side_sdr_db": 8.5598836080176,
+            "abs_vocal_bleed_coeff": 0.18428993859878254,
+            "signed_vocal_bleed_coeff": 0.18428993859878254,
+            "vocal_active_frames": 218,
+            "instrumental_active_frames": 267,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "b207da3d-4baf-485a-98e1-657602479b3a",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 5.583831386798908,
+            "instrumental_sdr_db": 11.432252116454148,
+            "v_side_sdr_db": 3.578374400191673,
+            "i_side_sdr_db": 8.23229353363989,
+            "abs_vocal_bleed_coeff": 0.2568036375034027,
+            "signed_vocal_bleed_coeff": 0.2568036375034027,
+            "vocal_active_frames": 194,
+            "instrumental_active_frames": 287,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e1108928-9776-434c-bc57-c32dfdb7839c",
+            "artist_key": "houndedsoul",
+            "chunks": 124,
+            "vocal_sdr_db": 3.084580041633221,
+            "instrumental_sdr_db": 10.439939990941593,
+            "v_side_sdr_db": -0.576418577042321,
+            "i_side_sdr_db": 9.80198501074897,
+            "abs_vocal_bleed_coeff": 0.35875840760465944,
+            "signed_vocal_bleed_coeff": 0.35875840760465944,
+            "vocal_active_frames": 181,
+            "instrumental_active_frames": 240,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e9336d31-c0df-4c91-be2b-7c4420c9cd34",
+            "artist_key": "sunnysideup",
+            "chunks": 92,
+            "vocal_sdr_db": 11.810412743762138,
+            "instrumental_sdr_db": 15.84690673464107,
+            "v_side_sdr_db": 3.355327375575365,
+            "i_side_sdr_db": 11.331438160043925,
+            "abs_vocal_bleed_coeff": 0.03580082780333368,
+            "signed_vocal_bleed_coeff": 0.03580082780333368,
+            "vocal_active_frames": 115,
+            "instrumental_active_frames": 181,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f0c565c5-fc73-4da1-b979-0fac0167f671",
+            "artist_key": "sunnysideup",
+            "chunks": 30,
+            "vocal_sdr_db": 11.420713843171715,
+            "instrumental_sdr_db": 13.967732271801058,
+            "v_side_sdr_db": 1.9356040767212792,
+            "i_side_sdr_db": 11.467435367395233,
+            "abs_vocal_bleed_coeff": 0.062141085132117746,
+            "signed_vocal_bleed_coeff": 0.062141085132117746,
+            "vocal_active_frames": 34,
+            "instrumental_active_frames": 56,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f4d79498-4ba0-4813-9b9e-986374242573",
+            "artist_key": "andybennett",
+            "chunks": 114,
+            "vocal_sdr_db": 7.880274580501735,
+            "instrumental_sdr_db": 10.178054135256826,
+            "v_side_sdr_db": -2.4535882795637036,
+            "i_side_sdr_db": 7.560776867393349,
+            "abs_vocal_bleed_coeff": 0.09410542758116515,
+            "signed_vocal_bleed_coeff": 0.09410542758116515,
+            "vocal_active_frames": 201,
+            "instrumental_active_frames": 226,
+            "mixture_max_abs": 1.4901161193847656e-08
+          }
+        ],
+        "artist_macro": {
+          "vocal_sdr_db": 6.2081388262061665,
+          "instrumental_sdr_db": 12.144889481524737,
+          "v_side_sdr_db": 1.0162937565257424,
+          "i_side_sdr_db": 8.767086720811731,
+          "abs_vocal_bleed_coeff": 0.19305960559195623
+        },
+        "seconds": 118.35470579983667
+      },
+      "ema": {
+        "songs": [
+          {
+            "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+            "artist_key": "horizon",
+            "chunks": 124,
+            "vocal_sdr_db": 5.44318282216426,
+            "instrumental_sdr_db": 10.513345678046523,
+            "v_side_sdr_db": 2.388491862791701,
+            "i_side_sdr_db": 6.846354403063244,
+            "abs_vocal_bleed_coeff": 0.27753012536487676,
+            "signed_vocal_bleed_coeff": 0.27753012536487676,
+            "vocal_active_frames": 174,
+            "instrumental_active_frames": 242,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+            "artist_key": "sunnysideup",
+            "chunks": 28,
+            "vocal_sdr_db": 8.517818517053279,
+            "instrumental_sdr_db": 10.317564290124249,
+            "v_side_sdr_db": -0.22381629346306647,
+            "i_side_sdr_db": 9.886702725568568,
+            "abs_vocal_bleed_coeff": 0.08840098070549508,
+            "signed_vocal_bleed_coeff": 0.08840098070549508,
+            "vocal_active_frames": 40,
+            "instrumental_active_frames": 53,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+            "artist_key": "sunnysideup",
+            "chunks": 80,
+            "vocal_sdr_db": 13.574710966802602,
+            "instrumental_sdr_db": 13.446211547459367,
+            "v_side_sdr_db": 1.528677723106058,
+            "i_side_sdr_db": 11.179483009747395,
+            "abs_vocal_bleed_coeff": 0.0210893477006645,
+            "signed_vocal_bleed_coeff": 0.0210893477006645,
+            "vocal_active_frames": 124,
+            "instrumental_active_frames": 157,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "1ee489e8-55ad-4d4a-8277-24051b85c02d",
+            "artist_key": "strugzy",
+            "chunks": 96,
+            "vocal_sdr_db": 6.427827877559169,
+            "instrumental_sdr_db": 12.153542099082404,
+            "v_side_sdr_db": 4.488664069363155,
+            "i_side_sdr_db": 5.88916992520484,
+            "abs_vocal_bleed_coeff": 0.26442368676673733,
+            "signed_vocal_bleed_coeff": 0.26442368676673733,
+            "vocal_active_frames": 161,
+            "instrumental_active_frames": 188,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 11.053384140196494,
+            "instrumental_sdr_db": 14.90225062915965,
+            "v_side_sdr_db": 1.4605721236275353,
+            "i_side_sdr_db": 14.460300738220141,
+            "abs_vocal_bleed_coeff": 0.0524286014835741,
+            "signed_vocal_bleed_coeff": 0.0524286014835741,
+            "vocal_active_frames": 53,
+            "instrumental_active_frames": 89,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "378742ba-5ba8-44c2-9cfd-8a609decca57",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 9.51289330424374,
+            "instrumental_sdr_db": 14.147950531410881,
+            "v_side_sdr_db": 1.087453511134132,
+            "i_side_sdr_db": 11.908808180931718,
+            "abs_vocal_bleed_coeff": 0.09013324582839001,
+            "signed_vocal_bleed_coeff": 0.09013324582839001,
+            "vocal_active_frames": 54,
+            "instrumental_active_frames": 87,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "4999a0bf-a753-4e0e-85b1-690259dabf96",
+            "artist_key": "strugzy",
+            "chunks": 106,
+            "vocal_sdr_db": 5.430407848617045,
+            "instrumental_sdr_db": 11.403383419294851,
+            "v_side_sdr_db": 2.9356521545716907,
+            "i_side_sdr_db": 8.584514718645211,
+            "abs_vocal_bleed_coeff": 0.2504915200863608,
+            "signed_vocal_bleed_coeff": 0.2504915200863608,
+            "vocal_active_frames": 175,
+            "instrumental_active_frames": 202,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "793b98a0-c776-4943-87eb-b7e07e50f531",
+            "artist_key": "evolvinghabits",
+            "chunks": 96,
+            "vocal_sdr_db": 6.079106085241496,
+            "instrumental_sdr_db": 15.819486953600544,
+            "v_side_sdr_db": 4.171407816709373,
+            "i_side_sdr_db": 9.691071136202861,
+            "abs_vocal_bleed_coeff": 0.15529480843603088,
+            "signed_vocal_bleed_coeff": 0.15529480843603088,
+            "vocal_active_frames": 97,
+            "instrumental_active_frames": 191,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "810d7318-4c9e-4160-b147-bbdb65d41861",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 3.784147309243386,
+            "instrumental_sdr_db": 9.90622730062784,
+            "v_side_sdr_db": 1.0090974180518906,
+            "i_side_sdr_db": 7.072924911692359,
+            "abs_vocal_bleed_coeff": 0.38605185724495034,
+            "signed_vocal_bleed_coeff": 0.38605185724495034,
+            "vocal_active_frames": 246,
+            "instrumental_active_frames": 288,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+            "artist_key": "sunnysideup",
+            "chunks": 53,
+            "vocal_sdr_db": 9.560578727110489,
+            "instrumental_sdr_db": 50.95256027262786,
+            "v_side_sdr_db": 0.3958546716115824,
+            "i_side_sdr_db": 14.531003787309906,
+            "abs_vocal_bleed_coeff": 0.0704440555811434,
+            "signed_vocal_bleed_coeff": 0.0704440555811434,
+            "vocal_active_frames": 45,
+            "instrumental_active_frames": 104,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "9653a690-c28c-4e8f-962e-ff7ed18b8ee9",
+            "artist_key": "prorata",
+            "chunks": 136,
+            "vocal_sdr_db": 4.856810547971595,
+            "instrumental_sdr_db": 10.676122066645563,
+            "v_side_sdr_db": -0.4984163860570592,
+            "i_side_sdr_db": 8.514981721489324,
+            "abs_vocal_bleed_coeff": 0.18782490319455628,
+            "signed_vocal_bleed_coeff": 0.18782490319455628,
+            "vocal_active_frames": 218,
+            "instrumental_active_frames": 267,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "b207da3d-4baf-485a-98e1-657602479b3a",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 5.687493112948525,
+            "instrumental_sdr_db": 11.564651349111855,
+            "v_side_sdr_db": 3.747572649499914,
+            "i_side_sdr_db": 8.401491782948131,
+            "abs_vocal_bleed_coeff": 0.3083921941265606,
+            "signed_vocal_bleed_coeff": 0.3083921941265606,
+            "vocal_active_frames": 194,
+            "instrumental_active_frames": 287,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e1108928-9776-434c-bc57-c32dfdb7839c",
+            "artist_key": "houndedsoul",
+            "chunks": 124,
+            "vocal_sdr_db": 2.969229552853889,
+            "instrumental_sdr_db": 10.371630303503668,
+            "v_side_sdr_db": -0.5720507652615014,
+            "i_side_sdr_db": 9.806352822529789,
+            "abs_vocal_bleed_coeff": 0.370438181057919,
+            "signed_vocal_bleed_coeff": 0.370438181057919,
+            "vocal_active_frames": 181,
+            "instrumental_active_frames": 240,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e9336d31-c0df-4c91-be2b-7c4420c9cd34",
+            "artist_key": "sunnysideup",
+            "chunks": 92,
+            "vocal_sdr_db": 12.290786209660595,
+            "instrumental_sdr_db": 16.04755458128341,
+            "v_side_sdr_db": 3.7616338930484545,
+            "i_side_sdr_db": 11.737744677517014,
+            "abs_vocal_bleed_coeff": 0.032449135427392375,
+            "signed_vocal_bleed_coeff": 0.032449135427392375,
+            "vocal_active_frames": 115,
+            "instrumental_active_frames": 181,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f0c565c5-fc73-4da1-b979-0fac0167f671",
+            "artist_key": "sunnysideup",
+            "chunks": 30,
+            "vocal_sdr_db": 11.912880863629525,
+            "instrumental_sdr_db": 14.617079149500906,
+            "v_side_sdr_db": 2.5749713610761487,
+            "i_side_sdr_db": 12.106802651750105,
+            "abs_vocal_bleed_coeff": 0.05794748858484056,
+            "signed_vocal_bleed_coeff": 0.05794748858484056,
+            "vocal_active_frames": 34,
+            "instrumental_active_frames": 56,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f4d79498-4ba0-4813-9b9e-986374242573",
+            "artist_key": "andybennett",
+            "chunks": 114,
+            "vocal_sdr_db": 7.941959207448318,
+            "instrumental_sdr_db": 10.303834995455858,
+            "v_side_sdr_db": -1.975068573319381,
+            "i_side_sdr_db": 8.039296573637673,
+            "abs_vocal_bleed_coeff": 0.10154821933064188,
+            "signed_vocal_bleed_coeff": 0.10154821933064188,
+            "vocal_active_frames": 201,
+            "instrumental_active_frames": 226,
+            "mixture_max_abs": 1.4901161193847656e-08
+          }
+        ],
+        "artist_macro": {
+          "vocal_sdr_db": 6.237915709423503,
+          "instrumental_sdr_db": 12.687914026840014,
+          "v_side_sdr_db": 1.2474204678070955,
+          "i_side_sdr_db": 8.998213408765569,
+          "abs_vocal_bleed_coeff": 0.207934257329584
+        },
+        "seconds": 117.84642089996487
+      }
+    },
+    "selection": {
+      "candidates": {
+        "ema": {
+          "eligible": false,
+          "failed_guardrails": [
+            "instrumental_sdr_db",
+            "v_side_sdr_db",
+            "i_side_sdr_db",
+            "abs_vocal_bleed_coeff"
+          ]
+        },
+        "raw": {
+          "eligible": false,
+          "failed_guardrails": [
+            "instrumental_sdr_db",
+            "v_side_sdr_db",
+            "i_side_sdr_db",
+            "abs_vocal_bleed_coeff"
+          ]
+        }
+      },
+      "best_overall": {
+        "step": 6000,
+        "weights": "ema",
+        "vocal_sdr_db": 6.237915709423503
+      },
+      "best_qualified": null,
+      "anchor_step": null,
+      "anchor_score": null,
+      "stale_validations": 0,
+      "stop": false
+    }
+  },
+  "exp09_development_aggregate": {
+    "vocal_sdr_db": {
+      "median": 8.109199874183243,
+      "artist_macro": 7.088375763547546,
+      "songs": 16,
+      "artists": 7
+    },
+    "vocal_si_sdr_db": {
+      "median": 7.490202112382347,
+      "artist_macro": 6.06776397374663,
+      "songs": 16,
+      "artists": 7
+    },
+    "instrumental_sdr_db": {
+      "median": 13.051012985419804,
+      "artist_macro": 13.564630731945082,
+      "songs": 16,
+      "artists": 7
+    },
+    "instrumental_si_sdr_db": {
+      "median": 12.83386750434703,
+      "artist_macro": 13.34424951009744,
+      "songs": 16,
+      "artists": 7
+    },
+    "vocal_bleed_coeff": {
+      "median": 0.11976541301696778,
+      "artist_macro": 0.17831817448623752,
+      "songs": 16,
+      "artists": 7
+    },
+    "abs_vocal_bleed_coeff": {
+      "median": 0.11976541301696778,
+      "artist_macro": 0.17831817448623752,
+      "songs": 16,
+      "artists": 7
+    },
+    "vocal_bleed_energy_pct": {
+      "median": 1.5251859258156708,
+      "artist_macro": 3.9246611043957595,
+      "songs": 16,
+      "artists": 7
+    },
+    "instrumental_bleed_coeff": {
+      "median": 0.05424361620798744,
+      "artist_macro": 0.06961428097100812,
+      "songs": 16,
+      "artists": 7
+    },
+    "vocal_retention": {
+      "median": 0.8802345869979777,
+      "artist_macro": 0.8216818255194303,
+      "songs": 16,
+      "artists": 7
+    },
+    "mixture_max_abs": {
+      "median": 1.4901161193847656e-08,
+      "artist_macro": 1.733400383774115e-08,
+      "songs": 16,
+      "artists": 7
+    },
+    "mixture_nrmse": {
+      "median": 7.602416680529554e-09,
+      "artist_macro": 7.472763165164727e-09,
+      "songs": 16,
+      "artists": 7
+    },
+    "mixture_interior_max_abs": {
+      "median": 1.4901161193847656e-08,
+      "artist_macro": 1.733400383774115e-08,
+      "songs": 16,
+      "artists": 7
+    },
+    "below_threshold_vocal_rms": {
+      "median": 0.0024025500752031803,
+      "artist_macro": 0.00405161384097934,
+      "songs": 16,
+      "artists": 7
+    },
+    "buried_vocal_sdr_db": {
+      "median": 2.094126512859297,
+      "artist_macro": 2.5393231321137466,
+      "songs": 14,
+      "artists": 7
+    },
+    "buried_frames": {
+      "median": 7.0,
+      "artist_macro": 13.482993197278912,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_active_frames": {
+      "median": 142.5,
+      "artist_macro": 162.29931972789115,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_level_error_db": {
+      "median": -0.339988141501363,
+      "artist_macro": -0.558605040551476,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_gain_coeff": {
+      "median": 0.8802345869979777,
+      "artist_macro": 0.8216818255194303,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_side_sdr_db": {
+      "median": 1.9821449320386362,
+      "artist_macro": 1.739874406657771,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_side_level_error_db": {
+      "median": 0.7952185357935462,
+      "artist_macro": 0.5109060698457144,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_peak": {
+      "median": 0.25471481680870056,
+      "artist_macro": 0.290898815608349,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_over_full_scale_pct": {
+      "median": 0.0,
+      "artist_macro": 0.0,
+      "songs": 16,
+      "artists": 7
+    },
+    "v_first_difference_level_error_db": {
+      "median": -0.5863424129579491,
+      "artist_macro": -0.987273240330155,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_active_frames": {
+      "median": 189.5,
+      "artist_macro": 213.59863945578232,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_level_error_db": {
+      "median": -0.18778565858645607,
+      "artist_macro": -0.35272670421791663,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_gain_coeff": {
+      "median": 0.9457563837933758,
+      "artist_macro": 0.9303857190307916,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_side_sdr_db": {
+      "median": 10.093690427331364,
+      "artist_macro": 9.490667313109174,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_side_level_error_db": {
+      "median": -0.5921659021785933,
+      "artist_macro": -0.9340333949055496,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_peak": {
+      "median": 0.586611807346344,
+      "artist_macro": 0.553560380424772,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_over_full_scale_pct": {
+      "median": 0.0,
+      "artist_macro": 0.0,
+      "songs": 16,
+      "artists": 7
+    },
+    "i_first_difference_level_error_db": {
+      "median": -0.6137936809006952,
+      "artist_macro": -0.8814835986722096,
+      "songs": 16,
+      "artists": 7
+    }
+  },
+  "final_validation": {
+    "step": 24000,
+    "validation": {
+      "raw": {
+        "songs": [
+          {
+            "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+            "artist_key": "horizon",
+            "chunks": 124,
+            "vocal_sdr_db": 5.986329113143456,
+            "instrumental_sdr_db": 11.601170374315188,
+            "v_side_sdr_db": 2.55020804277311,
+            "i_side_sdr_db": 7.0080702444913126,
+            "abs_vocal_bleed_coeff": 0.23549651364509597,
+            "signed_vocal_bleed_coeff": 0.23549651364509597,
+            "vocal_active_frames": 174,
+            "instrumental_active_frames": 242,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+            "artist_key": "sunnysideup",
+            "chunks": 28,
+            "vocal_sdr_db": 9.865121253747423,
+            "instrumental_sdr_db": 11.68729069773342,
+            "v_side_sdr_db": 0.9623822690461227,
+            "i_side_sdr_db": 11.072901288077757,
+            "abs_vocal_bleed_coeff": 0.08963063073748505,
+            "signed_vocal_bleed_coeff": 0.08963063073748505,
+            "vocal_active_frames": 40,
+            "instrumental_active_frames": 53,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+            "artist_key": "sunnysideup",
+            "chunks": 80,
+            "vocal_sdr_db": 14.47874804633181,
+            "instrumental_sdr_db": 13.995941980312846,
+            "v_side_sdr_db": 1.4563973303743702,
+            "i_side_sdr_db": 11.107202617015709,
+            "abs_vocal_bleed_coeff": 0.0376825500352218,
+            "signed_vocal_bleed_coeff": 0.0376825500352218,
+            "vocal_active_frames": 124,
+            "instrumental_active_frames": 157,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "1ee489e8-55ad-4d4a-8277-24051b85c02d",
+            "artist_key": "strugzy",
+            "chunks": 96,
+            "vocal_sdr_db": 7.417630877663674,
+            "instrumental_sdr_db": 13.245807722051634,
+            "v_side_sdr_db": 5.220633661623575,
+            "i_side_sdr_db": 6.621139071322818,
+            "abs_vocal_bleed_coeff": 0.19123729916857862,
+            "signed_vocal_bleed_coeff": 0.19123729916857862,
+            "vocal_active_frames": 161,
+            "instrumental_active_frames": 188,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 12.010461513149744,
+            "instrumental_sdr_db": 15.999049613790815,
+            "v_side_sdr_db": 2.025921173871128,
+            "i_side_sdr_db": 15.025649402957274,
+            "abs_vocal_bleed_coeff": 0.05876520307731961,
+            "signed_vocal_bleed_coeff": 0.05876520307731961,
+            "vocal_active_frames": 53,
+            "instrumental_active_frames": 89,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "378742ba-5ba8-44c2-9cfd-8a609decca57",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 10.924856442146556,
+            "instrumental_sdr_db": 16.51374463137863,
+            "v_side_sdr_db": 1.9383686902061443,
+            "i_side_sdr_db": 12.759723872083999,
+            "abs_vocal_bleed_coeff": 0.06270935452375598,
+            "signed_vocal_bleed_coeff": 0.06270935452375598,
+            "vocal_active_frames": 54,
+            "instrumental_active_frames": 87,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "4999a0bf-a753-4e0e-85b1-690259dabf96",
+            "artist_key": "strugzy",
+            "chunks": 106,
+            "vocal_sdr_db": 6.670648432356563,
+            "instrumental_sdr_db": 12.24042545166545,
+            "v_side_sdr_db": 3.3131194128989088,
+            "i_side_sdr_db": 8.96198197697243,
+            "abs_vocal_bleed_coeff": 0.2060017553759192,
+            "signed_vocal_bleed_coeff": 0.2060017553759192,
+            "vocal_active_frames": 175,
+            "instrumental_active_frames": 202,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "793b98a0-c776-4943-87eb-b7e07e50f531",
+            "artist_key": "evolvinghabits",
+            "chunks": 96,
+            "vocal_sdr_db": 7.0584809675002536,
+            "instrumental_sdr_db": 19.355837490894633,
+            "v_side_sdr_db": 4.819774485652669,
+            "i_side_sdr_db": 10.339437805146156,
+            "abs_vocal_bleed_coeff": 0.14990019529645052,
+            "signed_vocal_bleed_coeff": 0.14990019529645052,
+            "vocal_active_frames": 97,
+            "instrumental_active_frames": 191,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "810d7318-4c9e-4160-b147-bbdb65d41861",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 4.83132140711079,
+            "instrumental_sdr_db": 11.243103749363286,
+            "v_side_sdr_db": 1.7072549940259463,
+            "i_side_sdr_db": 7.7710824876664155,
+            "abs_vocal_bleed_coeff": 0.2740120293140497,
+            "signed_vocal_bleed_coeff": 0.2740120293140497,
+            "vocal_active_frames": 246,
+            "instrumental_active_frames": 288,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+            "artist_key": "sunnysideup",
+            "chunks": 53,
+            "vocal_sdr_db": 10.95926067774089,
+            "instrumental_sdr_db": 29.548117104918436,
+            "v_side_sdr_db": 1.6055564093038037,
+            "i_side_sdr_db": 15.740705134443056,
+            "abs_vocal_bleed_coeff": 0.06737410814686602,
+            "signed_vocal_bleed_coeff": 0.06737410814686602,
+            "vocal_active_frames": 45,
+            "instrumental_active_frames": 104,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "9653a690-c28c-4e8f-962e-ff7ed18b8ee9",
+            "artist_key": "prorata",
+            "chunks": 136,
+            "vocal_sdr_db": 5.933722212252885,
+            "instrumental_sdr_db": 11.862488457474088,
+            "v_side_sdr_db": 0.5141315457488193,
+            "i_side_sdr_db": 9.527529653295202,
+            "abs_vocal_bleed_coeff": 0.18516923725766754,
+            "signed_vocal_bleed_coeff": 0.18516923725766754,
+            "vocal_active_frames": 218,
+            "instrumental_active_frames": 267,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "b207da3d-4baf-485a-98e1-657602479b3a",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 6.196537567343684,
+            "instrumental_sdr_db": 12.856218248787975,
+            "v_side_sdr_db": 3.488227482803585,
+            "i_side_sdr_db": 8.142146169174968,
+            "abs_vocal_bleed_coeff": 0.30170018782230146,
+            "signed_vocal_bleed_coeff": 0.30170018782230146,
+            "vocal_active_frames": 194,
+            "instrumental_active_frames": 287,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e1108928-9776-434c-bc57-c32dfdb7839c",
+            "artist_key": "houndedsoul",
+            "chunks": 124,
+            "vocal_sdr_db": 3.032733190330734,
+            "instrumental_sdr_db": 10.568391220235128,
+            "v_side_sdr_db": -0.5304605382747201,
+            "i_side_sdr_db": 9.847943049516571,
+            "abs_vocal_bleed_coeff": 0.3081545995381556,
+            "signed_vocal_bleed_coeff": 0.3081545995381556,
+            "vocal_active_frames": 181,
+            "instrumental_active_frames": 240,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e9336d31-c0df-4c91-be2b-7c4420c9cd34",
+            "artist_key": "sunnysideup",
+            "chunks": 92,
+            "vocal_sdr_db": 13.274198453475545,
+            "instrumental_sdr_db": 17.474686507682694,
+            "v_side_sdr_db": 5.032328042053157,
+            "i_side_sdr_db": 13.008438826521719,
+            "abs_vocal_bleed_coeff": 0.04305538739292816,
+            "signed_vocal_bleed_coeff": 0.04305538739292816,
+            "vocal_active_frames": 115,
+            "instrumental_active_frames": 181,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f0c565c5-fc73-4da1-b979-0fac0167f671",
+            "artist_key": "sunnysideup",
+            "chunks": 30,
+            "vocal_sdr_db": 13.029079552265049,
+            "instrumental_sdr_db": 15.412163520749655,
+            "v_side_sdr_db": 3.2067078232010378,
+            "i_side_sdr_db": 12.738539113874992,
+            "abs_vocal_bleed_coeff": 0.05500078223604803,
+            "signed_vocal_bleed_coeff": 0.05500078223604803,
+            "vocal_active_frames": 34,
+            "instrumental_active_frames": 56,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f4d79498-4ba0-4813-9b9e-986374242573",
+            "artist_key": "andybennett",
+            "chunks": 114,
+            "vocal_sdr_db": 8.800768870702813,
+            "instrumental_sdr_db": 11.28941809305962,
+            "v_side_sdr_db": -1.791335414801983,
+            "i_side_sdr_db": 8.223030013265696,
+            "abs_vocal_bleed_coeff": 0.07680674947156814,
+            "signed_vocal_bleed_coeff": 0.07680674947156814,
+            "vocal_active_frames": 201,
+            "instrumental_active_frames": 226,
+            "mixture_max_abs": 1.4901161193847656e-08
+          }
+        ],
+        "artist_macro": {
+          "vocal_sdr_db": 7.088375763547548,
+          "instrumental_sdr_db": 13.564630731945082,
+          "v_side_sdr_db": 1.739874406657771,
+          "i_side_sdr_db": 9.490667313109174,
+          "abs_vocal_bleed_coeff": 0.1783181744862375
+        },
+        "seconds": 117.20642969990149
+      },
+      "ema": {
+        "songs": [
+          {
+            "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+            "artist_key": "horizon",
+            "chunks": 124,
+            "vocal_sdr_db": 5.8839902481918305,
+            "instrumental_sdr_db": 11.326533648969427,
+            "v_side_sdr_db": 2.4250517441570882,
+            "i_side_sdr_db": 6.882914284428631,
+            "abs_vocal_bleed_coeff": 0.21835347905413724,
+            "signed_vocal_bleed_coeff": 0.21835347905413724,
+            "vocal_active_frames": 174,
+            "instrumental_active_frames": 242,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+            "artist_key": "sunnysideup",
+            "chunks": 28,
+            "vocal_sdr_db": 9.8967902972767,
+            "instrumental_sdr_db": 11.71048316628897,
+            "v_side_sdr_db": 0.8880909860879959,
+            "i_side_sdr_db": 10.998610005119628,
+            "abs_vocal_bleed_coeff": 0.09592296459222287,
+            "signed_vocal_bleed_coeff": 0.09592296459222287,
+            "vocal_active_frames": 40,
+            "instrumental_active_frames": 53,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+            "artist_key": "sunnysideup",
+            "chunks": 80,
+            "vocal_sdr_db": 14.67711415616596,
+            "instrumental_sdr_db": 14.400406710806674,
+            "v_side_sdr_db": 2.4666834509771705,
+            "i_side_sdr_db": 12.117488737618507,
+            "abs_vocal_bleed_coeff": 0.035084449409732814,
+            "signed_vocal_bleed_coeff": 0.035084449409732814,
+            "vocal_active_frames": 124,
+            "instrumental_active_frames": 157,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "1ee489e8-55ad-4d4a-8277-24051b85c02d",
+            "artist_key": "strugzy",
+            "chunks": 96,
+            "vocal_sdr_db": 7.303723331255624,
+            "instrumental_sdr_db": 13.23192373015971,
+            "v_side_sdr_db": 5.242360711647543,
+            "i_side_sdr_db": 6.642866121346787,
+            "abs_vocal_bleed_coeff": 0.16899072889876818,
+            "signed_vocal_bleed_coeff": 0.16899072889876818,
+            "vocal_active_frames": 161,
+            "instrumental_active_frames": 188,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 12.121361836103642,
+            "instrumental_sdr_db": 16.09446521682547,
+            "v_side_sdr_db": 2.15440219690735,
+            "i_side_sdr_db": 15.154130425993497,
+            "abs_vocal_bleed_coeff": 0.05301513409771375,
+            "signed_vocal_bleed_coeff": 0.05301513409771375,
+            "vocal_active_frames": 53,
+            "instrumental_active_frames": 89,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "378742ba-5ba8-44c2-9cfd-8a609decca57",
+            "artist_key": "sunnysideup",
+            "chunks": 45,
+            "vocal_sdr_db": 10.83471707586244,
+            "instrumental_sdr_db": 16.37833688111346,
+            "v_side_sdr_db": 2.0647481989816416,
+            "i_side_sdr_db": 12.886102868779227,
+            "abs_vocal_bleed_coeff": 0.07321348050626522,
+            "signed_vocal_bleed_coeff": 0.07321348050626522,
+            "vocal_active_frames": 54,
+            "instrumental_active_frames": 87,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "4999a0bf-a753-4e0e-85b1-690259dabf96",
+            "artist_key": "strugzy",
+            "chunks": 106,
+            "vocal_sdr_db": 6.780706774564287,
+            "instrumental_sdr_db": 12.343251646424157,
+            "v_side_sdr_db": 3.316847651876984,
+            "i_side_sdr_db": 8.965710215950505,
+            "abs_vocal_bleed_coeff": 0.1973566920827061,
+            "signed_vocal_bleed_coeff": 0.1973566920827061,
+            "vocal_active_frames": 175,
+            "instrumental_active_frames": 202,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "793b98a0-c776-4943-87eb-b7e07e50f531",
+            "artist_key": "evolvinghabits",
+            "chunks": 96,
+            "vocal_sdr_db": 7.065691372458351,
+            "instrumental_sdr_db": 18.779882683488374,
+            "v_side_sdr_db": 4.802950732267292,
+            "i_side_sdr_db": 10.322614051760779,
+            "abs_vocal_bleed_coeff": 0.1347210177287174,
+            "signed_vocal_bleed_coeff": 0.1347210177287174,
+            "vocal_active_frames": 97,
+            "instrumental_active_frames": 191,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "810d7318-4c9e-4160-b147-bbdb65d41861",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 4.719525205410876,
+            "instrumental_sdr_db": 11.233205636050702,
+            "v_side_sdr_db": 1.596030358322409,
+            "i_side_sdr_db": 7.65985824754093,
+            "abs_vocal_bleed_coeff": 0.2652824239835254,
+            "signed_vocal_bleed_coeff": 0.2652824239835254,
+            "vocal_active_frames": 246,
+            "instrumental_active_frames": 288,
+            "mixture_max_abs": 2.9802322387695312e-08
+          },
+          {
+            "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+            "artist_key": "sunnysideup",
+            "chunks": 53,
+            "vocal_sdr_db": 10.902020135379287,
+            "instrumental_sdr_db": 36.888426298824186,
+            "v_side_sdr_db": 2.1340589850787204,
+            "i_side_sdr_db": 16.269208100777043,
+            "abs_vocal_bleed_coeff": 0.07081052300303829,
+            "signed_vocal_bleed_coeff": 0.07081052300303829,
+            "vocal_active_frames": 45,
+            "instrumental_active_frames": 104,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "9653a690-c28c-4e8f-962e-ff7ed18b8ee9",
+            "artist_key": "prorata",
+            "chunks": 136,
+            "vocal_sdr_db": 5.866206157641853,
+            "instrumental_sdr_db": 11.801170573194597,
+            "v_side_sdr_db": 0.31960201225325996,
+            "i_side_sdr_db": 9.333000119799644,
+            "abs_vocal_bleed_coeff": 0.16687044482994118,
+            "signed_vocal_bleed_coeff": 0.16687044482994118,
+            "vocal_active_frames": 218,
+            "instrumental_active_frames": 267,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "b207da3d-4baf-485a-98e1-657602479b3a",
+            "artist_key": "horizon",
+            "chunks": 145,
+            "vocal_sdr_db": 6.080177044908721,
+            "instrumental_sdr_db": 12.649016948802407,
+            "v_side_sdr_db": 3.1054759711604114,
+            "i_side_sdr_db": 7.759395513970188,
+            "abs_vocal_bleed_coeff": 0.3042590357768044,
+            "signed_vocal_bleed_coeff": 0.3042590357768044,
+            "vocal_active_frames": 194,
+            "instrumental_active_frames": 287,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e1108928-9776-434c-bc57-c32dfdb7839c",
+            "artist_key": "houndedsoul",
+            "chunks": 124,
+            "vocal_sdr_db": 2.8648582212218003,
+            "instrumental_sdr_db": 10.49112948197699,
+            "v_side_sdr_db": -1.0868509308220156,
+            "i_side_sdr_db": 9.291552656969275,
+            "abs_vocal_bleed_coeff": 0.27588177376652445,
+            "signed_vocal_bleed_coeff": 0.27588177376652445,
+            "vocal_active_frames": 181,
+            "instrumental_active_frames": 240,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "e9336d31-c0df-4c91-be2b-7c4420c9cd34",
+            "artist_key": "sunnysideup",
+            "chunks": 92,
+            "vocal_sdr_db": 13.288312753654882,
+            "instrumental_sdr_db": 17.437728268892183,
+            "v_side_sdr_db": 5.070532887757263,
+            "i_side_sdr_db": 13.046643672225823,
+            "abs_vocal_bleed_coeff": 0.042067083673019666,
+            "signed_vocal_bleed_coeff": 0.042067083673019666,
+            "vocal_active_frames": 115,
+            "instrumental_active_frames": 181,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f0c565c5-fc73-4da1-b979-0fac0167f671",
+            "artist_key": "sunnysideup",
+            "chunks": 30,
+            "vocal_sdr_db": 13.117636170269545,
+            "instrumental_sdr_db": 15.523947758103795,
+            "v_side_sdr_db": 3.3145536427906985,
+            "i_side_sdr_db": 12.846384933464652,
+            "abs_vocal_bleed_coeff": 0.055359880016269826,
+            "signed_vocal_bleed_coeff": 0.055359880016269826,
+            "vocal_active_frames": 34,
+            "instrumental_active_frames": 56,
+            "mixture_max_abs": 1.4901161193847656e-08
+          },
+          {
+            "uuid": "f4d79498-4ba0-4813-9b9e-986374242573",
+            "artist_key": "andybennett",
+            "chunks": 114,
+            "vocal_sdr_db": 9.018478043884578,
+            "instrumental_sdr_db": 11.342165099830556,
+            "v_side_sdr_db": -1.7181993155461317,
+            "i_side_sdr_db": 8.29616583141092,
+            "abs_vocal_bleed_coeff": 0.07413482679136832,
+            "signed_vocal_bleed_coeff": 0.07413482679136832,
+            "vocal_active_frames": 201,
+            "instrumental_active_frames": 226,
+            "mixture_max_abs": 1.4901161193847656e-08
+          }
+        ],
+        "artist_macro": {
+          "vocal_sdr_db": 7.076912452885474,
+          "instrumental_sdr_db": 13.6122675006922,
+          "v_side_sdr_db": 1.6510500533294554,
+          "i_side_sdr_db": 9.40184299288359,
+          "abs_vocal_bleed_coeff": 0.16545647866223887
+        },
+        "seconds": 117.64834519987926
+      }
+    },
+    "selection": {
+      "candidates": {
+        "ema": {
+          "eligible": false,
+          "failed_guardrails": [
+            "instrumental_sdr_db",
+            "v_side_sdr_db",
+            "i_side_sdr_db"
+          ]
+        },
+        "raw": {
+          "eligible": false,
+          "failed_guardrails": [
+            "instrumental_sdr_db",
+            "v_side_sdr_db",
+            "i_side_sdr_db"
+          ]
+        }
+      },
+      "best_overall": {
+        "step": 24000,
+        "weights": "raw",
+        "vocal_sdr_db": 7.088375763547548
+      },
+      "best_qualified": null,
+      "anchor_step": null,
+      "anchor_score": null,
+      "stale_validations": 0,
+      "stop": false
+    }
+  },
+  "completion": {
+    "step": 24000,
+    "reason": "max_updates",
+    "selection": {
+      "candidates": {
+        "ema": {
+          "eligible": false,
+          "failed_guardrails": [
+            "instrumental_sdr_db",
+            "v_side_sdr_db",
+            "i_side_sdr_db"
+          ]
+        },
+        "raw": {
+          "eligible": false,
+          "failed_guardrails": [
+            "instrumental_sdr_db",
+            "v_side_sdr_db",
+            "i_side_sdr_db"
+          ]
+        }
+      },
+      "best_overall": {
+        "step": 24000,
+        "weights": "raw",
+        "vocal_sdr_db": 7.088375763547548
+      },
+      "best_qualified": null,
+      "anchor_step": null,
+      "anchor_score": null,
+      "stale_validations": 0,
+      "stop": false
+    },
+    "qualification_status": "no_candidate_qualified"
+  },
+  "resources": {
+    "update_seconds": {
+      "p05": 0.540170504944399,
+      "p50": 0.5467455002944916,
+      "p95": 0.5982689450262114
+    },
+    "validation_seconds": {
+      "raw": {
+        "p05": 117.20885653488804,
+        "p50": 117.78695635008626,
+        "p95": 122.71092349530663
+      },
+      "ema": {
+        "p05": 117.21379979001358,
+        "p50": 117.66016729990952,
+        "p95": 121.0882601648569
+      }
+    },
+    "peak_allocated_GiB": 2.1331357955932617,
+    "peak_reserved_GiB": 3.0,
+    "training_loop_seconds": 13275.583396193106,
+    "step6000_training_loop_seconds": 3410.777772691101,
+    "step6000_validation_seconds": 1450.4478618991561,
+    "validation_seconds_sum": 5691.267587601207
+  }
+}

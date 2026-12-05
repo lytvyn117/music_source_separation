@@ -1,0 +1,112 @@
+{
+  "batch": 368,
+  "exception": "PilotSafetyStop: active_amplification_change_db 3.3730 exceeds 3 dB",
+  "expected_exception": "PilotSafetyStop: active_amplification_change_db 3.3730 exceeds 3 dB",
+  "match_to_logged_precision": true,
+  "sentinels": {
+    "100": {
+      "original": "0.032436",
+      "replay": "0.032436"
+    },
+    "200": {
+      "original": "0.034553",
+      "replay": "0.034553"
+    },
+    "300": {
+      "original": "0.034584",
+      "replay": "0.034584"
+    }
+  },
+  "stats": {
+    "complex": 0.041153982281684875,
+    "waveform_l1": 0.01901070773601532,
+    "mr_stft": 0.11978045105934143,
+    "leakage": 0.3480569124221802,
+    "total": 0.06517187505960464,
+    "correction_magnitude_ratio": 0.4679000675678253,
+    "correction_energy_ratio": 0.005052903201431036,
+    "complex_max_abs": 7.62939453125e-06,
+    "complex_max_error_to_bound": 0.14614607393741608,
+    "complex_violations": 0,
+    "waveform_max_abs": 4.172325134277344e-07,
+    "waveform_nrmse_pct": 2.4577459115581767e-05,
+    "waveform_peak": 0.9779425263404846,
+    "clipped_samples": 0,
+    "clipped_sample_pct": 0.0,
+    "mixture_output_gain_db": -1.2942986131747602e-06,
+    "nonfinite_count": 0,
+    "spectral_amplification_vs_v0_max": 1132.825927734375,
+    "spectral_amplification_vs_v0_p95": 26.40694236755371,
+    "spectral_amplification_vs_v0_p99": 61.41166687011719,
+    "spectral_amplification_vs_mixture_max": 4.3584489822387695,
+    "spectral_amplification_vs_mixture_p95": 1.0196044445037842,
+    "spectral_amplification_vs_mixture_p99": 1.233054757118225,
+    "spectral_amplification_active_bin_count": 1774355,
+    "vocal_output_gain_db": -1.5618822574615479,
+    "instrumental_output_gain_db": -0.22227056324481964,
+    "active_amplification_change_db": 3.3729710578918457,
+    "high_amplification_change_db": 0.14294008910655975,
+    "final_gradient_norm": 0.1552227884531021,
+    "upstream_gradient_norm": 0.0017703705234453082,
+    "total_gradient_norm": 0.15523288397419785,
+    "gradient_clip_event": 0,
+    "nonfinite_gradients": 0
+  },
+  "source_reads": [
+    [
+      [
+        "Jokers, Jacks & Kings - Sea Of Leaves.stem",
+        "vocals.wav",
+        5751313
+      ],
+      [
+        "Jokers, Jacks & Kings - Sea Of Leaves.stem",
+        "instrumental.wav",
+        5751313
+      ]
+    ],
+    [
+      [
+        "Triviul - Dorothy.stem",
+        "vocals.wav",
+        3816684
+      ],
+      [
+        "Secret Mountains - High Horse.stem",
+        "instrumental.wav",
+        7620600
+      ]
+    ],
+    [
+      [
+        "Sweet Lights - You Let Me Down.stem",
+        "vocals.wav",
+        8630567
+      ],
+      [
+        "Sweet Lights - You Let Me Down.stem",
+        "instrumental.wav",
+        8630567
+      ]
+    ],
+    [
+      [
+        "Young Griffo - Blood To Bone.stem",
+        "vocals.wav",
+        3808186
+      ],
+      [
+        "Young Griffo - Blood To Bone.stem",
+        "instrumental.wav",
+        3808186
+      ]
+    ]
+  ],
+  "seconds": 120.55348350014538,
+  "allocated_gib": 5.675886154174805,
+  "reserved_gib": 6.228515625,
+  "torch_version": "2.7.1+cu128",
+  "cuda_version": "12.8",
+  "originals_unchanged": true,
+  "protected_unchanged": true
+}

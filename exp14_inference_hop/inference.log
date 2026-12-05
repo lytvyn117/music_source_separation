@@ -1,0 +1,73 @@
+run: SHA-256 verified, both states finite and strict-loadable, 16 songs / 7 artists, 11070 MiB free GPU, 131.13 GiB free disk
+Starting RAW 2s
+RAW 2s  1/16 01c8ba69-8eee-485b-bab0-41a76f9e8892 124 chunks 8.968s
+RAW 2s  2/16 06bfc6e7-e5ac-4827-bf8e-ffaf1675872f 28 chunks 2.030s
+RAW 2s  3/16 152d4f5d-4093-4fa4-a4a4-8a9b3502d89d 80 chunks 5.994s
+RAW 2s  4/16 1ee489e8-55ad-4d4a-8277-24051b85c02d 96 chunks 7.042s
+RAW 2s  5/16 334ed0e5-1761-4ee9-9d39-a555eb9b64a0 45 chunks 3.272s
+RAW 2s  6/16 378742ba-5ba8-44c2-9cfd-8a609decca57 45 chunks 3.280s
+RAW 2s  7/16 4999a0bf-a753-4e0e-85b1-690259dabf96 106 chunks 7.727s
+RAW 2s  8/16 793b98a0-c776-4943-87eb-b7e07e50f531 96 chunks 6.998s
+RAW 2s  9/16 810d7318-4c9e-4160-b147-bbdb65d41861 145 chunks 10.602s
+RAW 2s 10/16 8a6c9c1f-4865-404f-a805-1949de36a33c 53 chunks 3.871s
+RAW 2s 11/16 9653a690-c28c-4e8f-962e-ff7ed18b8ee9 136 chunks 9.891s
+RAW 2s 12/16 b207da3d-4baf-485a-98e1-657602479b3a 145 chunks 10.572s
+RAW 2s 13/16 e1108928-9776-434c-bc57-c32dfdb7839c 124 chunks 9.108s
+RAW 2s 14/16 e9336d31-c0df-4c91-be2b-7c4420c9cd34 92 chunks 6.697s
+RAW 2s 15/16 f0c565c5-fc73-4da1-b979-0fac0167f671 30 chunks 2.183s
+RAW 2s 16/16 f4d79498-4ba0-4813-9b9e-986374242573 114 chunks 8.327s
+Saved arm_raw_2s.json
+Starting RAW 1s
+RAW 1s  1/16 01c8ba69-8eee-485b-bab0-41a76f9e8892 246 chunks 18.521s
+RAW 1s  2/16 06bfc6e7-e5ac-4827-bf8e-ffaf1675872f 54 chunks 3.932s
+RAW 1s  3/16 152d4f5d-4093-4fa4-a4a4-8a9b3502d89d 158 chunks 11.529s
+RAW 1s  4/16 1ee489e8-55ad-4d4a-8277-24051b85c02d 190 chunks 13.848s
+RAW 1s  5/16 334ed0e5-1761-4ee9-9d39-a555eb9b64a0 89 chunks 6.746s
+RAW 1s  6/16 378742ba-5ba8-44c2-9cfd-8a609decca57 89 chunks 6.570s
+RAW 1s  7/16 4999a0bf-a753-4e0e-85b1-690259dabf96 211 chunks 15.425s
+RAW 1s  8/16 793b98a0-c776-4943-87eb-b7e07e50f531 191 chunks 13.945s
+RAW 1s  9/16 810d7318-4c9e-4160-b147-bbdb65d41861 289 chunks 21.102s
+RAW 1s 10/16 8a6c9c1f-4865-404f-a805-1949de36a33c 104 chunks 7.582s
+RAW 1s 11/16 9653a690-c28c-4e8f-962e-ff7ed18b8ee9 270 chunks 19.691s
+RAW 1s 12/16 b207da3d-4baf-485a-98e1-657602479b3a 289 chunks 21.110s
+RAW 1s 13/16 e1108928-9776-434c-bc57-c32dfdb7839c 247 chunks 18.339s
+RAW 1s 14/16 e9336d31-c0df-4c91-be2b-7c4420c9cd34 183 chunks 13.374s
+RAW 1s 15/16 f0c565c5-fc73-4da1-b979-0fac0167f671 58 chunks 4.231s
+RAW 1s 16/16 f4d79498-4ba0-4813-9b9e-986374242573 227 chunks 16.540s
+Saved arm_raw_1s.json
+Starting EMA 1s
+EMA 1s  1/16 01c8ba69-8eee-485b-bab0-41a76f9e8892 246 chunks 17.947s
+EMA 1s  2/16 06bfc6e7-e5ac-4827-bf8e-ffaf1675872f 54 chunks 3.931s
+EMA 1s  3/16 152d4f5d-4093-4fa4-a4a4-8a9b3502d89d 158 chunks 11.505s
+EMA 1s  4/16 1ee489e8-55ad-4d4a-8277-24051b85c02d 190 chunks 13.986s
+EMA 1s  5/16 334ed0e5-1761-4ee9-9d39-a555eb9b64a0 89 chunks 6.496s
+EMA 1s  6/16 378742ba-5ba8-44c2-9cfd-8a609decca57 89 chunks 6.494s
+EMA 1s  7/16 4999a0bf-a753-4e0e-85b1-690259dabf96 211 chunks 15.884s
+EMA 1s  8/16 793b98a0-c776-4943-87eb-b7e07e50f531 191 chunks 13.916s
+EMA 1s  9/16 810d7318-4c9e-4160-b147-bbdb65d41861 289 chunks 21.693s
+EMA 1s 10/16 8a6c9c1f-4865-404f-a805-1949de36a33c 104 chunks 7.583s
+EMA 1s 11/16 9653a690-c28c-4e8f-962e-ff7ed18b8ee9 270 chunks 19.674s
+EMA 1s 12/16 b207da3d-4baf-485a-98e1-657602479b3a 289 chunks 21.359s
+EMA 1s 13/16 e1108928-9776-434c-bc57-c32dfdb7839c 247 chunks 18.085s
+EMA 1s 14/16 e9336d31-c0df-4c91-be2b-7c4420c9cd34 183 chunks 13.771s
+EMA 1s 15/16 f0c565c5-fc73-4da1-b979-0fac0167f671 58 chunks 4.237s
+EMA 1s 16/16 f4d79498-4ba0-4813-9b9e-986374242573 227 chunks 16.555s
+Saved arm_ema_1s.json
+Starting EMA 2s
+EMA 2s  1/16 01c8ba69-8eee-485b-bab0-41a76f9e8892 124 chunks 9.155s
+EMA 2s  2/16 06bfc6e7-e5ac-4827-bf8e-ffaf1675872f 28 chunks 2.036s
+EMA 2s  3/16 152d4f5d-4093-4fa4-a4a4-8a9b3502d89d 80 chunks 5.844s
+EMA 2s  4/16 1ee489e8-55ad-4d4a-8277-24051b85c02d 96 chunks 7.008s
+EMA 2s  5/16 334ed0e5-1761-4ee9-9d39-a555eb9b64a0 45 chunks 3.290s
+EMA 2s  6/16 378742ba-5ba8-44c2-9cfd-8a609decca57 45 chunks 3.298s
+EMA 2s  7/16 4999a0bf-a753-4e0e-85b1-690259dabf96 106 chunks 7.747s
+EMA 2s  8/16 793b98a0-c776-4943-87eb-b7e07e50f531 96 chunks 7.212s
+EMA 2s  9/16 810d7318-4c9e-4160-b147-bbdb65d41861 145 chunks 10.581s
+EMA 2s 10/16 8a6c9c1f-4865-404f-a805-1949de36a33c 53 chunks 3.873s
+EMA 2s 11/16 9653a690-c28c-4e8f-962e-ff7ed18b8ee9 136 chunks 9.926s
+EMA 2s 12/16 b207da3d-4baf-485a-98e1-657602479b3a 145 chunks 10.991s
+EMA 2s 13/16 e1108928-9776-434c-bc57-c32dfdb7839c 124 chunks 9.156s
+EMA 2s 14/16 e9336d31-c0df-4c91-be2b-7c4420c9cd34 92 chunks 6.713s
+EMA 2s 15/16 f0c565c5-fc73-4da1-b979-0fac0167f671 30 chunks 2.189s
+EMA 2s 16/16 f4d79498-4ba0-4813-9b9e-986374242573 114 chunks 8.314s
+Saved arm_ema_2s.json

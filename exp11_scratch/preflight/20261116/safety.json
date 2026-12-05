@@ -1,0 +1,40 @@
+{
+  "free_GiB": 134.73446655273438,
+  "pilot_started": false,
+  "preservation": {
+    "matching_sha256": 350,
+    "published_exp10_numbered_bundles": [
+      "step_000000",
+      "step_001000",
+      "step_002000",
+      "step_003000",
+      "step_004000",
+      "step_005000",
+      "step_006000",
+      "step_007000",
+      "step_008000",
+      "step_009000",
+      "step_010000",
+      "step_011000",
+      "step_012000",
+      "step_013000",
+      "step_014000",
+      "step_015000",
+      "step_016000",
+      "step_017000",
+      "step_018000",
+      "step_019000",
+      "step_020000",
+      "step_021000",
+      "step_022000",
+      "step_023000",
+      "step_024000"
+    ],
+    "numbered_exp10_payloads_verified": false
+  },
+  "pilot_vocal_addresses": {
+    "address_matches": 24000,
+    "remixed": 12015,
+    "total_crop_positions": 24000
+  }
+}

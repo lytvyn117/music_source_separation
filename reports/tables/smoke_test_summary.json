@@ -1,0 +1,231 @@
+{
+  "tag": "smoke_test",
+  "checkpoint": "C:\\Users\\pasha\\music_source_separation\\models\\checkpoints\\best_model.pt",
+  "checkpoint_metadata": {
+    "epoch": 30,
+    "train_loss": 0.24666203640401363,
+    "validation_loss": 0.27343094199895857
+  },
+  "split_dir": "C:\\Users\\pasha\\music_source_separation\\data\\processed\\test",
+  "num_tracks": 2,
+  "overlap_ratio": 0.5,
+  "summary": {
+    "duration_sec": {
+      "mean": 30.0,
+      "median": 30.0,
+      "std": 0.0,
+      "min": 30.0,
+      "max": 30.0
+    },
+    "inference_sec": {
+      "mean": 0.909,
+      "median": 0.909,
+      "std": 0.284,
+      "min": 0.625,
+      "max": 1.193
+    },
+    "realtime_factor": {
+      "mean": 36.6,
+      "median": 36.6,
+      "std": 11.4,
+      "min": 25.2,
+      "max": 48.0
+    },
+    "vocals_global_sdr_db": {
+      "mean": 7.4734,
+      "median": 7.4734,
+      "std": 3.8893,
+      "min": 3.5841,
+      "max": 11.3627
+    },
+    "vocals_median_sdr_db": {
+      "mean": 7.2801,
+      "median": 7.2801,
+      "std": 3.4527,
+      "min": 3.8274,
+      "max": 10.7328
+    },
+    "vocals_global_si_sdr_db": {
+      "mean": 6.1586,
+      "median": 6.1586,
+      "std": 4.9813,
+      "min": 1.1772,
+      "max": 11.1399
+    },
+    "vocals_median_si_sdr_db": {
+      "mean": 6.0712,
+      "median": 6.0712,
+      "std": 4.3796,
+      "min": 1.6916,
+      "max": 10.4507
+    },
+    "vocals_sdr_imp_db": {
+      "mean": 13.0732,
+      "median": 13.0732,
+      "std": 7.8087,
+      "min": 5.2645,
+      "max": 20.882
+    },
+    "vocals_energy_ratio_db": {
+      "mean": -2.0277,
+      "median": -2.0277,
+      "std": 1.3322,
+      "min": -3.3599,
+      "max": -0.6955
+    },
+    "vocals_mae": {
+      "mean": 0.013,
+      "median": 0.013,
+      "std": 0.0098,
+      "min": 0.0032,
+      "max": 0.0228
+    },
+    "inst_global_sdr_db": {
+      "mean": 12.8555,
+      "median": 12.8555,
+      "std": 7.6062,
+      "min": 5.2493,
+      "max": 20.4616
+    },
+    "inst_median_sdr_db": {
+      "mean": 16.5736,
+      "median": 16.5736,
+      "std": 9.5428,
+      "min": 7.0308,
+      "max": 26.1164
+    },
+    "inst_global_si_sdr_db": {
+      "mean": 12.529,
+      "median": 12.529,
+      "std": 7.894,
+      "min": 4.635,
+      "max": 20.423
+    },
+    "inst_median_si_sdr_db": {
+      "mean": 16.2465,
+      "median": 16.2465,
+      "std": 9.862,
+      "min": 6.3845,
+      "max": 26.1085
+    },
+    "inst_sdr_imp_db": {
+      "mean": 7.2738,
+      "median": 7.2738,
+      "std": 3.7,
+      "min": 3.5737,
+      "max": 10.9738
+    },
+    "inst_energy_ratio_db": {
+      "mean": 0.2757,
+      "median": 0.2757,
+      "std": 0.3051,
+      "min": -0.0293,
+      "max": 0.5808
+    },
+    "inst_mae": {
+      "mean": 0.0136,
+      "median": 0.0136,
+      "std": 0.0095,
+      "min": 0.0041,
+      "max": 0.0232
+    },
+    "vocal_to_inst_bleed_coeff": {
+      "mean": 0.2985,
+      "median": 0.2985,
+      "std": 0.1885,
+      "min": 0.11,
+      "max": 0.487
+    },
+    "vocal_to_inst_bleed_energy_pct": {
+      "mean": 12.4628,
+      "median": 12.4628,
+      "std": 11.2522,
+      "min": 1.2106,
+      "max": 23.715
+    },
+    "inst_to_vocal_bleed_coeff": {
+      "mean": 0.0414,
+      "median": 0.0414,
+      "std": 0.0341,
+      "min": 0.0073,
+      "max": 0.0755
+    },
+    "inst_to_vocal_bleed_energy_pct": {
+      "mean": 0.2875,
+      "median": 0.2875,
+      "std": 0.2822,
+      "min": 0.0053,
+      "max": 0.5697
+    },
+    "oracle_irm_vocals_median_sdr_db": {
+      "mean": 13.0152,
+      "median": 13.0152,
+      "std": 3.2812,
+      "min": 9.734,
+      "max": 16.2964
+    },
+    "oracle_irm_inst_median_sdr_db": {
+      "mean": 19.9029,
+      "median": 19.9029,
+      "std": 8.253,
+      "min": 11.6499,
+      "max": 28.156
+    }
+  },
+  "tracks": [
+    {
+      "track_name": "Al James - Schoolboy Facination.stem",
+      "duration_sec": 30.0,
+      "inference_sec": 1.193,
+      "realtime_factor": 25.2,
+      "vocals_global_sdr_db": 3.5840521013639948,
+      "vocals_median_sdr_db": 3.827398078104089,
+      "vocals_global_si_sdr_db": 1.1772472256023356,
+      "vocals_median_si_sdr_db": 1.6915686487133685,
+      "vocals_sdr_imp_db": 5.264498842578984,
+      "vocals_energy_ratio_db": -3.359926132534735,
+      "vocals_mae": 0.022781445512385052,
+      "inst_global_sdr_db": 5.249270585483602,
+      "inst_median_sdr_db": 7.030765176062656,
+      "inst_global_si_sdr_db": 4.6350401860623345,
+      "inst_median_si_sdr_db": 6.3845197060129975,
+      "inst_sdr_imp_db": 3.573713259145583,
+      "inst_energy_ratio_db": 0.5808074096102598,
+      "inst_mae": 0.023159187531854544,
+      "vocal_to_inst_bleed_coeff": 0.48698003528785944,
+      "vocal_to_inst_bleed_energy_pct": 23.71495547689648,
+      "inst_to_vocal_bleed_coeff": 0.07547860535127238,
+      "inst_to_vocal_bleed_energy_pct": 0.5697019865773123,
+      "oracle_irm_vocals_median_sdr_db": 9.734028527878552,
+      "oracle_irm_inst_median_sdr_db": 11.649875846359908,
+      "exported_excerpt_start_sec": 0.0
+    },
+    {
+      "track_name": "AM Contra - Heart Peripheral.stem",
+      "duration_sec": 30.0,
+      "inference_sec": 0.625,
+      "realtime_factor": 48.0,
+      "vocals_global_sdr_db": 11.36273109854761,
+      "vocals_median_sdr_db": 10.732835286820187,
+      "vocals_global_si_sdr_db": 11.13988469965183,
+      "vocals_median_si_sdr_db": 10.450735461892034,
+      "vocals_sdr_imp_db": 20.8819610953769,
+      "vocals_energy_ratio_db": -0.6954627472809352,
+      "vocals_mae": 0.003214636894960628,
+      "inst_global_sdr_db": 20.461631718738218,
+      "inst_median_sdr_db": 26.11635055840061,
+      "inst_global_si_sdr_db": 20.42304577470437,
+      "inst_median_si_sdr_db": 26.108506975231332,
+      "inst_sdr_imp_db": 10.973788545944513,
+      "inst_energy_ratio_db": -0.029325153970509252,
+      "inst_mae": 0.004094745529048567,
+      "vocal_to_inst_bleed_coeff": 0.11002789021462492,
+      "vocal_to_inst_bleed_energy_pct": 1.2106136625081554,
+      "inst_to_vocal_bleed_coeff": 0.0072551405072252715,
+      "inst_to_vocal_bleed_energy_pct": 0.005263706377958097,
+      "oracle_irm_vocals_median_sdr_db": 16.29641540961252,
+      "oracle_irm_inst_median_sdr_db": 28.155950337080174,
+      "exported_excerpt_start_sec": 10.0
+    }
+  ]
+}

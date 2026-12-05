@@ -1,0 +1,108 @@
+{
+  "account": "pavel\\pasha",
+  "mkdtemp_creation": "_os.mkdir(file, 0o700)",
+  "directories": {
+    "old_numbered_parent": {
+      "generic_read_share_all_win32": 0,
+      "listing": [
+        "step_000000",
+        "step_001000",
+        "step_002000",
+        "step_003000",
+        "step_004000",
+        "step_005000",
+        "step_006000",
+        "step_007000",
+        "step_008000",
+        "step_009000",
+        "step_010000",
+        "step_011000",
+        "step_012000",
+        "step_013000",
+        "step_014000",
+        "step_015000",
+        "step_016000",
+        "step_017000",
+        "step_018000",
+        "step_019000",
+        "step_020000",
+        "step_021000",
+        "step_022000",
+        "step_023000",
+        "step_024000"
+      ]
+    },
+    "old_numbered_bundle": {
+      "generic_read_share_all_win32": 5,
+      "error": {
+        "type": "PermissionError",
+        "errno": 13,
+        "winerror": 5
+      }
+    },
+    "historical_preflight_bundle": {
+      "generic_read_share_all_win32": 5,
+      "error": {
+        "type": "PermissionError",
+        "errno": 13,
+        "winerror": 5
+      }
+    },
+    "new_numbered_parent": {
+      "generic_read_share_all_win32": 0,
+      "listing": [
+        "step_000001"
+      ]
+    },
+    "new_numbered_bundle": {
+      "generic_read_share_all_win32": 5,
+      "error": {
+        "type": "PermissionError",
+        "errno": 13,
+        "winerror": 5
+      }
+    }
+  },
+  "files": {
+    "old_numbered_metadata": {
+      "generic_read_share_all_win32": 5,
+      "error": {
+        "type": "PermissionError",
+        "errno": 13,
+        "winerror": null
+      }
+    },
+    "old_numbered_weights": {
+      "generic_read_share_all_win32": 5,
+      "error": {
+        "type": "PermissionError",
+        "errno": 13,
+        "winerror": null
+      }
+    },
+    "old_alias": {
+      "generic_read_share_all_win32": 0,
+      "first_4_bytes_hex": "504b0304"
+    },
+    "new_numbered_metadata": {
+      "generic_read_share_all_win32": 5,
+      "error": {
+        "type": "PermissionError",
+        "errno": 13,
+        "winerror": null
+      }
+    },
+    "new_numbered_weights": {
+      "generic_read_share_all_win32": 5,
+      "error": {
+        "type": "PermissionError",
+        "errno": 13,
+        "winerror": null
+      }
+    },
+    "new_alias": {
+      "generic_read_share_all_win32": 0,
+      "first_4_bytes_hex": "504b0304"
+    }
+  }
+}

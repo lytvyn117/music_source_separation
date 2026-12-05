@@ -1,0 +1,33 @@
+{
+  "track_name": "ANiMAL - Easy Tiger.stem",
+  "category": "vocal_metric_improvement",
+  "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp06_vs_exp04_20s\\vocal_metric_improvement__ANiMAL_-_Easy_Tiger.stem",
+  "start_seconds": 60.0,
+  "duration_seconds": 20.0,
+  "vocal_rms": 0.07159638189779628,
+  "instrumental_rms": 0.11206542437326103,
+  "overlap_selection_score": 0.08957387409823583,
+  "full_track_exp06_minus_exp04": {
+    "vocals_median_sdr_db": 0.06843283656761745,
+    "inst_median_sdr_db": -0.12800857492438666,
+    "vocals_median_si_sdr_db": 0.07306198147089393,
+    "vocal_to_inst_bleed_coeff": 0.018307317520826566,
+    "vocal_to_inst_bleed_energy_pct": 0.8297772104898744
+  },
+  "exp06_sigmoid_diagnostics": {
+    "mask_sum_energy_weighted_mean": 1.022527272983859,
+    "mask_overlap_excess_energy_weighted": 0.02254582715810167,
+    "sum_output_gain_db": 0.19894846451942436,
+    "mixture_reconstruction_sdr_db": 26.494328118606013,
+    "mixture_reconstruction_nrmse_pct": 4.734603273801131
+  },
+  "files": [
+    "mixture.wav",
+    "ground_truth_vocals.wav",
+    "ground_truth_instrumental.wav",
+    "exp04_vocals.wav",
+    "exp04_instrumental.wav",
+    "exp06_vocals.wav",
+    "exp06_instrumental.wav"
+  ]
+}

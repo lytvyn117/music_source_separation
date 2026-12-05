@@ -1,0 +1,26 @@
+{
+  "track_name": "Music Delta - Beatles.stem",
+  "category": "regression",
+  "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp05_vs_exp04_20s\\regression__Music_Delta_-_Beatles.stem",
+  "start_seconds": 15.0,
+  "duration_seconds": 20.0,
+  "vocal_rms": 0.10020180021741008,
+  "instrumental_rms": 0.15290419356238422,
+  "overlap_score": 0.12377913982469835,
+  "full_track_exp05_minus_exp04": {
+    "vocals_median_sdr_db": -0.2597560491763975,
+    "inst_median_sdr_db": -0.05778242093314745,
+    "vocals_median_si_sdr_db": -0.644039101444351,
+    "vocal_to_inst_bleed_coeff": 0.010527322088639851,
+    "vocal_to_inst_bleed_energy_pct": 0.3471881487187143
+  },
+  "files": [
+    "mixture.wav",
+    "ground_truth_vocals.wav",
+    "ground_truth_instrumental.wav",
+    "exp04_vocals.wav",
+    "exp04_instrumental.wav",
+    "exp05_vocals.wav",
+    "exp05_instrumental.wav"
+  ]
+}

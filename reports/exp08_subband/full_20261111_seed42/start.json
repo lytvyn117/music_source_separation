@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-11-11T11:07:31.294448+00:00",
+  "pid": 35232,
+  "config": {
+    "seed": 42,
+    "lr": 0.0003,
+    "microbatch": 2,
+    "accumulation": 4,
+    "samples_per_epoch": 2048,
+    "epochs": 60,
+    "bf16": true
+  },
+  "loss_weights": {
+    "complex_mse": 1.0,
+    "log_magnitude": 0.5,
+    "waveform": 2.0,
+    "stereo_side": 0.25,
+    "vocal_leakage": 0.25
+  },
+  "gpu": {
+    "temperature_c": 45,
+    "free_mib": 11003,
+    "total_mib": 12288,
+    "gpu_util_pct": 10
+  },
+  "gpu_max_operating_temperature_c": 93,
+  "disk_free_gib": 251.90169525146484,
+  "protected_files_verified": 685,
+  "protected_model_files": 109,
+  "manifest_sha256": "c0a43936b86bff9956906f66c50134b09154ab376bb0b5e76c81ce335da0e93c",
+  "entrypoint": "train.fit(..., max_epoch=config.epochs, resume=False)",
+  "warmup_updates": 256,
+  "cosine_floor": 1e-05,
+  "grad_clip": 1.0,
+  "early_stopping_patience": 12,
+  "selection_min_delta": 0.0001,
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "weight_decay": 0.0001,
+  "segment_seconds": 10,
+  "deterministic_cuda": true
+}

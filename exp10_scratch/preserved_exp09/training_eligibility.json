@@ -1,0 +1,5521 @@
+{
+  "summary": {
+    "train_recordings": 204,
+    "sealed_recordings": 36,
+    "fully_decoded_tracks": 2246,
+    "counts": {
+      "recover_silent_tail": 20,
+      "review_reported_bleed": 79,
+      "review_audible_tail": 25,
+      "eligible_strict": 60,
+      "review_unknown_bleed": 11,
+      "exclude_start_conflict": 5,
+      "exclude_duplicate_recording": 2,
+      "exclude_duplicate_stem": 1,
+      "review_vocal_taxonomy": 1
+    },
+    "shared_span_hours": {
+      "recover_silent_tail": 1.427537610229277,
+      "review_reported_bleed": 5.015814846308895,
+      "review_audible_tail": 1.5394512219702694,
+      "eligible_strict": 3.6164222726127484,
+      "review_unknown_bleed": 0.5845410745779794,
+      "exclude_start_conflict": 0.31257936507936507,
+      "exclude_duplicate_recording": 0.14738562610229278,
+      "exclude_duplicate_stem": 0.07020833333333333,
+      "review_vocal_taxonomy": 0.061899376417233566
+    },
+    "original_role_to_status": {
+      "train_clean": {
+        "recover_silent_tail": 7,
+        "eligible_strict": 60,
+        "review_audible_tail": 10,
+        "exclude_start_conflict": 5
+      },
+      "quarantine": {
+        "exclude_duplicate_recording": 2,
+        "exclude_duplicate_stem": 1
+      },
+      "train_review": {
+        "review_reported_bleed": 79,
+        "review_audible_tail": 15,
+        "review_unknown_bleed": 11,
+        "recover_silent_tail": 13,
+        "review_vocal_taxonomy": 1
+      }
+    },
+    "source_rail_songs": 0,
+    "source_rail_tracks": 0,
+    "mixture_over_songs": 3,
+    "strict_mixture_over_songs": 1,
+    "unequal_length_songs": 45,
+    "equal_length_without_bwf": 5,
+    "no_reported_or_unknown_bleed": 83,
+    "bleed_rows": {
+      "all_false": 83,
+      "true": 109,
+      "unknown": 9,
+      "true_and_unknown": 3
+    },
+    "reported_bleed_by_target": {
+      "vocals": 64,
+      "both": 33,
+      "instrumental": 15
+    },
+    "unequal_length_evidence": {
+      "timestamp_available_below_threshold_tail": 20,
+      "timestamp_available_active_tail": 25
+    },
+    "repeated_pcm_stem_pairs": {
+      "5f04798d-c7be-4b8a-90bd-1fcd9946e875": [
+        [
+          "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/1a5fd179-fb40-4a3c-8f06-ae86ff1a2e61.wav",
+          "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/9e8c53a1-2543-46f8-926f-f5e292044ec5.wav"
+        ],
+        [
+          "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/00463707-2445-40b5-aa67-55a89411a8a0.wav",
+          "moisesdb/moisesdb_v0.1/5f04798d-c7be-4b8a-90bd-1fcd9946e875/vocals/f3f10f19-b4e7-4886-b524-1b796b78334b.wav"
+        ]
+      ]
+    },
+    "training_artists_strict": 26,
+    "artists_strict_by_song_count": {
+      "franksermon": 4,
+      "firefly": 9,
+      "iainkerrfriends": 4,
+      "rivum": 3,
+      "skipsamsoo": 4,
+      "thefollowers": 3,
+      "mansamusa": 1,
+      "frost": 4,
+      "virtualtongues": 2,
+      "centenary": 3,
+      "oberheads": 1,
+      "fndef": 2,
+      "vinegarstroke": 2,
+      "benjames": 3,
+      "juniper": 2,
+      "paletteface": 1,
+      "greenbacks": 1,
+      "frankopinions": 1,
+      "lodestone": 1,
+      "battlestar": 1,
+      "modifiedfreq": 2,
+      "holymagick": 2,
+      "calculus": 1,
+      "theunfortunates": 1,
+      "halosonhooligans": 1,
+      "ritualslaughter": 1
+    },
+    "known_silent_tail_candidates_without_other_flags": [
+      "8ba20549-c038-47c0-a808-e38741135911",
+      "4857878a-e44b-4143-90e9-b65d0b704306",
+      "88b545e5-4d06-4d55-a306-1bd3a2915ee5",
+      "d890ff35-300d-49f2-8054-49ab47262987",
+      "3e41f238-7c48-4a42-ba70-5ee39824a844",
+      "dbb07bdc-2706-4e67-8b59-43f98cf1608a",
+      "553048ce-7afd-4e0e-b4cb-4896620287a1"
+    ],
+    "training_genres_strict": {
+      "rock": 28,
+      "pop": 9,
+      "jazz": 1,
+      "singer_songwriter": 4,
+      "rap": 4,
+      "electronic": 7,
+      "musical_theatre": 1,
+      "blues": 2,
+      "world_folk": 2,
+      "reggae": 2
+    },
+    "identical_recordings": [
+      [
+        "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+        "72c6f013-11ea-4bf7-93b2-c6ef2c117718"
+      ]
+    ],
+    "acoustic_review_pairs": [],
+    "shared_pcm_across_songs": [
+      {
+        "a": "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+        "b": "72c6f013-11ea-4bf7-93b2-c6ef2c117718",
+        "matches": 13
+      }
+    ],
+    "pcm16_recordings": 2,
+    "bit_depth_track_counts": {
+      "24": 2231,
+      "16": 15
+    },
+    "decode_seconds": 1098.3740258002654,
+    "split_sha256": "65203d5aec22506ab71d8ecd847d834dcec293c7516fecda6296fbcc68bdb4d4"
+  },
+  "strict_train": [
+    "014f3712-293b-42af-9f29-0ed1785be792",
+    "0358fd1e-244a-4422-9a42-29b5d68f6e4b",
+    "04204031-4f98-44ba-9c47-98c2f2e6b8fc",
+    "04f22a24-b328-47aa-8251-ce3ae8a64c07",
+    "05e7af85-9721-4b42-952a-ccd34feb6033",
+    "07c17c22-a321-4a98-a486-ef7ee1bae50e",
+    "0d528a19-cb0f-4421-b250-444f9343e51c",
+    "1e957e76-d7a2-4b84-bc4a-afa87979ff57",
+    "215391aa-1168-42dd-9cab-f8b0c6ff566b",
+    "22d265ef-ee2b-4aba-8d60-c3430295cd6d",
+    "25516a0f-3197-47e4-8fbf-de9500fc68d2",
+    "25789239-1075-43b9-bfc9-51dff4a29590",
+    "260c431b-72d4-4ac6-bae5-ee49ce5c0fe4",
+    "28748b6e-6125-42f7-998d-2ad734e39b6c",
+    "2a3fd99d-c86f-4275-9321-ad7146364503",
+    "2c020edb-5947-4fa7-afea-ebc592cea683",
+    "2d39a32d-5993-4f66-89ff-bf9dabb8e45b",
+    "312bec8d-1c61-43e0-924a-1fb87ddc3e41",
+    "33b1d4e9-96d7-4b18-9ffc-199c579aad78",
+    "3a6023c3-4cd8-46c0-a376-d353743648a9",
+    "48c78ca6-18e9-42f2-9f05-fdbee90a7786",
+    "49478a32-483f-48d2-a594-d272b44bf587",
+    "4cbd6c36-87a2-4d50-86e3-52d39b98fad3",
+    "58efddfb-04b3-4951-858e-e7dbcfccfc21",
+    "6031b120-f6e2-4999-96ba-a1e31be68ea8",
+    "6a67c964-4514-4bdd-86d4-e290e67ab593",
+    "6e50565e-8179-4913-af54-a2a7f0dcab2f",
+    "704f1de9-1d02-4c2b-af05-107a7700a51d",
+    "7180bffa-dd48-49b9-bc02-f6e3f7f165b0",
+    "73efd911-79c3-4235-a4ae-45b41d6997b9",
+    "747d5c98-665b-4470-a696-7a6cf6968ef1",
+    "75be2864-8b5f-45a1-ae09-6ba10f070f33",
+    "78ef22ce-472f-4f82-8656-16df73b9465f",
+    "7a9f3169-7bdf-483c-9634-8e5b097d50df",
+    "7dd515b0-e218-425d-b8bf-a75056237d6a",
+    "7e74ce11-1603-440b-8794-b6e665b917e1",
+    "8042b88a-6179-406b-9ec4-b45a4cdd4a71",
+    "8e2d0c5c-6764-4d74-a740-391d7931ffd7",
+    "92ba4404-76ff-4523-a787-652057e06c13",
+    "9ce23a79-20eb-431a-80d2-eda3260ef503",
+    "9eb8bc50-cffb-4c19-be0e-d27423e3e102",
+    "a0b9a4e4-51f5-4c98-a090-0317fb891056",
+    "a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd",
+    "ad9bbefc-8762-46c9-b847-da14b10802b6",
+    "b8d6f3eb-f2d6-4342-af90-6d09f5257b6b",
+    "bb45cf1a-4c58-4fe3-88ea-97ef27527507",
+    "bc964128-da16-4e4c-af95-4d1211e78c70",
+    "bd065894-3521-415f-b39f-5a6980f024fb",
+    "bdd109ec-d5dd-4d91-92ad-66b679518026",
+    "c2ba72ec-cf74-4155-a7c1-ddd921ac41d3",
+    "d028d7c2-45c1-4846-b7df-4964238fd460",
+    "d2401d3d-967c-46be-b9a0-3da571105158",
+    "d4262245-3143-4c05-8423-6cbdc6253042",
+    "e3ab3975-033b-40e2-b538-09396b3d4244",
+    "e62afdcd-0c96-4bee-80c7-1c17b897a6d7",
+    "ea898682-08e7-4818-b516-8c0e10a4c20a",
+    "f9a1d21b-bfc7-45e1-b744-c57d0a0880c3",
+    "faad432d-6ad0-492d-96f1-321eeb9685b5",
+    "fac94d9a-59da-4f83-9027-3eafe082ad16",
+    "fc3c9e48-e2ac-4088-af65-68404baa7f12"
+  ],
+  "rows": {
+    "8ba20549-c038-47c0-a808-e38741135911": {
+      "uuid": "8ba20549-c038-47c0-a808-e38741135911",
+      "artist": "The Tainted",
+      "title": "Sleep is Easier",
+      "role_before": "train_clean",
+      "status": "recover_silent_tail",
+      "frames_min": 7497000,
+      "frames_max": 7536640,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.17493939399719238,
+        "instrumental": 0.31829380989074707,
+        "mixture": 0.3402519226074219
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.01582062764584726,
+        "instrumental": 0.027450418232580667,
+        "mixture": 0.03167714811740919
+      }
+    },
+    "1a32e987-cae8-458f-9c26-d9a6abf5348d": {
+      "uuid": "1a32e987-cae8-458f-9c26-d9a6abf5348d",
+      "artist": "Firefly",
+      "title": "Falling In Falling Out",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10760400,
+      "frames_max": 10760400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4444667100906372,
+        "instrumental": 0.582155704498291,
+        "mixture": 0.6498383283615112
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023051865490020106,
+        "instrumental": 0.047460571510876244,
+        "mixture": 0.05279730887514417
+      }
+    },
+    "4b9f86f4-23e4-458b-839e-8a63b584bea3": {
+      "uuid": "4b9f86f4-23e4-458b-839e-8a63b584bea3",
+      "artist": "Vinegar Stroke",
+      "title": "I Gave You Power ",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 8731800,
+      "frames_max": 8781824,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3251575231552124,
+        "instrumental": 0.5977392196655273,
+        "mixture": 0.6603478193283081
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.024939953131995405,
+        "instrumental": 0.07117009677863192,
+        "mixture": 0.07538028752138322
+      }
+    },
+    "25789239-1075-43b9-bfc9-51dff4a29590": {
+      "uuid": "25789239-1075-43b9-bfc9-51dff4a29590",
+      "artist": "Frank Sermon",
+      "title": "Fine Line",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 7570500,
+      "frames_max": 7570500,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.38589465618133545,
+        "instrumental": 0.5343306064605713,
+        "mixture": 0.5463857650756836
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.030573077384299138,
+        "instrumental": 0.062321972619154745,
+        "mixture": 0.06945110572175271
+      }
+    },
+    "f97e0ccd-e2a1-4da9-b8b8-c58e11adc4d9": {
+      "uuid": "f97e0ccd-e2a1-4da9-b8b8-c58e11adc4d9",
+      "artist": "Ben James",
+      "title": "1973",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10598700,
+      "frames_max": 10598700,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3506202697753906,
+        "instrumental": 0.4674142599105835,
+        "mixture": 0.5609596967697144
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.037621704237266636,
+        "instrumental": 0.05265954753283309,
+        "mixture": 0.06469843892076156
+      }
+    },
+    "169628c5-266d-4e11-993b-440fa5fa2167": {
+      "uuid": "169628c5-266d-4e11-993b-440fa5fa2167",
+      "artist": "Modified Freq",
+      "title": "Camera",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 15291946,
+      "frames_max": 15291946,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4375731945037842,
+        "instrumental": 0.48069894313812256,
+        "mixture": 0.5660549402236938
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026064065535871095,
+        "instrumental": 0.06140228465987912,
+        "mixture": 0.06673418761741531
+      }
+    },
+    "9ac2612b-e25f-4d27-8d43-b957e7e5a74b": {
+      "uuid": "9ac2612b-e25f-4d27-8d43-b957e7e5a74b",
+      "artist": "Firefly",
+      "title": "Send The Elevator Down",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9506000,
+      "frames_max": 9506000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.34424149990081787,
+        "instrumental": 0.6447465419769287,
+        "mixture": 0.6749267578125
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026148642976196446,
+        "instrumental": 0.0525660968096104,
+        "mixture": 0.05871331616745116
+      }
+    },
+    "9ce23a79-20eb-431a-80d2-eda3260ef503": {
+      "uuid": "9ce23a79-20eb-431a-80d2-eda3260ef503",
+      "artist": "Firefly",
+      "title": "Perfect Moment",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 4027368,
+      "frames_max": 4027368,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.42890119552612305,
+        "instrumental": 0.5152499675750732,
+        "mixture": 0.6198312044143677
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.034012992990002835,
+        "instrumental": 0.08002103331529015,
+        "mixture": 0.08706140617487947
+      }
+    },
+    "1e957e76-d7a2-4b84-bc4a-afa87979ff57": {
+      "uuid": "1e957e76-d7a2-4b84-bc4a-afa87979ff57",
+      "artist": "Iain Kerr & Friends",
+      "title": "Dreaming 'Bout Being With You",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 5810739,
+      "frames_max": 5810739,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.6214572191238403,
+        "instrumental": 0.5418699979782104,
+        "mixture": 0.6625401973724365
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03240681081595342,
+        "instrumental": 0.04161763448093205,
+        "mixture": 0.05277769548821922
+      }
+    },
+    "312bec8d-1c61-43e0-924a-1fb87ddc3e41": {
+      "uuid": "312bec8d-1c61-43e0-924a-1fb87ddc3e41",
+      "artist": "Firefly",
+      "title": "We Stand Together",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10054800,
+      "frames_max": 10054800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.6420708894729614,
+        "instrumental": 0.5054693222045898,
+        "mixture": 0.757676362991333
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.040481016621708624,
+        "instrumental": 0.053738123249592595,
+        "mixture": 0.06726069142391433
+      }
+    },
+    "6b168ae6-9d8a-4dc2-9d27-898e6871bf8b": {
+      "uuid": "6b168ae6-9d8a-4dc2-9d27-898e6871bf8b",
+      "artist": "Firefly",
+      "title": "Coming Home To You",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9383123,
+      "frames_max": 9383123,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3988926410675049,
+        "instrumental": 0.5980767011642456,
+        "mixture": 0.6423982381820679
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029821471053664325,
+        "instrumental": 0.060512877609665006,
+        "mixture": 0.06743883970926097
+      }
+    },
+    "2b4e8304-c92d-4347-b09e-cfb9b3e29bf2": {
+      "uuid": "2b4e8304-c92d-4347-b09e-cfb9b3e29bf2",
+      "artist": "Violet Sun",
+      "title": "Lost",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 8202600,
+      "frames_max": 8257536,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.47015810012817383,
+        "instrumental": 0.5540093183517456,
+        "mixture": 0.7000043392181396
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04537624580410086,
+        "instrumental": 0.07992713608670846,
+        "mixture": 0.09191636466031904
+      }
+    },
+    "8f36f17f-c033-4c1b-a793-80dce43d507b": {
+      "uuid": "8f36f17f-c033-4c1b-a793-80dce43d507b",
+      "artist": "Juniper",
+      "title": "Nexus",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 13318200,
+      "frames_max": 13318200,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.35446882247924805,
+        "instrumental": 0.5886062383651733,
+        "mixture": 0.6205263137817383
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029811528425257222,
+        "instrumental": 0.05825794282023599,
+        "mixture": 0.06538908530177333
+      }
+    },
+    "bc964128-da16-4e4c-af95-4d1211e78c70": {
+      "uuid": "bc964128-da16-4e4c-af95-4d1211e78c70",
+      "artist": "Firefly",
+      "title": "Rock n Roll Junkie",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10034446,
+      "frames_max": 10034446,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3321385383605957,
+        "instrumental": 0.5764420032501221,
+        "mixture": 0.6619324684143066
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.038867389169838194,
+        "instrumental": 0.05690724554306592,
+        "mixture": 0.06894736014571856
+      }
+    },
+    "c8f42ad5-5a2f-4398-b9d9-207fd4fcc551": {
+      "uuid": "c8f42ad5-5a2f-4398-b9d9-207fd4fcc551",
+      "artist": "The Followers",
+      "title": "Hand Drawn",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 5970590,
+      "frames_max": 5970590,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2742050886154175,
+        "instrumental": 0.5719540119171143,
+        "mixture": 0.5882222652435303
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02138538435657939,
+        "instrumental": 0.05776918791050671,
+        "mixture": 0.0615885557298896
+      }
+    },
+    "24f8a652-0168-4702-8725-42f9924e6729": {
+      "uuid": "24f8a652-0168-4702-8725-42f9924e6729",
+      "artist": "Rivum",
+      "title": "U Do U",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11324054,
+      "frames_max": 11324054,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.23415601253509521,
+        "instrumental": 0.5027828216552734,
+        "mixture": 0.5834245681762695
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029027566740375828,
+        "instrumental": 0.05823982133956674,
+        "mixture": 0.06505432645487477
+      }
+    },
+    "3c3b5fdb-f15e-4ba4-884a-b083ce2426c6": {
+      "uuid": "3c3b5fdb-f15e-4ba4-884a-b083ce2426c6",
+      "artist": "Skipsam Soo",
+      "title": "The First Noel",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 8040426,
+      "frames_max": 8040426,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.25520431995391846,
+        "instrumental": 0.6560144424438477,
+        "mixture": 0.6822715997695923
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03467440312987071,
+        "instrumental": 0.07789882585795463,
+        "mixture": 0.085314896460706
+      }
+    },
+    "8042b88a-6179-406b-9ec4-b45a4cdd4a71": {
+      "uuid": "8042b88a-6179-406b-9ec4-b45a4cdd4a71",
+      "artist": "Rivum",
+      "title": "Go Quiet",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 11241608,
+      "frames_max": 11241608,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.35357487201690674,
+        "instrumental": 0.6391488313674927,
+        "mixture": 0.6262342929840088
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03841553924806614,
+        "instrumental": 0.06478892363585143,
+        "mixture": 0.07526203838625
+      }
+    },
+    "4857878a-e44b-4143-90e9-b65d0b704306": {
+      "uuid": "4857878a-e44b-4143-90e9-b65d0b704306",
+      "artist": "Sour Cherry",
+      "title": "Snow Queen",
+      "role_before": "train_clean",
+      "status": "recover_silent_tail",
+      "frames_min": 12921300,
+      "frames_max": 12976128,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4751884937286377,
+        "instrumental": 0.5600770711898804,
+        "mixture": 0.6114003658294678
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029913565097581002,
+        "instrumental": 0.061571476935683156,
+        "mixture": 0.0684470478944888
+      }
+    },
+    "ef1510e0-ba23-4b59-ba53-14181d73f213": {
+      "uuid": "ef1510e0-ba23-4b59-ba53-14181d73f213",
+      "artist": "PaletteFace",
+      "title": "Mr Know It All",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 7546752,
+      "frames_max": 7546752,
+      "time_reference_count": 0,
+      "missing_bwf": true,
+      "peak": {
+        "vocals": 0.34912109375,
+        "instrumental": 0.54071044921875,
+        "mixture": 0.575714111328125
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04498712740571827,
+        "instrumental": 0.056654385270319046,
+        "mixture": 0.07236570871953128
+      }
+    },
+    "322f4d9d-b0c9-4ab3-9e30-544a25331ffd": {
+      "uuid": "322f4d9d-b0c9-4ab3-9e30-544a25331ffd",
+      "artist": "Topsoil",
+      "title": "Porridge",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 10936800,
+      "frames_max": 10944512,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.23672199249267578,
+        "instrumental": 0.43823230266571045,
+        "mixture": 0.5082488059997559
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026909124420111154,
+        "instrumental": 0.034055761768016904,
+        "mixture": 0.043420469003426936
+      }
+    },
+    "dfb0e076-cb6b-4dcc-9934-c60070ff04d7": {
+      "uuid": "dfb0e076-cb6b-4dcc-9934-c60070ff04d7",
+      "artist": "Firefly",
+      "title": "Ancient Voices",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 10220473,
+      "frames_max": 10259517,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3349651098251343,
+        "instrumental": 0.6077672243118286,
+        "mixture": 0.6077723503112793
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0195494895889561,
+        "instrumental": 0.04197951083738218,
+        "mixture": 0.046358430495465994
+      }
+    },
+    "63b68795-0076-476b-a917-dec9e89bf91e": {
+      "uuid": "63b68795-0076-476b-a917-dec9e89bf91e",
+      "artist": "Rivum",
+      "title": "Crazy",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 12090184,
+      "frames_max": 12090184,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.14905309677124023,
+        "instrumental": 0.5412158966064453,
+        "mixture": 0.545641303062439
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.01862240491778704,
+        "instrumental": 0.0341671983657767,
+        "mixture": 0.038934594251352435
+      }
+    },
+    "524ab371-f6c6-4ff7-b896-e83750c8bef7": {
+      "uuid": "524ab371-f6c6-4ff7-b896-e83750c8bef7",
+      "artist": "Ben James",
+      "title": "The Bench",
+      "role_before": "train_clean",
+      "status": "exclude_start_conflict",
+      "frames_min": 9869276,
+      "frames_max": 9869276,
+      "time_reference_count": 2,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.21145844459533691,
+        "instrumental": 0.5257023572921753,
+        "mixture": 0.5385984182357788
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.018375386080881073,
+        "instrumental": 0.043531379110674576,
+        "mixture": 0.04726576549954721
+      }
+    },
+    "747d5c98-665b-4470-a696-7a6cf6968ef1": {
+      "uuid": "747d5c98-665b-4470-a696-7a6cf6968ef1",
+      "artist": "Skipsam Soo",
+      "title": "Joy To The World",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8248078,
+      "frames_max": 8248078,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3775017261505127,
+        "instrumental": 0.7346947193145752,
+        "mixture": 0.7759310007095337
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.05370862304569279,
+        "instrumental": 0.07377237135508324,
+        "mixture": 0.0912043132567113
+      }
+    },
+    "cc3e4991-6cce-40fe-a917-81a4fbb92ea6": {
+      "uuid": "cc3e4991-6cce-40fe-a917-81a4fbb92ea6",
+      "artist": "Liquid Biscuit",
+      "title": "Into The Well",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 10628100,
+      "frames_max": 10682368,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.31678998470306396,
+        "instrumental": 0.46649885177612305,
+        "mixture": 0.5476831197738647
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.031812802696606364,
+        "instrumental": 0.04571415236891317,
+        "mixture": 0.055630652352489984
+      }
+    },
+    "ad6c3742-e517-42eb-9dec-e74ed05387cc": {
+      "uuid": "ad6c3742-e517-42eb-9dec-e74ed05387cc",
+      "artist": "Firefly",
+      "title": "Country Heart",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9742091,
+      "frames_max": 9742091,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5011870861053467,
+        "instrumental": 0.7104548215866089,
+        "mixture": 0.710411787033081
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026536018883297968,
+        "instrumental": 0.04811071147419432,
+        "mixture": 0.05494016675457934
+      }
+    },
+    "04204031-4f98-44ba-9c47-98c2f2e6b8fc": {
+      "uuid": "04204031-4f98-44ba-9c47-98c2f2e6b8fc",
+      "artist": "The Followers",
+      "title": "Thriller",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 6602921,
+      "frames_max": 6602921,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.18255996704101562,
+        "instrumental": 0.422590970993042,
+        "mixture": 0.44209039211273193
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0335691002438053,
+        "instrumental": 0.05250983498886732,
+        "mixture": 0.06235379106985914
+      }
+    },
+    "ad9bbefc-8762-46c9-b847-da14b10802b6": {
+      "uuid": "ad9bbefc-8762-46c9-b847-da14b10802b6",
+      "artist": "Mansa Musa",
+      "title": "Sightseers",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 7194869,
+      "frames_max": 7194869,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.27601587772369385,
+        "instrumental": 0.46639227867126465,
+        "mixture": 0.49892711639404297
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.028723763820837994,
+        "instrumental": 0.05800607719898956,
+        "mixture": 0.06477106807747485
+      }
+    },
+    "212bb137-fd01-465e-80f3-a890fb0ebcdd": {
+      "uuid": "212bb137-fd01-465e-80f3-a890fb0ebcdd",
+      "artist": "Firefly",
+      "title": "Hard To Love You",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 13230000,
+      "frames_max": 13238272,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.25764477252960205,
+        "instrumental": 0.6541204452514648,
+        "mixture": 0.6669622659683228
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.01917152019616971,
+        "instrumental": 0.05838939726681027,
+        "mixture": 0.06142069822592217
+      }
+    },
+    "fe3ae408-d35f-4c17-aa33-402238725a9d": {
+      "uuid": "fe3ae408-d35f-4c17-aa33-402238725a9d",
+      "artist": "Holy Magick",
+      "title": "Hold Your Own",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9182394,
+      "frames_max": 9182394,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.23321771621704102,
+        "instrumental": 0.423917293548584,
+        "mixture": 0.48350679874420166
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.028110051742190285,
+        "instrumental": 0.05867733297129239,
+        "mixture": 0.06502052113138852
+      }
+    },
+    "bb6d72a2-63ba-405e-a2c1-c7442b4190bb": {
+      "uuid": "bb6d72a2-63ba-405e-a2c1-c7442b4190bb",
+      "artist": "Ben James",
+      "title": "Yesterday",
+      "role_before": "train_clean",
+      "status": "exclude_start_conflict",
+      "frames_min": 8588471,
+      "frames_max": 8588471,
+      "time_reference_count": 2,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.23898637294769287,
+        "instrumental": 0.5390583276748657,
+        "mixture": 0.59129798412323
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02554205257550741,
+        "instrumental": 0.05282302150163906,
+        "mixture": 0.05861393870235417
+      }
+    },
+    "35a19148-49bf-451d-9a0e-5ab8e914c367": {
+      "uuid": "35a19148-49bf-451d-9a0e-5ab8e914c367",
+      "artist": "Violet Sun",
+      "title": "Breed",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 8114400,
+      "frames_max": 8126464,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3884725570678711,
+        "instrumental": 0.5999130010604858,
+        "mixture": 0.7068823575973511
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0401497853334136,
+        "instrumental": 0.06943801387871339,
+        "mixture": 0.08018296976504141
+      }
+    },
+    "7e74ce11-1603-440b-8794-b6e665b917e1": {
+      "uuid": "7e74ce11-1603-440b-8794-b6e665b917e1",
+      "artist": "Frank Sermon",
+      "title": "Diamond Eyes",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 13199761,
+      "frames_max": 13199761,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.22637176513671875,
+        "instrumental": 0.5899314880371094,
+        "mixture": 0.5899314880371094
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02115994876696225,
+        "instrumental": 0.06837336247292235,
+        "mixture": 0.07155936966065256
+      }
+    },
+    "d4262245-3143-4c05-8423-6cbdc6253042": {
+      "uuid": "d4262245-3143-4c05-8423-6cbdc6253042",
+      "artist": "Fröst",
+      "title": "Crackling On The Wire",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10742388,
+      "frames_max": 10742388,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.263962984085083,
+        "instrumental": 0.5419958829879761,
+        "mixture": 0.5422582626342773
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.017128464229491963,
+        "instrumental": 0.05849529493926065,
+        "mixture": 0.06097252759955017
+      }
+    },
+    "b8a79d39-346e-4258-a810-572b3b2c9ab1": {
+      "uuid": "b8a79d39-346e-4258-a810-572b3b2c9ab1",
+      "artist": "Ritual Slaughter",
+      "title": "Hypersleep",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 14977463,
+      "frames_max": 14977463,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.22733604907989502,
+        "instrumental": 0.4512578248977661,
+        "mixture": 0.47072458267211914
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.015272440285380055,
+        "instrumental": 0.04681677616416749,
+        "mixture": 0.04923602039321121
+      }
+    },
+    "4cbd6c36-87a2-4d50-86e3-52d39b98fad3": {
+      "uuid": "4cbd6c36-87a2-4d50-86e3-52d39b98fad3",
+      "artist": "Firefly",
+      "title": "Nothing Lasts Forever ",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8878026,
+      "frames_max": 8878026,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.32822954654693604,
+        "instrumental": 0.6368553638458252,
+        "mixture": 0.7207006216049194
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029524382356619635,
+        "instrumental": 0.06136573104354048,
+        "mixture": 0.06812645829529082
+      }
+    },
+    "f0101ed8-7c32-4744-8b2a-1b621cb4833b": {
+      "uuid": "f0101ed8-7c32-4744-8b2a-1b621cb4833b",
+      "artist": "FNDEF",
+      "title": "Can You Hear Me",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9110132,
+      "frames_max": 9110132,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3071030378341675,
+        "instrumental": 0.6271826028823853,
+        "mixture": 0.6855645179748535
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0331736718884039,
+        "instrumental": 0.045076538067031095,
+        "mixture": 0.055986298096569076
+      }
+    },
+    "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43": {
+      "uuid": "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+      "artist": "Firefly",
+      "title": "The Long Way",
+      "role_before": "quarantine",
+      "status": "exclude_duplicate_recording",
+      "frames_min": 11699471,
+      "frames_max": 11699471,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2595682144165039,
+        "instrumental": 0.7228353023529053,
+        "mixture": 0.724260687828064
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.016851551746255272,
+        "instrumental": 0.04585335202392383,
+        "mixture": 0.04881832553297169
+      }
+    },
+    "a0b9a4e4-51f5-4c98-a090-0317fb891056": {
+      "uuid": "a0b9a4e4-51f5-4c98-a090-0317fb891056",
+      "artist": "Firefly",
+      "title": "We're On Again",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8079120,
+      "frames_max": 8079120,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3116828203201294,
+        "instrumental": 0.5521752834320068,
+        "mixture": 0.5464972257614136
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.019630639051681793,
+        "instrumental": 0.03976606202487009,
+        "mixture": 0.04432595798325145
+      }
+    },
+    "c228818e-eabe-434b-9d60-2fb84a6c5b2a": {
+      "uuid": "c228818e-eabe-434b-9d60-2fb84a6c5b2a",
+      "artist": "Firefly",
+      "title": "Old Blue Jeans",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 12171600,
+      "frames_max": 12171600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2527449131011963,
+        "instrumental": 0.6470614671707153,
+        "mixture": 0.6896418333053589
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02218327444759539,
+        "instrumental": 0.06082557480574984,
+        "mixture": 0.06475937241960637
+      }
+    },
+    "bd065894-3521-415f-b39f-5a6980f024fb": {
+      "uuid": "bd065894-3521-415f-b39f-5a6980f024fb",
+      "artist": "Virtual Tongues",
+      "title": "Myeloma",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 14023800,
+      "frames_max": 14023800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.26845741271972656,
+        "instrumental": 0.45491325855255127,
+        "mixture": 0.5118211507797241
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.025507257485441262,
+        "instrumental": 0.055361975522362855,
+        "mixture": 0.0609483159925189
+      }
+    },
+    "3f5233cb-57fa-4772-b389-f295a6f416ae": {
+      "uuid": "3f5233cb-57fa-4772-b389-f295a6f416ae",
+      "artist": "Firefly",
+      "title": "The Last To Know",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10118038,
+      "frames_max": 10118038,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4058631658554077,
+        "instrumental": 0.6941856145858765,
+        "mixture": 0.6681098937988281
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03527278081506462,
+        "instrumental": 0.055114400715966266,
+        "mixture": 0.06539913028125129
+      }
+    },
+    "d7d28204-a8ac-4c2b-bb3c-c941f4a00b85": {
+      "uuid": "d7d28204-a8ac-4c2b-bb3c-c941f4a00b85",
+      "artist": "James Graydon",
+      "title": "Our Love",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8659637,
+      "frames_max": 8659637,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.42559897899627686,
+        "instrumental": 0.6402084827423096,
+        "mixture": 0.7534430027008057
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.043214218482028326,
+        "instrumental": 0.05505784516859989,
+        "mixture": 0.0700576188507584
+      }
+    },
+    "7dd515b0-e218-425d-b8bf-a75056237d6a": {
+      "uuid": "7dd515b0-e218-425d-b8bf-a75056237d6a",
+      "artist": "Firefly",
+      "title": "Gloria's Swan Song",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 6438600,
+      "frames_max": 6438600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3055001497268677,
+        "instrumental": 0.43651700019836426,
+        "mixture": 0.7377719879150391
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.06440406500888107,
+        "instrumental": 0.048325715969492984,
+        "mixture": 0.08032784131453893
+      }
+    },
+    "ea29ab4d-7f72-4331-b2a4-d3945c754211": {
+      "uuid": "ea29ab4d-7f72-4331-b2a4-d3945c754211",
+      "artist": "Skipsam Soo",
+      "title": "We Wish You A Merry Christmas",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 6886950,
+      "frames_max": 6886950,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2622528076171875,
+        "instrumental": 0.5750933885574341,
+        "mixture": 0.606934666633606
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03232000045277956,
+        "instrumental": 0.06134881885398024,
+        "mixture": 0.06934769539232596
+      }
+    },
+    "6ceda40a-88bc-4e98-87c3-dd5c91725d41": {
+      "uuid": "6ceda40a-88bc-4e98-87c3-dd5c91725d41",
+      "artist": "Holy Magick",
+      "title": "Lifeboat",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 12783487,
+      "frames_max": 12789000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.454584002494812,
+        "instrumental": 0.49474549293518066,
+        "mixture": 0.6684318780899048
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03954961610766566,
+        "instrumental": 0.05606726593547421,
+        "mixture": 0.06867682541882499
+      }
+    },
+    "ed7576a1-2fed-4736-8368-74ac347a0718": {
+      "uuid": "ed7576a1-2fed-4736-8368-74ac347a0718",
+      "artist": "Vinegar Stroke",
+      "title": "Robs Song",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 13186472,
+      "frames_max": 13186472,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.43372511863708496,
+        "instrumental": 0.5742213726043701,
+        "mixture": 0.6809430122375488
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.050999020125431165,
+        "instrumental": 0.0827728408792138,
+        "mixture": 0.09718344574553843
+      }
+    },
+    "1afe1b3b-3e2e-48d3-b859-f50e222cbaf4": {
+      "uuid": "1afe1b3b-3e2e-48d3-b859-f50e222cbaf4",
+      "artist": "Firefly",
+      "title": "Big Life",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10429650,
+      "frames_max": 10429650,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.21725106239318848,
+        "instrumental": 0.6178638935089111,
+        "mixture": 0.6408869028091431
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.025816799407064172,
+        "instrumental": 0.07960376156542723,
+        "mixture": 0.08368940217177949
+      }
+    },
+    "fa46f72c-696d-45bc-bcc5-2b3305800565": {
+      "uuid": "fa46f72c-696d-45bc-bcc5-2b3305800565",
+      "artist": "Fröst",
+      "title": "La Venus D'Argent ",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9318522,
+      "frames_max": 9318522,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.17198801040649414,
+        "instrumental": 0.674211859703064,
+        "mixture": 0.6742144823074341
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.015722340045250027,
+        "instrumental": 0.054561076112161745,
+        "mixture": 0.056773521954278865
+      }
+    },
+    "7180bffa-dd48-49b9-bc02-f6e3f7f165b0": {
+      "uuid": "7180bffa-dd48-49b9-bc02-f6e3f7f165b0",
+      "artist": "Fröst",
+      "title": "Black Mountain",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8787732,
+      "frames_max": 8787732,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.19076192378997803,
+        "instrumental": 0.6024762392044067,
+        "mixture": 0.6145428419113159
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.01771408719859145,
+        "instrumental": 0.06695852192898508,
+        "mixture": 0.06929335709340591
+      }
+    },
+    "e4de8632-6f69-4c63-8081-f4c2b77b40df": {
+      "uuid": "e4de8632-6f69-4c63-8081-f4c2b77b40df",
+      "artist": "Holy Magick",
+      "title": "The Death Of Me",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7737269,
+      "frames_max": 7737269,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.24931573867797852,
+        "instrumental": 0.6282902956008911,
+        "mixture": 0.6337602138519287
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.030926051803862008,
+        "instrumental": 0.09889655910213463,
+        "mixture": 0.10355320630661147
+      }
+    },
+    "ebea0f1d-8e23-469e-8eed-5269a9c684f0": {
+      "uuid": "ebea0f1d-8e23-469e-8eed-5269a9c684f0",
+      "artist": "Holy Magick",
+      "title": "It's Your Money",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9043650,
+      "frames_max": 9043650,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4246823787689209,
+        "instrumental": 0.39415717124938965,
+        "mixture": 0.6141024827957153
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04256701482261179,
+        "instrumental": 0.07210080006166068,
+        "mixture": 0.08372829805478517
+      }
+    },
+    "7524054e-dc67-47e0-8c26-ea1d4d70d2fb": {
+      "uuid": "7524054e-dc67-47e0-8c26-ea1d4d70d2fb",
+      "artist": "Centenary",
+      "title": "Here I Stay",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8682093,
+      "frames_max": 8682093,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.268105149269104,
+        "instrumental": 0.5282351970672607,
+        "mixture": 0.5651543140411377
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026995153519717905,
+        "instrumental": 0.05564602625518907,
+        "mixture": 0.06186592616641175
+      }
+    },
+    "4a896cde-57c6-4646-b610-1b0b654d0349": {
+      "uuid": "4a896cde-57c6-4646-b610-1b0b654d0349",
+      "artist": "Firefly",
+      "title": "Alone At Christmas",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7352339,
+      "frames_max": 7352339,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5624181032180786,
+        "instrumental": 0.7481734752655029,
+        "mixture": 0.7398982048034668
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.034391040705691926,
+        "instrumental": 0.05331042810906281,
+        "mixture": 0.06344711453496549
+      }
+    },
+    "78ef22ce-472f-4f82-8656-16df73b9465f": {
+      "uuid": "78ef22ce-472f-4f82-8656-16df73b9465f",
+      "artist": "Centenary",
+      "title": "Know Without Knowing",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8027781,
+      "frames_max": 8027781,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3671875,
+        "instrumental": 0.9909853935241699,
+        "mixture": 1.041369915008545
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 2
+      },
+      "rms": {
+        "vocals": 0.045982890898320604,
+        "instrumental": 0.0913441977191545,
+        "mixture": 0.10228774433591861
+      }
+    },
+    "25be35fb-ab11-485c-9b71-4fcb46ef3c2a": {
+      "uuid": "25be35fb-ab11-485c-9b71-4fcb46ef3c2a",
+      "artist": "Iain Kerr & Friends",
+      "title": "I Dont Need That Doctor",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7013112,
+      "frames_max": 7013112,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.48317837715148926,
+        "instrumental": 0.4049875736236572,
+        "mixture": 0.5847233533859253
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.034523234301382225,
+        "instrumental": 0.05276351824970409,
+        "mixture": 0.06303842921126072
+      }
+    },
+    "825f697d-5fcd-4429-ba33-23163c726ca7": {
+      "uuid": "825f697d-5fcd-4429-ba33-23163c726ca7",
+      "artist": "Skipsam Soo",
+      "title": "Auld Lang Syne",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 7681669,
+      "frames_max": 7681669,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2238461971282959,
+        "instrumental": 0.6800251007080078,
+        "mixture": 0.6896398067474365
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.031504900409378894,
+        "instrumental": 0.08383940700849399,
+        "mixture": 0.08955269769724598
+      }
+    },
+    "13f233aa-a2e5-4683-8533-2f1e344b55b4": {
+      "uuid": "13f233aa-a2e5-4683-8533-2f1e344b55b4",
+      "artist": "Rivum",
+      "title": "Feel Low",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11227860,
+      "frames_max": 11227860,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5400353670120239,
+        "instrumental": 0.7677322626113892,
+        "mixture": 0.8247256278991699
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.045778553843489396,
+        "instrumental": 0.0525626994606425,
+        "mixture": 0.0696914752604514
+      }
+    },
+    "b876b54b-6007-4d36-a6f4-efed8829d5fc": {
+      "uuid": "b876b54b-6007-4d36-a6f4-efed8829d5fc",
+      "artist": "Centenary",
+      "title": "Sick Of Waiting",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9878400,
+      "frames_max": 9878400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.242950439453125,
+        "instrumental": 0.705718994140625,
+        "mixture": 0.738861083984375
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03480563753530826,
+        "instrumental": 0.06861886799389402,
+        "mixture": 0.07697411347024219
+      }
+    },
+    "8ce11544-9a6f-4f1e-ac2f-fc10343f15c8": {
+      "uuid": "8ce11544-9a6f-4f1e-ac2f-fc10343f15c8",
+      "artist": "Holy Magick",
+      "title": "Wake Up So",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 8202600,
+      "frames_max": 8226655,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.29545092582702637,
+        "instrumental": 0.4617534875869751,
+        "mixture": 0.5144188404083252
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03904629015053981,
+        "instrumental": 0.05799899446831897,
+        "mixture": 0.07001117070371299
+      }
+    },
+    "a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd": {
+      "uuid": "a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd",
+      "artist": "Rivum",
+      "title": "Hating On Me",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9807410,
+      "frames_max": 9807410,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3115379810333252,
+        "instrumental": 0.545458197593689,
+        "mixture": 0.6398266553878784
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04087136666418411,
+        "instrumental": 0.041568044791672226,
+        "mixture": 0.05823102776217145
+      }
+    },
+    "dda2c057-6d73-43fa-a130-d7d6562c09ca": {
+      "uuid": "dda2c057-6d73-43fa-a130-d7d6562c09ca",
+      "artist": "Modified Freq",
+      "title": "Fire",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 24762150,
+      "frames_max": 24772608,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5057873725891113,
+        "instrumental": 0.6125048398971558,
+        "mixture": 0.6580518484115601
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.016454289887243498,
+        "instrumental": 0.05732577627201062,
+        "mixture": 0.05966297883895739
+      }
+    },
+    "f40ffd10-4e8b-41e6-bd8a-971929ca9138": {
+      "uuid": "f40ffd10-4e8b-41e6-bd8a-971929ca9138",
+      "artist": "The Unfortunates",
+      "title": "Cleaner",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 9525600,
+      "frames_max": 9568256,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.47062647342681885,
+        "instrumental": 0.46699094772338867,
+        "mixture": 0.5181494951248169
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026484196957064502,
+        "instrumental": 0.051089022248287166,
+        "mixture": 0.05751586506598513
+      }
+    },
+    "c6d73235-1dd5-4085-a3b3-50a3466c6168": {
+      "uuid": "c6d73235-1dd5-4085-a3b3-50a3466c6168",
+      "artist": "Centenary",
+      "title": "Stay or Leave",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 9261000,
+      "frames_max": 9306112,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2749732732772827,
+        "instrumental": 0.4398895502090454,
+        "mixture": 0.4404696226119995
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.022906537778413588,
+        "instrumental": 0.0471246465737918,
+        "mixture": 0.052405228186267534
+      }
+    },
+    "6ce087b4-e571-4472-9be2-04b5340311c6": {
+      "uuid": "6ce087b4-e571-4472-9be2-04b5340311c6",
+      "artist": "Firefly",
+      "title": "Electric",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9591750,
+      "frames_max": 9591750,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.30531466007232666,
+        "instrumental": 0.9325001239776611,
+        "mixture": 0.932857871055603
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03645482482207102,
+        "instrumental": 0.06538038946813869,
+        "mixture": 0.07483757401129862
+      }
+    },
+    "9eb8bc50-cffb-4c19-be0e-d27423e3e102": {
+      "uuid": "9eb8bc50-cffb-4c19-be0e-d27423e3e102",
+      "artist": "Oberheads",
+      "title": "Horizon",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 12789000,
+      "frames_max": 12789000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2478734254837036,
+        "instrumental": 0.49654603004455566,
+        "mixture": 0.5284922122955322
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.044282272961973505,
+        "instrumental": 0.05959874141342396,
+        "mixture": 0.0742217870222291
+      }
+    },
+    "25516a0f-3197-47e4-8fbf-de9500fc68d2": {
+      "uuid": "25516a0f-3197-47e4-8fbf-de9500fc68d2",
+      "artist": "FNDEF",
+      "title": "You're The One",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8265600,
+      "frames_max": 8265600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.46419060230255127,
+        "instrumental": 0.6185867786407471,
+        "mixture": 0.6794595718383789
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04936354743364429,
+        "instrumental": 0.06008528589732214,
+        "mixture": 0.07783186382754033
+      }
+    },
+    "88b545e5-4d06-4d55-a306-1bd3a2915ee5": {
+      "uuid": "88b545e5-4d06-4d55-a306-1bd3a2915ee5",
+      "artist": "Ritual Slaughter",
+      "title": "Stand Up",
+      "role_before": "train_clean",
+      "status": "recover_silent_tail",
+      "frames_min": 16140600,
+      "frames_max": 16187392,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3440753221511841,
+        "instrumental": 0.4576641321182251,
+        "mixture": 0.6324557065963745
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03338207288767217,
+        "instrumental": 0.053029171985524384,
+        "mixture": 0.06266340027985232
+      }
+    },
+    "b8d6f3eb-f2d6-4342-af90-6d09f5257b6b": {
+      "uuid": "b8d6f3eb-f2d6-4342-af90-6d09f5257b6b",
+      "artist": "Vinegar Stroke",
+      "title": "Athazagora",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10495800,
+      "frames_max": 10495800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.1743011474609375,
+        "instrumental": 0.4786585569381714,
+        "mixture": 0.48788654804229736
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02281126194429587,
+        "instrumental": 0.04712926630487661,
+        "mixture": 0.0523748699618679
+      }
+    },
+    "c70471f9-9c4a-41c9-b8f8-20ac38847a8e": {
+      "uuid": "c70471f9-9c4a-41c9-b8f8-20ac38847a8e",
+      "artist": "Holy Magick",
+      "title": "Old Friends",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11918025,
+      "frames_max": 11918025,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.42285656929016113,
+        "instrumental": 0.6855466365814209,
+        "mixture": 0.7515628337860107
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.032701371066277594,
+        "instrumental": 0.06838307435831423,
+        "mixture": 0.07586116046159881
+      }
+    },
+    "7efcb55d-c0db-472f-b765-1739ad7536aa": {
+      "uuid": "7efcb55d-c0db-472f-b765-1739ad7536aa",
+      "artist": "Firefly",
+      "title": "Write It Down",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10254883,
+      "frames_max": 10254883,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2828965187072754,
+        "instrumental": 0.6631516218185425,
+        "mixture": 0.6619508266448975
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02508617578816513,
+        "instrumental": 0.03749487563247347,
+        "mixture": 0.04507935216585115
+      }
+    },
+    "48c78ca6-18e9-42f2-9f05-fdbee90a7786": {
+      "uuid": "48c78ca6-18e9-42f2-9f05-fdbee90a7786",
+      "artist": "Iain Kerr & Friends",
+      "title": "Still Wont Get Me To Cry",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 7874116,
+      "frames_max": 7874116,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.42593061923980713,
+        "instrumental": 0.8369543552398682,
+        "mixture": 0.8369543552398682
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.019560587153837537,
+        "instrumental": 0.06107021635644312,
+        "mixture": 0.06412531677330355
+      }
+    },
+    "bbf40b5a-8ef9-4aec-a6c3-8b8706eb2ba0": {
+      "uuid": "bbf40b5a-8ef9-4aec-a6c3-8b8706eb2ba0",
+      "artist": "Skipsam Soo",
+      "title": "Hark The Herald Angels Sing",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 7246770,
+      "frames_max": 7246770,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3755289316177368,
+        "instrumental": 0.8814980983734131,
+        "mixture": 0.9958018064498901
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.035202476682100935,
+        "instrumental": 0.08144139709653193,
+        "mixture": 0.08873003760825714
+      }
+    },
+    "7ba734f0-547e-4142-a9b4-01a0c25b9d1f": {
+      "uuid": "7ba734f0-547e-4142-a9b4-01a0c25b9d1f",
+      "artist": "Firefly",
+      "title": "Find Your Smile",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10828246,
+      "frames_max": 10828246,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.23444366455078125,
+        "instrumental": 0.712722659111023,
+        "mixture": 0.7393702268600464
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02018936086676207,
+        "instrumental": 0.05994292187561281,
+        "mixture": 0.0632344346844495
+      }
+    },
+    "fc3c9e48-e2ac-4088-af65-68404baa7f12": {
+      "uuid": "fc3c9e48-e2ac-4088-af65-68404baa7f12",
+      "artist": "Ben James",
+      "title": "We Were Young",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9347049,
+      "frames_max": 9347049,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3456578254699707,
+        "instrumental": 0.6469360589981079,
+        "mixture": 0.7412956953048706
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03354998244741599,
+        "instrumental": 0.06318884205301105,
+        "mixture": 0.07153158872661147
+      }
+    },
+    "6a67c964-4514-4bdd-86d4-e290e67ab593": {
+      "uuid": "6a67c964-4514-4bdd-86d4-e290e67ab593",
+      "artist": "Iain Kerr & Friends",
+      "title": "It Was Only Ever You",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 6791400,
+      "frames_max": 6791400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.6555318832397461,
+        "instrumental": 0.5985873937606812,
+        "mixture": 0.7096108198165894
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02665417829998982,
+        "instrumental": 0.04876092472490237,
+        "mixture": 0.05556362416337177
+      }
+    },
+    "e62afdcd-0c96-4bee-80c7-1c17b897a6d7": {
+      "uuid": "e62afdcd-0c96-4bee-80c7-1c17b897a6d7",
+      "artist": "Juniper",
+      "title": "Triangles",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10385550,
+      "frames_max": 10385550,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2606595754623413,
+        "instrumental": 0.4209625720977783,
+        "mixture": 0.4466904401779175
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.025163887032467587,
+        "instrumental": 0.03377363692539744,
+        "mixture": 0.0421296946702953
+      }
+    },
+    "0d528a19-cb0f-4421-b250-444f9343e51c": {
+      "uuid": "0d528a19-cb0f-4421-b250-444f9343e51c",
+      "artist": "Skipsam Soo",
+      "title": "Away In A Manger",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 3942540,
+      "frames_max": 3942540,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.36949610710144043,
+        "instrumental": 0.6866487264633179,
+        "mixture": 0.8052405118942261
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.059792873457623935,
+        "instrumental": 0.0844871272843385,
+        "mixture": 0.10350935338988841
+      }
+    },
+    "69dff382-cfcb-457c-98e5-978450e1b76a": {
+      "uuid": "69dff382-cfcb-457c-98e5-978450e1b76a",
+      "artist": "Juniper",
+      "title": "Utopia",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7954429,
+      "frames_max": 7954429,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3314509391784668,
+        "instrumental": 0.4749218225479126,
+        "mixture": 0.500505805015564
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.027524039455374127,
+        "instrumental": 0.040479754975958966,
+        "mixture": 0.048946889097403225
+      }
+    },
+    "7a9f3169-7bdf-483c-9634-8e5b097d50df": {
+      "uuid": "7a9f3169-7bdf-483c-9634-8e5b097d50df",
+      "artist": "Frank Sermon",
+      "title": "Unassuming Truth",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 12879321,
+      "frames_max": 12879321,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.17721211910247803,
+        "instrumental": 0.43107378482818604,
+        "mixture": 0.4752699136734009
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02219718142198888,
+        "instrumental": 0.046449507425151165,
+        "mixture": 0.05147317465729909
+      }
+    },
+    "d028d7c2-45c1-4846-b7df-4964238fd460": {
+      "uuid": "d028d7c2-45c1-4846-b7df-4964238fd460",
+      "artist": "Fröst",
+      "title": "Scars On The Lining",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 6758458,
+      "frames_max": 6758458,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.16117191314697266,
+        "instrumental": 0.4975402355194092,
+        "mixture": 0.4975402355194092
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.018290433223719895,
+        "instrumental": 0.07467059946029347,
+        "mixture": 0.07690575051756121
+      }
+    },
+    "58efddfb-04b3-4951-858e-e7dbcfccfc21": {
+      "uuid": "58efddfb-04b3-4951-858e-e7dbcfccfc21",
+      "artist": "PaletteFace",
+      "title": "Back In The Middle",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8599500,
+      "frames_max": 8599500,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4088470935821533,
+        "instrumental": 0.551819920539856,
+        "mixture": 0.5699100494384766
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02606156476426807,
+        "instrumental": 0.045032292420064075,
+        "mixture": 0.05202899899787348
+      }
+    },
+    "6cd44645-ed19-4ecc-a57c-58d400005b29": {
+      "uuid": "6cd44645-ed19-4ecc-a57c-58d400005b29",
+      "artist": "Frank Sermon",
+      "title": "4 Sets",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 5644800,
+      "frames_max": 5701632,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.397807240486145,
+        "instrumental": 0.634993314743042,
+        "mixture": 0.6351242065429688
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.027525658014900777,
+        "instrumental": 0.06331243913241275,
+        "mixture": 0.06905008294709583
+      }
+    },
+    "0e0d57cd-8662-4091-86d4-ed3e35d04ef6": {
+      "uuid": "0e0d57cd-8662-4091-86d4-ed3e35d04ef6",
+      "artist": "Firefly",
+      "title": "The Best In Me",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 10275300,
+      "frames_max": 10289152,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.316173791885376,
+        "instrumental": 0.5559817552566528,
+        "mixture": 0.5559673309326172
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.028622835144093473,
+        "instrumental": 0.05902179436210631,
+        "mixture": 0.06557520959098255
+      }
+    },
+    "de22c812-b5c3-4c7d-92aa-f62faf8b63f7": {
+      "uuid": "de22c812-b5c3-4c7d-92aa-f62faf8b63f7",
+      "artist": "Iain Kerr & Friends",
+      "title": "I Need Your Sunshine",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9011200,
+      "frames_max": 9011200,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4919196367263794,
+        "instrumental": 0.6318916082382202,
+        "mixture": 0.6485289335250854
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.024840095136945683,
+        "instrumental": 0.05551693644843329,
+        "mixture": 0.060849803530696196
+      }
+    },
+    "9f581867-9f63-4ec4-8a43-e62c3c4230a6": {
+      "uuid": "9f581867-9f63-4ec4-8a43-e62c3c4230a6",
+      "artist": "Firefly",
+      "title": "So Much More",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 3150650,
+      "frames_max": 3150650,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2549903392791748,
+        "instrumental": 0.5569348335266113,
+        "mixture": 0.6101336479187012
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03266822378998855,
+        "instrumental": 0.057063683352385444,
+        "mixture": 0.06576735832444222
+      }
+    },
+    "d2401d3d-967c-46be-b9a0-3da571105158": {
+      "uuid": "d2401d3d-967c-46be-b9a0-3da571105158",
+      "artist": "Frank Sermon",
+      "title": "Creatures Of The Night",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 11959116,
+      "frames_max": 11959116,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2751730680465698,
+        "instrumental": 0.49849534034729004,
+        "mixture": 0.49528801441192627
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023874016673543736,
+        "instrumental": 0.04773788105634862,
+        "mixture": 0.05337530941375028
+      }
+    },
+    "0f5fb60c-51d4-4618-871d-650c9e927b79": {
+      "uuid": "0f5fb60c-51d4-4618-871d-650c9e927b79",
+      "artist": "Firefly",
+      "title": "Angel In Waiting",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10650987,
+      "frames_max": 10650987,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5802220106124878,
+        "instrumental": 1.100299596786499,
+        "mixture": 1.1012367010116577
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 1,
+        "mixture": 3
+      },
+      "rms": {
+        "vocals": 0.041421238586374795,
+        "instrumental": 0.07475687866596474,
+        "mixture": 0.08545575114673236
+      }
+    },
+    "fd6e4b4a-f33a-4f3c-aa6e-7c65fd5dc0bc": {
+      "uuid": "fd6e4b4a-f33a-4f3c-aa6e-7c65fd5dc0bc",
+      "artist": "Firefly",
+      "title": "Let's Get Lost",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9657900,
+      "frames_max": 9657900,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3289302587509155,
+        "instrumental": 0.504507303237915,
+        "mixture": 0.5909992456436157
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.028040955236286316,
+        "instrumental": 0.054415540637015425,
+        "mixture": 0.061188933755563495
+      }
+    },
+    "046ab651-a333-46e1-9d27-ab14ee036c42": {
+      "uuid": "046ab651-a333-46e1-9d27-ab14ee036c42",
+      "artist": "Skipsam Soo",
+      "title": "Good King Wenceslas",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 7780671,
+      "frames_max": 7780671,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.27857959270477295,
+        "instrumental": 0.6665769815444946,
+        "mixture": 0.7228856086730957
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03586430645871696,
+        "instrumental": 0.0781609860494225,
+        "mixture": 0.08599140861300388
+      }
+    },
+    "04f22a24-b328-47aa-8251-ce3ae8a64c07": {
+      "uuid": "04f22a24-b328-47aa-8251-ce3ae8a64c07",
+      "artist": "Iain Kerr & Friends",
+      "title": "Can't Play The Blues",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9349200,
+      "frames_max": 9349200,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4632681608200073,
+        "instrumental": 0.5009806156158447,
+        "mixture": 0.5198954343795776
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.020660986280293572,
+        "instrumental": 0.05376479303868554,
+        "mixture": 0.057599473058620385
+      }
+    },
+    "d4df499c-e394-4753-b459-e167e6a58bad": {
+      "uuid": "d4df499c-e394-4753-b459-e167e6a58bad",
+      "artist": "Holy Magick",
+      "title": "Crystal Observatory",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7938000,
+      "frames_max": 7938000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3823525905609131,
+        "instrumental": 0.4268045425415039,
+        "mixture": 0.5407842397689819
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04256443899545193,
+        "instrumental": 0.0691808830381245,
+        "mixture": 0.08119964196042308
+      }
+    },
+    "87a5da23-f17b-44da-accf-c04832f81a14": {
+      "uuid": "87a5da23-f17b-44da-accf-c04832f81a14",
+      "artist": "Firefly",
+      "title": "I'm Feeling Fine",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 9857282,
+      "frames_max": 9895936,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.27141499519348145,
+        "instrumental": 0.6262383460998535,
+        "mixture": 0.6643342971801758
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02428443125829364,
+        "instrumental": 0.06686392551277313,
+        "mixture": 0.07119543223592227
+      }
+    },
+    "21ce1331-6066-4ff4-9a54-f6f62bb5fb0d": {
+      "uuid": "21ce1331-6066-4ff4-9a54-f6f62bb5fb0d",
+      "artist": "FNDEF",
+      "title": "Bad News",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10369154,
+      "frames_max": 10369154,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.32184314727783203,
+        "instrumental": 0.5977383852005005,
+        "mixture": 0.7266364097595215
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03131658773779952,
+        "instrumental": 0.06205305775970901,
+        "mixture": 0.06950007215484012
+      }
+    },
+    "d890ff35-300d-49f2-8054-49ab47262987": {
+      "uuid": "d890ff35-300d-49f2-8054-49ab47262987",
+      "artist": "Juniper",
+      "title": "God Knows",
+      "role_before": "train_clean",
+      "status": "recover_silent_tail",
+      "frames_min": 12700800,
+      "frames_max": 12713984,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3487870693206787,
+        "instrumental": 0.7650827169418335,
+        "mixture": 0.7650827169418335
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03059288203433783,
+        "instrumental": 0.037249988870582895,
+        "mixture": 0.04816731773608048
+      }
+    },
+    "3e656eec-84d4-4a45-b410-d3817d849f92": {
+      "uuid": "3e656eec-84d4-4a45-b410-d3817d849f92",
+      "artist": "Firefly",
+      "title": "You Can Bring The Sunshine",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10980900,
+      "frames_max": 10980900,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5170105695724487,
+        "instrumental": 0.7031463384628296,
+        "mixture": 0.7033756971359253
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03892386081646954,
+        "instrumental": 0.05900355330571655,
+        "mixture": 0.07066695304373757
+      }
+    },
+    "c2ba72ec-cf74-4155-a7c1-ddd921ac41d3": {
+      "uuid": "c2ba72ec-cf74-4155-a7c1-ddd921ac41d3",
+      "artist": "Greenbacks",
+      "title": "Thinking It's a Sign",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 7408800,
+      "frames_max": 7408800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.25333142280578613,
+        "instrumental": 0.4299619197845459,
+        "mixture": 0.4317498207092285
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.01436126318660547,
+        "instrumental": 0.06013099382151733,
+        "mixture": 0.06182277306736567
+      }
+    },
+    "89c515c9-5e93-4cb4-9806-20432d2d074d": {
+      "uuid": "89c515c9-5e93-4cb4-9806-20432d2d074d",
+      "artist": "Firefly",
+      "title": "Ghetto In My Heart",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 11466000,
+      "frames_max": 11468800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5253057479858398,
+        "instrumental": 0.61011803150177,
+        "mixture": 0.7203218936920166
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.024500735891503412,
+        "instrumental": 0.06682052722520143,
+        "mixture": 0.07115313262307751
+      }
+    },
+    "0358fd1e-244a-4422-9a42-29b5d68f6e4b": {
+      "uuid": "0358fd1e-244a-4422-9a42-29b5d68f6e4b",
+      "artist": "Frank O Pinions",
+      "title": "What Are The Odds",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 14437244,
+      "frames_max": 14437244,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.29568278789520264,
+        "instrumental": 0.6468505859375,
+        "mixture": 0.6692208051681519
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02116223145181739,
+        "instrumental": 0.054098206113938556,
+        "mixture": 0.05802040063817971
+      }
+    },
+    "5f04798d-c7be-4b8a-90bd-1fcd9946e875": {
+      "uuid": "5f04798d-c7be-4b8a-90bd-1fcd9946e875",
+      "artist": "Firefly",
+      "title": "The Black Dog",
+      "role_before": "quarantine",
+      "status": "exclude_duplicate_stem",
+      "frames_min": 11146275,
+      "frames_max": 11146275,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 1.0175950527191162,
+        "instrumental": 0.9865474700927734,
+        "mixture": 1.19631826877594
+      },
+      "overs": {
+        "vocals": 3,
+        "instrumental": 0,
+        "mixture": 26
+      },
+      "rms": {
+        "vocals": 0.09239533061595656,
+        "instrumental": 0.070495572248222,
+        "mixture": 0.11623844732409074
+      }
+    },
+    "22d265ef-ee2b-4aba-8d60-c3430295cd6d": {
+      "uuid": "22d265ef-ee2b-4aba-8d60-c3430295cd6d",
+      "artist": "Lodestone",
+      "title": "Standin' On My Own Two Feet",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8996400,
+      "frames_max": 8996400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.32125091552734375,
+        "instrumental": 0.512709379196167,
+        "mixture": 0.5586735010147095
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026482655437259594,
+        "instrumental": 0.05849492589102107,
+        "mixture": 0.06417490153462815
+      }
+    },
+    "05e7af85-9721-4b42-952a-ccd34feb6033": {
+      "uuid": "05e7af85-9721-4b42-952a-ccd34feb6033",
+      "artist": "Battlestar",
+      "title": "Distant Eyes",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 7799548,
+      "frames_max": 7799548,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.19982469081878662,
+        "instrumental": 0.5661273002624512,
+        "mixture": 0.5661273002624512
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02479681584242891,
+        "instrumental": 0.05135231703644023,
+        "mixture": 0.05702547569524155
+      }
+    },
+    "215391aa-1168-42dd-9cab-f8b0c6ff566b": {
+      "uuid": "215391aa-1168-42dd-9cab-f8b0c6ff566b",
+      "artist": "Modified Freq",
+      "title": "Real",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9437400,
+      "frames_max": 9437400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.42274153232574463,
+        "instrumental": 0.5447701215744019,
+        "mixture": 0.6523176431655884
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026470621159864347,
+        "instrumental": 0.05669364322504645,
+        "mixture": 0.06260208981953619
+      }
+    },
+    "64549dc5-4104-4f8c-bce1-560d44e94562": {
+      "uuid": "64549dc5-4104-4f8c-bce1-560d44e94562",
+      "artist": "The Unfortunates",
+      "title": "Beserker",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 9305100,
+      "frames_max": 9306112,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.21003472805023193,
+        "instrumental": 0.3587087392807007,
+        "mixture": 0.3835623264312744
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023841729225548385,
+        "instrumental": 0.036686505869152924,
+        "mixture": 0.043743007684352665
+      }
+    },
+    "8b83ba75-5e35-48c4-b42f-5419da2e6301": {
+      "uuid": "8b83ba75-5e35-48c4-b42f-5419da2e6301",
+      "artist": "Firefly",
+      "title": "Remember Me To David",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7497000,
+      "frames_max": 7497000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4016035795211792,
+        "instrumental": 0.7662286758422852,
+        "mixture": 0.7882285118103027
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03430231488185052,
+        "instrumental": 0.06355295035117259,
+        "mixture": 0.07217903436188512
+      }
+    },
+    "260c431b-72d4-4ac6-bae5-ee49ce5c0fe4": {
+      "uuid": "260c431b-72d4-4ac6-bae5-ee49ce5c0fe4",
+      "artist": "The Followers",
+      "title": "Radio",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8968267,
+      "frames_max": 8968267,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.315582275390625,
+        "instrumental": 0.472198486328125,
+        "mixture": 0.555450439453125
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04116302820403582,
+        "instrumental": 0.07489660803542514,
+        "mixture": 0.08547652005882582
+      }
+    },
+    "fcd1937f-2b21-4a78-889a-7b7e63e0ebdd": {
+      "uuid": "fcd1937f-2b21-4a78-889a-7b7e63e0ebdd",
+      "artist": "Firefly",
+      "title": "A Million Things",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 10099976,
+      "frames_max": 10158080,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.27649545669555664,
+        "instrumental": 0.5620776414871216,
+        "mixture": 0.6257084608078003
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02861030300136817,
+        "instrumental": 0.0576951441752994,
+        "mixture": 0.06441126447773639
+      }
+    },
+    "e2ccbc17-44bf-431a-af2b-4cf2fbd19a72": {
+      "uuid": "e2ccbc17-44bf-431a-af2b-4cf2fbd19a72",
+      "artist": "Firefly",
+      "title": "Power Of Two",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10848600,
+      "frames_max": 10848600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.12251865863800049,
+        "instrumental": 0.65654456615448,
+        "mixture": 0.6563236713409424
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.01637893336612944,
+        "instrumental": 0.046736864234044,
+        "mixture": 0.04954793710902648
+      }
+    },
+    "58fa04aa-426f-4e16-a112-29eb6e2f2d3e": {
+      "uuid": "58fa04aa-426f-4e16-a112-29eb6e2f2d3e",
+      "artist": "Fröst",
+      "title": "Record Still Spinning",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9172800,
+      "frames_max": 9172800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2872767448425293,
+        "instrumental": 0.5383055210113525,
+        "mixture": 0.6412477493286133
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03703295457085627,
+        "instrumental": 0.06878467962309105,
+        "mixture": 0.07811487982058361
+      }
+    },
+    "aefc1609-976b-423e-8516-f7d588d64ff7": {
+      "uuid": "aefc1609-976b-423e-8516-f7d588d64ff7",
+      "artist": "Firefly",
+      "title": "Last Days Of The Empire",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11284511,
+      "frames_max": 11284511,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.29506897926330566,
+        "instrumental": 0.751955509185791,
+        "mixture": 0.7864342927932739
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0239557481348592,
+        "instrumental": 0.06081416284676294,
+        "mixture": 0.06532624212342984
+      }
+    },
+    "faad432d-6ad0-492d-96f1-321eeb9685b5": {
+      "uuid": "faad432d-6ad0-492d-96f1-321eeb9685b5",
+      "artist": "Holy Magick",
+      "title": "Hungry Mind",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8213625,
+      "frames_max": 8213625,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.26117634773254395,
+        "instrumental": 0.45459258556365967,
+        "mixture": 0.506436824798584
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.027642498111894623,
+        "instrumental": 0.06319110866102673,
+        "mixture": 0.06895478135811092
+      }
+    },
+    "43ca388d-3e62-4df2-b72d-abf407a7aa5a": {
+      "uuid": "43ca388d-3e62-4df2-b72d-abf407a7aa5a",
+      "artist": "Firefly",
+      "title": "You Gotta Have A Plan",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 9686661,
+      "frames_max": 9699328,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2790567874908447,
+        "instrumental": 0.45911645889282227,
+        "mixture": 0.45908427238464355
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.020990602383359334,
+        "instrumental": 0.03172595325405248,
+        "mixture": 0.038061128506677575
+      }
+    },
+    "9efa702f-c6b1-40bb-93ef-095b34a5b775": {
+      "uuid": "9efa702f-c6b1-40bb-93ef-095b34a5b775",
+      "artist": "FNDEF",
+      "title": "Time To Show",
+      "role_before": "train_clean",
+      "status": "exclude_start_conflict",
+      "frames_min": 9763316,
+      "frames_max": 9763316,
+      "time_reference_count": 2,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2736901044845581,
+        "instrumental": 0.6086910963058472,
+        "mixture": 0.6469842195510864
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03792377662606774,
+        "instrumental": 0.05545691823235371,
+        "mixture": 0.06717010166060924
+      }
+    },
+    "28748b6e-6125-42f7-998d-2ad734e39b6c": {
+      "uuid": "28748b6e-6125-42f7-998d-2ad734e39b6c",
+      "artist": "Holy Magick",
+      "title": "Stolen Car",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8927374,
+      "frames_max": 8927374,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2912179231643677,
+        "instrumental": 0.7118871212005615,
+        "mixture": 0.7162536382675171
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02770010417094516,
+        "instrumental": 0.09245938049061024,
+        "mixture": 0.09652049198196862
+      }
+    },
+    "75be2864-8b5f-45a1-ae09-6ba10f070f33": {
+      "uuid": "75be2864-8b5f-45a1-ae09-6ba10f070f33",
+      "artist": "Skipsam Soo",
+      "title": "God Rest Ye Merry Gentlemen",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9929463,
+      "frames_max": 9929463,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2501460313796997,
+        "instrumental": 0.5398818254470825,
+        "mixture": 0.5582643747329712
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.040947940839059054,
+        "instrumental": 0.06565084604273498,
+        "mixture": 0.07732946831876124
+      }
+    },
+    "16fb6c39-3834-4cfc-abf4-abb4a8d4646c": {
+      "uuid": "16fb6c39-3834-4cfc-abf4-abb4a8d4646c",
+      "artist": "Topsoil",
+      "title": "Paranoid Filter",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 14112000,
+      "frames_max": 14112000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2637197971343994,
+        "instrumental": 0.5947672128677368,
+        "mixture": 0.592422604560852
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.024425285819915443,
+        "instrumental": 0.05740753344216464,
+        "mixture": 0.062382360787939066
+      }
+    },
+    "fac94d9a-59da-4f83-9027-3eafe082ad16": {
+      "uuid": "fac94d9a-59da-4f83-9027-3eafe082ad16",
+      "artist": "Calculus",
+      "title": "Enouement",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10584000,
+      "frames_max": 10584000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.29046928882598877,
+        "instrumental": 0.4578169584274292,
+        "mixture": 0.47004783153533936
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.030004151461621623,
+        "instrumental": 0.04742816022069111,
+        "mixture": 0.05609920127003089
+      }
+    },
+    "1f98fe4d-26c7-460f-9f68-33964bc4d8d3": {
+      "uuid": "1f98fe4d-26c7-460f-9f68-33964bc4d8d3",
+      "artist": "Modified Freq",
+      "title": "Demise Of Bruno",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 8820000,
+      "frames_max": 8847360,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2013012170791626,
+        "instrumental": 0.614922046661377,
+        "mixture": 0.7051453590393066
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.018858678078780864,
+        "instrumental": 0.03429037714806208,
+        "mixture": 0.03910463076634952
+      }
+    },
+    "125fc63d-9b69-4170-a46a-42c91bc28446": {
+      "uuid": "125fc63d-9b69-4170-a46a-42c91bc28446",
+      "artist": "Centenary",
+      "title": "At Night",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8289838,
+      "frames_max": 8289838,
+      "time_reference_count": 1,
+      "missing_bwf": true,
+      "peak": {
+        "vocals": 0.2818603515625,
+        "instrumental": 0.4782198667526245,
+        "mixture": 0.4933626651763916
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03806118891605795,
+        "instrumental": 0.047578237484564745,
+        "mixture": 0.06091321763746743
+      }
+    },
+    "afca84b2-0277-4b1b-8696-5f14543f338c": {
+      "uuid": "afca84b2-0277-4b1b-8696-5f14543f338c",
+      "artist": "The Followers",
+      "title": "Silver Screen",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10467479,
+      "frames_max": 10467479,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.42859888076782227,
+        "instrumental": 0.6126660108566284,
+        "mixture": 0.7023825645446777
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.05736152500215698,
+        "instrumental": 0.07700836343678083,
+        "mixture": 0.09609445276917161
+      }
+    },
+    "3e7985e5-408f-4cf8-92b9-b9f62f738dd3": {
+      "uuid": "3e7985e5-408f-4cf8-92b9-b9f62f738dd3",
+      "artist": "Frank Sermon",
+      "title": "Echoing",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 10053005,
+      "frames_max": 10092544,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3790167570114136,
+        "instrumental": 0.5141454935073853,
+        "mixture": 0.5658164024353027
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03635370531770971,
+        "instrumental": 0.05043833622224646,
+        "mixture": 0.062161114132397007
+      }
+    },
+    "cc7f7675-d3c8-4a49-a2d7-a8959b694004": {
+      "uuid": "cc7f7675-d3c8-4a49-a2d7-a8959b694004",
+      "artist": "Firefly",
+      "title": "Glory Days",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8712439,
+      "frames_max": 8712439,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.237152099609375,
+        "instrumental": 0.7413604259490967,
+        "mixture": 0.7428675889968872
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.024221578607628996,
+        "instrumental": 0.045557963156787395,
+        "mixture": 0.05157243425122771
+      }
+    },
+    "0a589d65-50a3-4999-8f16-b5b6199bceee": {
+      "uuid": "0a589d65-50a3-4999-8f16-b5b6199bceee",
+      "artist": "Holy Magick",
+      "title": "Panic!",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10726475,
+      "frames_max": 10726475,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3395354747772217,
+        "instrumental": 0.49208784103393555,
+        "mixture": 0.5653332471847534
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.042686856970456155,
+        "instrumental": 0.05716136032724724,
+        "mixture": 0.07129510702862285
+      }
+    },
+    "8804c154-6294-481a-ad63-bc61162cae2f": {
+      "uuid": "8804c154-6294-481a-ad63-bc61162cae2f",
+      "artist": "Firefly",
+      "title": "Never Say Never",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9644670,
+      "frames_max": 9644670,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.388041615486145,
+        "instrumental": 0.6716940402984619,
+        "mixture": 0.6933255195617676
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0405465680567871,
+        "instrumental": 0.05879177330970074,
+        "mixture": 0.07144918334832467
+      }
+    },
+    "bc1f2967-f834-43bd-aadc-95afc897cfe7": {
+      "uuid": "bc1f2967-f834-43bd-aadc-95afc897cfe7",
+      "artist": "Juniper",
+      "title": "Nice To Be Home",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 11952567,
+      "frames_max": 11993088,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2987934350967407,
+        "instrumental": 0.5148187875747681,
+        "mixture": 0.514951229095459
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.016520713345543538,
+        "instrumental": 0.03688802481475149,
+        "mixture": 0.04035516037517127
+      }
+    },
+    "6b48c9de-fa34-4635-9718-04e01a03a0fe": {
+      "uuid": "6b48c9de-fa34-4635-9718-04e01a03a0fe",
+      "artist": " Ritual Slaughter",
+      "title": "Resistance",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 12524400,
+      "frames_max": 12524400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.31584084033966064,
+        "instrumental": 0.5106505155563354,
+        "mixture": 0.5323065519332886
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.039542943065126734,
+        "instrumental": 0.06358956094737041,
+        "mixture": 0.0748896184318583
+      }
+    },
+    "33b1d4e9-96d7-4b18-9ffc-199c579aad78": {
+      "uuid": "33b1d4e9-96d7-4b18-9ffc-199c579aad78",
+      "artist": "FNDEF",
+      "title": "Rain",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10372320,
+      "frames_max": 10372320,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3397698402404785,
+        "instrumental": 0.6332978010177612,
+        "mixture": 0.6939316987991333
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04287128561621807,
+        "instrumental": 0.0712709754503184,
+        "mixture": 0.0830353423990768
+      }
+    },
+    "f76e2c13-9a9a-4cac-b6dd-45b5111aac6d": {
+      "uuid": "f76e2c13-9a9a-4cac-b6dd-45b5111aac6d",
+      "artist": "Sour Cherry",
+      "title": "Embarrassment",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 8673000,
+      "frames_max": 8673000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.252651572227478,
+        "instrumental": 0.6439354419708252,
+        "mixture": 0.6057001352310181
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02625646953249356,
+        "instrumental": 0.039098261020339274,
+        "mixture": 0.04712971696441876
+      }
+    },
+    "8a307c5d-9d65-4f1c-a024-5eaeff1faa34": {
+      "uuid": "8a307c5d-9d65-4f1c-a024-5eaeff1faa34",
+      "artist": "Halos On Hooligans",
+      "title": "Doors",
+      "role_before": "train_clean",
+      "status": "exclude_start_conflict",
+      "frames_min": 10801350,
+      "frames_max": 10801350,
+      "time_reference_count": 2,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3124542236328125,
+        "instrumental": 0.7308335304260254,
+        "mixture": 0.8795045614242554
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026185616372111073,
+        "instrumental": 0.04752369977616062,
+        "mixture": 0.054311239819512455
+      }
+    },
+    "6031b120-f6e2-4999-96ba-a1e31be68ea8": {
+      "uuid": "6031b120-f6e2-4999-96ba-a1e31be68ea8",
+      "artist": "Firefly",
+      "title": "Any Human Heart",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10938618,
+      "frames_max": 10938618,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5746705532073975,
+        "instrumental": 0.4881021976470947,
+        "mixture": 0.6305125951766968
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023757258110029978,
+        "instrumental": 0.05140882702352834,
+        "mixture": 0.056632748506962795
+      }
+    },
+    "dc61c44e-a771-47a9-8934-a0eb8f3e08ac": {
+      "uuid": "dc61c44e-a771-47a9-8934-a0eb8f3e08ac",
+      "artist": "Modified Freq",
+      "title": "Take You Away",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8468279,
+      "frames_max": 8468279,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.31678593158721924,
+        "instrumental": 0.5075554847717285,
+        "mixture": 0.507556676864624
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02871732323189582,
+        "instrumental": 0.06024274757739441,
+        "mixture": 0.06675397196165175
+      }
+    },
+    "d624037a-1a76-4dd9-9e60-4ba380748a0b": {
+      "uuid": "d624037a-1a76-4dd9-9e60-4ba380748a0b",
+      "artist": "The Followers",
+      "title": "Kryptonite",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10721454,
+      "frames_max": 10721454,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.38580322265625,
+        "instrumental": 0.619171142578125,
+        "mixture": 0.61883544921875
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04284758348974961,
+        "instrumental": 0.053224963592450415,
+        "mixture": 0.0683228294721363
+      }
+    },
+    "bdcc429e-ed95-40d3-a1af-bad268d66b25": {
+      "uuid": "bdcc429e-ed95-40d3-a1af-bad268d66b25",
+      "artist": "Firefly",
+      "title": "Share It With You",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 5131971,
+      "frames_max": 5131971,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.31624019145965576,
+        "instrumental": 0.5941935777664185,
+        "mixture": 0.6187120676040649
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02568973752238076,
+        "instrumental": 0.053623847149926386,
+        "mixture": 0.05957480521703357
+      }
+    },
+    "3e41f238-7c48-4a42-ba70-5ee39824a844": {
+      "uuid": "3e41f238-7c48-4a42-ba70-5ee39824a844",
+      "artist": "Ritual Slaughter",
+      "title": "Dragons",
+      "role_before": "train_clean",
+      "status": "recover_silent_tail",
+      "frames_min": 9172800,
+      "frames_max": 9175040,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.22939956188201904,
+        "instrumental": 0.6098991632461548,
+        "mixture": 0.6319476366043091
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023558618042235024,
+        "instrumental": 0.06597564263679678,
+        "mixture": 0.07004611869041832
+      }
+    },
+    "3a6023c3-4cd8-46c0-a376-d353743648a9": {
+      "uuid": "3a6023c3-4cd8-46c0-a376-d353743648a9",
+      "artist": "Rivum",
+      "title": "GOD Soulja",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10789800,
+      "frames_max": 10789800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.33893370628356934,
+        "instrumental": 0.5795851945877075,
+        "mixture": 0.5682226419448853
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03685141121305318,
+        "instrumental": 0.05693247248668039,
+        "mixture": 0.06778731707154541
+      }
+    },
+    "07c17c22-a321-4a98-a486-ef7ee1bae50e": {
+      "uuid": "07c17c22-a321-4a98-a486-ef7ee1bae50e",
+      "artist": "The Unfortunates ",
+      "title": "Seattle",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 11289600,
+      "frames_max": 11289600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3053208589553833,
+        "instrumental": 0.7159627676010132,
+        "mixture": 0.7159709930419922
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.041611127809577084,
+        "instrumental": 0.06773663104869064,
+        "mixture": 0.07944903649270706
+      }
+    },
+    "e37cdb09-e648-4e9b-bc06-d178a964161c": {
+      "uuid": "e37cdb09-e648-4e9b-bc06-d178a964161c",
+      "artist": "Firefly",
+      "title": "Island Time",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 10771264,
+      "frames_max": 10813440,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3210409879684448,
+        "instrumental": 0.5621881484985352,
+        "mixture": 0.5782015323638916
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.024565904407030506,
+        "instrumental": 0.04469039182833128,
+        "mixture": 0.05100357145631987
+      }
+    },
+    "4380ad97-2620-4419-a011-ddfa29a87f54": {
+      "uuid": "4380ad97-2620-4419-a011-ddfa29a87f54",
+      "artist": "Firefly",
+      "title": "Search And You Shall Find",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 9454610,
+      "frames_max": 9502720,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.23552870750427246,
+        "instrumental": 0.6050183773040771,
+        "mixture": 0.6155641078948975
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.017032748557168485,
+        "instrumental": 0.0481036370122834,
+        "mixture": 0.05100761379914803
+      }
+    },
+    "72c6f013-11ea-4bf7-93b2-c6ef2c117718": {
+      "uuid": "72c6f013-11ea-4bf7-93b2-c6ef2c117718",
+      "artist": "Firefly",
+      "title": "Up Close And Personal",
+      "role_before": "quarantine",
+      "status": "exclude_duplicate_recording",
+      "frames_min": 11699471,
+      "frames_max": 11699471,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2595682144165039,
+        "instrumental": 0.7228353023529053,
+        "mixture": 0.724260687828064
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.016851551746255272,
+        "instrumental": 0.04585335202392383,
+        "mixture": 0.04881832553297169
+      }
+    },
+    "763641c7-488f-4959-a554-fdbce9582644": {
+      "uuid": "763641c7-488f-4959-a554-fdbce9582644",
+      "artist": "The Unfortunates",
+      "title": "Casual Users",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 7585200,
+      "frames_max": 7602176,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3580859899520874,
+        "instrumental": 0.4181997776031494,
+        "mixture": 0.49312543869018555
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03409895951385364,
+        "instrumental": 0.05818302998693452,
+        "mixture": 0.06748829497396114
+      }
+    },
+    "9c8a5c66-f6d8-4425-8671-6b7aa6a2663b": {
+      "uuid": "9c8a5c66-f6d8-4425-8671-6b7aa6a2663b",
+      "artist": "Oberheads",
+      "title": "King Of Horror",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7583864,
+      "frames_max": 7583864,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.13746881484985352,
+        "instrumental": 0.7240582704544067,
+        "mixture": 0.7986328601837158
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03157883820000867,
+        "instrumental": 0.07375839840887685,
+        "mixture": 0.08021537037529344
+      }
+    },
+    "6681f493-c996-424a-9bdb-c671912ea9db": {
+      "uuid": "6681f493-c996-424a-9bdb-c671912ea9db",
+      "artist": "Frank Sermon",
+      "title": "Divisions",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 12877200,
+      "frames_max": 12910592,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.21205127239227295,
+        "instrumental": 0.5389761924743652,
+        "mixture": 0.561132550239563
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.025021489041069798,
+        "instrumental": 0.05959506978383209,
+        "mixture": 0.06462325504741262
+      }
+    },
+    "3c557409-3a34-43c2-9159-5421bbad5ecb": {
+      "uuid": "3c557409-3a34-43c2-9159-5421bbad5ecb",
+      "artist": "Ritual Slaughter",
+      "title": "Neptunus",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 26384263,
+      "frames_max": 26384263,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2366846799850464,
+        "instrumental": 0.5745031833648682,
+        "mixture": 0.5745011568069458
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.017588942282251815,
+        "instrumental": 0.06088720284729375,
+        "mixture": 0.06337034015691687
+      }
+    },
+    "b92cb1ca-baa9-4c74-b6dc-36389671ed76": {
+      "uuid": "b92cb1ca-baa9-4c74-b6dc-36389671ed76",
+      "artist": "Frank O Pinions",
+      "title": "Reluctant Auteur",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9172800,
+      "frames_max": 9172800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.29480087757110596,
+        "instrumental": 0.5062763690948486,
+        "mixture": 0.5062763690948486
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.027944200918193687,
+        "instrumental": 0.04113407849480997,
+        "mixture": 0.04971766915656396
+      }
+    },
+    "c2330200-ad8e-4848-8c2b-b70612f4b80e": {
+      "uuid": "c2330200-ad8e-4848-8c2b-b70612f4b80e",
+      "artist": "Firefly",
+      "title": "Straight To The Heart",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9084600,
+      "frames_max": 9084600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.258902907371521,
+        "instrumental": 0.5453335046768188,
+        "mixture": 0.5433242321014404
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03389112623905168,
+        "instrumental": 0.04154178787612098,
+        "mixture": 0.05360671554513513
+      }
+    },
+    "2d39a32d-5993-4f66-89ff-bf9dabb8e45b": {
+      "uuid": "2d39a32d-5993-4f66-89ff-bf9dabb8e45b",
+      "artist": "Ben James",
+      "title": "Home",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9572901,
+      "frames_max": 9572901,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.20055055618286133,
+        "instrumental": 0.4866524934768677,
+        "mixture": 0.5301449298858643
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0252856749567315,
+        "instrumental": 0.04680796017379185,
+        "mixture": 0.05317356624948035
+      }
+    },
+    "d8f0e410-5761-4d4a-9000-effe11089bbd": {
+      "uuid": "d8f0e410-5761-4d4a-9000-effe11089bbd",
+      "artist": "Battlestar",
+      "title": "This Town",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 13047518,
+      "frames_max": 13141800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2427539825439453,
+        "instrumental": 0.533160924911499,
+        "mixture": 0.5493255853652954
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0316781993054671,
+        "instrumental": 0.05132810929928476,
+        "mixture": 0.06034029205245378
+      }
+    },
+    "36ee7fc6-604c-4a75-b4f0-0a9ceef3b9cb": {
+      "uuid": "36ee7fc6-604c-4a75-b4f0-0a9ceef3b9cb",
+      "artist": "Battlestar",
+      "title": "Never Go Back",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 10816848,
+      "frames_max": 10816848,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.6626758575439453,
+        "instrumental": 0.6395877599716187,
+        "mixture": 0.7616543769836426
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04786074714794736,
+        "instrumental": 0.05949981512670324,
+        "mixture": 0.076336367366297
+      }
+    },
+    "02ee37da-eea3-42b4-83bf-ab7f243afa13": {
+      "uuid": "02ee37da-eea3-42b4-83bf-ab7f243afa13",
+      "artist": "Firefly",
+      "title": "Up On The Hill",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 10213066,
+      "frames_max": 10223616,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3344684839248657,
+        "instrumental": 0.7478965520858765,
+        "mixture": 0.7555208206176758
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.024574225464854875,
+        "instrumental": 0.0518440128082029,
+        "mixture": 0.057364483461267546
+      }
+    },
+    "737356b2-ce9c-448b-877b-e42b3ed94563": {
+      "uuid": "737356b2-ce9c-448b-877b-e42b3ed94563",
+      "artist": "Holy Magick",
+      "title": "Too Much Information",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9272708,
+      "frames_max": 9272708,
+      "time_reference_count": 1,
+      "missing_bwf": true,
+      "peak": {
+        "vocals": 0.5103756189346313,
+        "instrumental": 0.7210818529129028,
+        "mixture": 0.8962268829345703
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.047818779905750106,
+        "instrumental": 0.08558316334624538,
+        "mixture": 0.09807326391646713
+      }
+    },
+    "ea898682-08e7-4818-b516-8c0e10a4c20a": {
+      "uuid": "ea898682-08e7-4818-b516-8c0e10a4c20a",
+      "artist": "Skipsam Soo",
+      "title": "O Come All Ye Faithful",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8029769,
+      "frames_max": 8029769,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.23543000221252441,
+        "instrumental": 0.5772150754928589,
+        "mixture": 0.6268672943115234
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03398982792277362,
+        "instrumental": 0.0753184592569823,
+        "mixture": 0.08262938720546571
+      }
+    },
+    "95378cf3-e939-42e0-b486-ebf2ca951664": {
+      "uuid": "95378cf3-e939-42e0-b486-ebf2ca951664",
+      "artist": "Vinegar Stroke",
+      "title": "Stand Down, Stand Down",
+      "role_before": "train_clean",
+      "status": "review_audible_tail",
+      "frames_min": 8817070,
+      "frames_max": 8847360,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.5089858770370483,
+        "instrumental": 0.474556565284729,
+        "mixture": 0.6437644958496094
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023842298213702793,
+        "instrumental": 0.06808961052670781,
+        "mixture": 0.07213449661753579
+      }
+    },
+    "f9a1d21b-bfc7-45e1-b744-c57d0a0880c3": {
+      "uuid": "f9a1d21b-bfc7-45e1-b744-c57d0a0880c3",
+      "artist": "Halos On Hooligans",
+      "title": "Perpetual Fright",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 10599565,
+      "frames_max": 10599565,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.35430002212524414,
+        "instrumental": 0.9652590751647949,
+        "mixture": 0.9897627830505371
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04130716611979171,
+        "instrumental": 0.07414979179822806,
+        "mixture": 0.08485029358837443
+      }
+    },
+    "dbb07bdc-2706-4e67-8b59-43f98cf1608a": {
+      "uuid": "dbb07bdc-2706-4e67-8b59-43f98cf1608a",
+      "artist": "FNDEF",
+      "title": "Lifes Changes",
+      "role_before": "train_clean",
+      "status": "recover_silent_tail",
+      "frames_min": 9084600,
+      "frames_max": 9108347,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3169972896575928,
+        "instrumental": 0.5325101613998413,
+        "mixture": 0.5811231136322021
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03467723694288983,
+        "instrumental": 0.033033152726532185,
+        "mixture": 0.04789691737597726
+      }
+    },
+    "3e389000-8fdc-4b63-b8b8-ab044273790d": {
+      "uuid": "3e389000-8fdc-4b63-b8b8-ab044273790d",
+      "artist": "Holy Magick",
+      "title": "Is It All On Me",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10068023,
+      "frames_max": 10068023,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.32588720321655273,
+        "instrumental": 0.5082945823669434,
+        "mixture": 0.5498205423355103
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03162675514706426,
+        "instrumental": 0.0708325882817061,
+        "mixture": 0.07754907906233509
+      }
+    },
+    "ee082817-dbda-4fbf-b5aa-8dce2320ae35": {
+      "uuid": "ee082817-dbda-4fbf-b5aa-8dce2320ae35",
+      "artist": "Kuehnel",
+      "title": "You",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 11466000,
+      "frames_max": 11468800,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.400707483291626,
+        "instrumental": 0.7917108535766602,
+        "mixture": 0.7500972747802734
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03626557740682871,
+        "instrumental": 0.07280347262363411,
+        "mixture": 0.08128142927429595
+      }
+    },
+    "8e2d0c5c-6764-4d74-a740-391d7931ffd7": {
+      "uuid": "8e2d0c5c-6764-4d74-a740-391d7931ffd7",
+      "artist": "Firefly",
+      "title": "Closer",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 6777000,
+      "frames_max": 6777000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.32848501205444336,
+        "instrumental": 0.44449925422668457,
+        "mixture": 0.4800761938095093
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0207987510723904,
+        "instrumental": 0.055877168423965215,
+        "mixture": 0.059613369855689796
+      }
+    },
+    "664cc931-4e00-441e-9a78-e7a292515cea": {
+      "uuid": "664cc931-4e00-441e-9a78-e7a292515cea",
+      "artist": "Fröst",
+      "title": "Keratin",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9878400,
+      "frames_max": 9878400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.36010098457336426,
+        "instrumental": 0.6966396570205688,
+        "mixture": 0.7128649950027466
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03898930748456392,
+        "instrumental": 0.0696888055354072,
+        "mixture": 0.07986105037255312
+      }
+    },
+    "ed90a89a-bf22-444d-af3d-d9ac3896ebd2": {
+      "uuid": "ed90a89a-bf22-444d-af3d-d9ac3896ebd2",
+      "artist": "Firefly",
+      "title": "Seize The Day",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10093210,
+      "frames_max": 10093210,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3928776979446411,
+        "instrumental": 0.6403071880340576,
+        "mixture": 0.6633133888244629
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.027006302242594794,
+        "instrumental": 0.06256861712878492,
+        "mixture": 0.06816073049012104
+      }
+    },
+    "73efd911-79c3-4235-a4ae-45b41d6997b9": {
+      "uuid": "73efd911-79c3-4235-a4ae-45b41d6997b9",
+      "artist": "Virtual Tongues",
+      "title": "Pontiac",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9509590,
+      "frames_max": 9509590,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.20072925090789795,
+        "instrumental": 0.4383833408355713,
+        "mixture": 0.462343692779541
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.030315117114680712,
+        "instrumental": 0.06144094866474554,
+        "mixture": 0.06851214897589727
+      }
+    },
+    "93dda0e8-dd76-49e4-b08f-54a82387cdf6": {
+      "uuid": "93dda0e8-dd76-49e4-b08f-54a82387cdf6",
+      "artist": "Holy Magick",
+      "title": "Darkest Heart",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9079956,
+      "frames_max": 9079956,
+      "time_reference_count": 1,
+      "missing_bwf": true,
+      "peak": {
+        "vocals": 0.2626376152038574,
+        "instrumental": 0.6328233480453491,
+        "mixture": 0.6328237056732178
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023795578152245644,
+        "instrumental": 0.07215500083190557,
+        "mixture": 0.07598817579840504
+      }
+    },
+    "6de41c50-0c49-4528-b60b-75c45d3630f4": {
+      "uuid": "6de41c50-0c49-4528-b60b-75c45d3630f4",
+      "artist": "Frank Sermon",
+      "title": "Salvage",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 12761499,
+      "frames_max": 12761499,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3884998559951782,
+        "instrumental": 0.689003586769104,
+        "mixture": 0.6996474266052246
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04077411876668757,
+        "instrumental": 0.08651930533067441,
+        "mixture": 0.09563816402198067
+      }
+    },
+    "3a047d1a-f56d-4bf4-9910-f4f77206e53d": {
+      "uuid": "3a047d1a-f56d-4bf4-9910-f4f77206e53d",
+      "artist": "Firefly",
+      "title": "Places",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11466000,
+      "frames_max": 11466000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.29917263984680176,
+        "instrumental": 0.6522383689880371,
+        "mixture": 0.6922736167907715
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0272823670684904,
+        "instrumental": 0.07088996908576975,
+        "mixture": 0.07583985914650303
+      }
+    },
+    "1ade22ad-99bc-4954-b2b9-fb9e8fa06d41": {
+      "uuid": "1ade22ad-99bc-4954-b2b9-fb9e8fa06d41",
+      "artist": "Battlestar",
+      "title": "Fixed",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 9154482,
+      "frames_max": 9154482,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3342404365539551,
+        "instrumental": 0.5816234350204468,
+        "mixture": 0.6791826486587524
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04435270250270391,
+        "instrumental": 0.04205992566186805,
+        "mixture": 0.06106622833731409
+      }
+    },
+    "704f1de9-1d02-4c2b-af05-107a7700a51d": {
+      "uuid": "704f1de9-1d02-4c2b-af05-107a7700a51d",
+      "artist": "The Followers",
+      "title": "Long Live Rock And Roll",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 12678750,
+      "frames_max": 12678750,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.29217350482940674,
+        "instrumental": 0.4980124235153198,
+        "mixture": 0.5042620897293091
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02447732272914349,
+        "instrumental": 0.06999641547674265,
+        "mixture": 0.07414185226964254
+      }
+    },
+    "553048ce-7afd-4e0e-b4cb-4896620287a1": {
+      "uuid": "553048ce-7afd-4e0e-b4cb-4896620287a1",
+      "artist": "Firefly",
+      "title": "Best Of Times",
+      "role_before": "train_clean",
+      "status": "recover_silent_tail",
+      "frames_min": 11167676,
+      "frames_max": 11206656,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3599282503128052,
+        "instrumental": 0.7748211622238159,
+        "mixture": 0.7748198509216309
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.019969078960324675,
+        "instrumental": 0.043541840684656496,
+        "mixture": 0.04787425487852007
+      }
+    },
+    "aa600069-0a98-45e6-94fa-4000bfe46c25": {
+      "uuid": "aa600069-0a98-45e6-94fa-4000bfe46c25",
+      "artist": "Firefly",
+      "title": "Incommunicado",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 10286945,
+      "frames_max": 10289152,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.1789989471435547,
+        "instrumental": 0.519601583480835,
+        "mixture": 0.5196013450622559
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.013763496272707343,
+        "instrumental": 0.03689642216717436,
+        "mixture": 0.039365626552628534
+      }
+    },
+    "05b0ab77-2495-438d-8831-e3d81f96c16d": {
+      "uuid": "05b0ab77-2495-438d-8831-e3d81f96c16d",
+      "artist": "Battlestar",
+      "title": "Invasion",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 9939037,
+      "frames_max": 9939037,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.48555469512939453,
+        "instrumental": 0.5822584629058838,
+        "mixture": 0.7084081172943115
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04683434437587371,
+        "instrumental": 0.047975649280939135,
+        "mixture": 0.0670629018209273
+      }
+    },
+    "cff5bcde-6a15-4c5b-b529-e1c528c46335": {
+      "uuid": "cff5bcde-6a15-4c5b-b529-e1c528c46335",
+      "artist": "Firefly",
+      "title": "Live Together",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11834836,
+      "frames_max": 11834836,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.30716705322265625,
+        "instrumental": 0.8156229257583618,
+        "mixture": 0.8055047988891602
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.035639469389508016,
+        "instrumental": 0.05931296260590748,
+        "mixture": 0.06920251615374459
+      }
+    },
+    "6c70d5e0-5972-444a-86f8-a558dbb92d92": {
+      "uuid": "6c70d5e0-5972-444a-86f8-a558dbb92d92",
+      "artist": "Firefly",
+      "title": "Make My Day",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8723531,
+      "frames_max": 8723531,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3387434482574463,
+        "instrumental": 0.504569411277771,
+        "mixture": 0.5750234127044678
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03660395416093962,
+        "instrumental": 0.04170454700418087,
+        "mixture": 0.05549745532206315
+      }
+    },
+    "731893c6-67b9-42f0-aea6-d1f70c2c9870": {
+      "uuid": "731893c6-67b9-42f0-aea6-d1f70c2c9870",
+      "artist": "Holy Magick",
+      "title": "Below",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10319400,
+      "frames_max": 10319400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.39099228382110596,
+        "instrumental": 0.6667162179946899,
+        "mixture": 0.7013154029846191
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04364072018943925,
+        "instrumental": 0.08265535287294315,
+        "mixture": 0.09352219854452092
+      }
+    },
+    "97b07e0e-274e-4212-a66b-44210a48724d": {
+      "uuid": "97b07e0e-274e-4212-a66b-44210a48724d",
+      "artist": "Holy Magick",
+      "title": "Take Another Line",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11569986,
+      "frames_max": 11569986,
+      "time_reference_count": 1,
+      "missing_bwf": true,
+      "peak": {
+        "vocals": 0.3315446376800537,
+        "instrumental": 0.6366510391235352,
+        "mixture": 0.6366502046585083
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.028595184198404466,
+        "instrumental": 0.09109149467691363,
+        "mixture": 0.09547190641299659
+      }
+    },
+    "ca080447-fe99-4f6d-98c9-c69b68dacba3": {
+      "uuid": "ca080447-fe99-4f6d-98c9-c69b68dacba3",
+      "artist": "The Followers",
+      "title": "Hold Me",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 10936800,
+      "frames_max": 10943234,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2432342767715454,
+        "instrumental": 0.3891568183898926,
+        "mixture": 0.4637606143951416
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02879575052468955,
+        "instrumental": 0.060908870108347675,
+        "mixture": 0.06740039895992377
+      }
+    },
+    "d4fe2408-c123-4739-93bb-22f558ae99d7": {
+      "uuid": "d4fe2408-c123-4739-93bb-22f558ae99d7",
+      "artist": "Firefly",
+      "title": "Music Makes Me",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9084600,
+      "frames_max": 9084600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.34623026847839355,
+        "instrumental": 0.6726683378219604,
+        "mixture": 0.7655948400497437
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.027002254317325104,
+        "instrumental": 0.055701733169270275,
+        "mixture": 0.06196013765214756
+      }
+    },
+    "1fc37390-1769-452d-9bea-19025be4c467": {
+      "uuid": "1fc37390-1769-452d-9bea-19025be4c467",
+      "artist": "Firefly",
+      "title": "Golden Times",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 9283050,
+      "frames_max": 9306112,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.41337013244628906,
+        "instrumental": 0.6505045890808105,
+        "mixture": 0.7559434175491333
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03280839084064597,
+        "instrumental": 0.055201912596390845,
+        "mixture": 0.06422816031464082
+      }
+    },
+    "5a6df5c7-a58a-479e-bdfb-c5946c221933": {
+      "uuid": "5a6df5c7-a58a-479e-bdfb-c5946c221933",
+      "artist": "Firefly",
+      "title": "Cruising",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8216527,
+      "frames_max": 8216527,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.632455587387085,
+        "instrumental": 0.6405541896820068,
+        "mixture": 0.7172307968139648
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.035771097900413815,
+        "instrumental": 0.057008677775819805,
+        "mixture": 0.06729978145773342
+      }
+    },
+    "89f2c781-5c67-4508-a2d6-236744b8c197": {
+      "uuid": "89f2c781-5c67-4508-a2d6-236744b8c197",
+      "artist": "The Unfortunates",
+      "title": "Everything Ends",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 8127000,
+      "frames_max": 8192000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.17569255828857422,
+        "instrumental": 0.4733150005340576,
+        "mixture": 0.473305344581604
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026473376670344783,
+        "instrumental": 0.05633955227447789,
+        "mixture": 0.06228293744537004
+      }
+    },
+    "07fb2df2-91d6-458d-9230-9638b4edac08": {
+      "uuid": "07fb2df2-91d6-458d-9230-9638b4edac08",
+      "artist": "Firefly",
+      "title": "Not A Day Goes By",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9085541,
+      "frames_max": 9085541,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.24745428562164307,
+        "instrumental": 0.657361626625061,
+        "mixture": 0.6571708917617798
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.016858158847745698,
+        "instrumental": 0.04411422942917105,
+        "mixture": 0.047227825876422706
+      }
+    },
+    "2a3fd99d-c86f-4275-9321-ad7146364503": {
+      "uuid": "2a3fd99d-c86f-4275-9321-ad7146364503",
+      "artist": "Fröst",
+      "title": "Trail Away",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9898000,
+      "frames_max": 9898000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.17128074169158936,
+        "instrumental": 0.5495054721832275,
+        "mixture": 0.5582379102706909
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.025118971940010323,
+        "instrumental": 0.07183391948626557,
+        "mixture": 0.07612514277427443
+      }
+    },
+    "5640831d-7853-4d06-8166-988e2844b652": {
+      "uuid": "5640831d-7853-4d06-8166-988e2844b652",
+      "artist": "Holy Magick",
+      "title": "Even Though",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8366400,
+      "frames_max": 8366400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.39717066287994385,
+        "instrumental": 0.7375905513763428,
+        "mixture": 0.7743270397186279
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.033055899272397354,
+        "instrumental": 0.09110090121659097,
+        "mixture": 0.09703741399284863
+      }
+    },
+    "390b4fea-92be-4fe3-9576-86529f80b4ae": {
+      "uuid": "390b4fea-92be-4fe3-9576-86529f80b4ae",
+      "artist": "Firefly",
+      "title": "Black Coffee",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8772207,
+      "frames_max": 8772207,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.39811062812805176,
+        "instrumental": 0.6084668636322021,
+        "mixture": 0.6726751327514648
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029178214431807684,
+        "instrumental": 0.05821774028466648,
+        "mixture": 0.06518583418269831
+      }
+    },
+    "2e5d996d-43f3-4359-b7c5-afebe9997556": {
+      "uuid": "2e5d996d-43f3-4359-b7c5-afebe9997556",
+      "artist": "Firefly",
+      "title": "Home",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 9613800,
+      "frames_max": 9633792,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4523298740386963,
+        "instrumental": 0.7946442365646362,
+        "mixture": 0.9282823801040649
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04009967558546425,
+        "instrumental": 0.04177082189092132,
+        "mixture": 0.057873380397460976
+      }
+    },
+    "bacbb01f-b877-4d62-8050-992f1d85543a": {
+      "uuid": "bacbb01f-b877-4d62-8050-992f1d85543a",
+      "artist": "Fake Eyes",
+      "title": "I'm A Mess",
+      "role_before": "train_review",
+      "status": "review_audible_tail",
+      "frames_min": 6594347,
+      "frames_max": 6619136,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3928443193435669,
+        "instrumental": 0.4972240924835205,
+        "mixture": 0.5444587469100952
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029805535749956882,
+        "instrumental": 0.05753993085752638,
+        "mixture": 0.06480555451184104
+      }
+    },
+    "bb45cf1a-4c58-4fe3-88ea-97ef27527507": {
+      "uuid": "bb45cf1a-4c58-4fe3-88ea-97ef27527507",
+      "artist": "Firefly",
+      "title": "East To West",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8568000,
+      "frames_max": 8568000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4167710542678833,
+        "instrumental": 0.5468246936798096,
+        "mixture": 0.7109532356262207
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0469580063658721,
+        "instrumental": 0.08167686973028017,
+        "mixture": 0.09412855488167603
+      }
+    },
+    "174a115f-3688-45dc-8c39-9d05f21758e1": {
+      "uuid": "174a115f-3688-45dc-8c39-9d05f21758e1",
+      "artist": "Firefly",
+      "title": "Aarons House",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 10584000,
+      "frames_max": 10616832,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4456983804702759,
+        "instrumental": 0.6602296829223633,
+        "mixture": 0.6979639530181885
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026427595128538452,
+        "instrumental": 0.05824613501145967,
+        "mixture": 0.06399163117532308
+      }
+    },
+    "30cfc60a-5a57-4000-a05e-65006c8f6f74": {
+      "uuid": "30cfc60a-5a57-4000-a05e-65006c8f6f74",
+      "artist": "Firefly",
+      "title": "Where The Lightning Lives",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 10184506,
+      "frames_max": 10184506,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.25646960735321045,
+        "instrumental": 0.5423839092254639,
+        "mixture": 0.5858339071273804
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02177592002545281,
+        "instrumental": 0.04550805422213945,
+        "mixture": 0.05044718045692306
+      }
+    },
+    "04798708-6915-4dbc-842e-d394d545d4eb": {
+      "uuid": "04798708-6915-4dbc-842e-d394d545d4eb",
+      "artist": "PaletteFace",
+      "title": "Snake Eyes",
+      "role_before": "train_review",
+      "status": "review_unknown_bleed",
+      "frames_min": 9035136,
+      "frames_max": 9035136,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.15351581573486328,
+        "instrumental": 0.49973630905151367,
+        "mixture": 0.49973630905151367
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.030011306220639754,
+        "instrumental": 0.05715298349929461,
+        "mixture": 0.06455018215920183
+      }
+    },
+    "045dcfd1-e960-4332-80cc-fdacc4a7c6a7": {
+      "uuid": "045dcfd1-e960-4332-80cc-fdacc4a7c6a7",
+      "artist": "The Unfortunates",
+      "title": "False Black Bear",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 7822956,
+      "frames_max": 7822956,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.20754849910736084,
+        "instrumental": 0.5545811653137207,
+        "mixture": 0.570371150970459
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.027725853418696652,
+        "instrumental": 0.046212064829663765,
+        "mixture": 0.05389667444184359
+      }
+    },
+    "2c020edb-5947-4fa7-afea-ebc592cea683": {
+      "uuid": "2c020edb-5947-4fa7-afea-ebc592cea683",
+      "artist": "Ritual Slaughter",
+      "title": "Chaos Engine",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 13847400,
+      "frames_max": 13847400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.24027836322784424,
+        "instrumental": 0.5634564161300659,
+        "mixture": 0.5519864559173584
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.026999331457504674,
+        "instrumental": 0.08222181381748708,
+        "mixture": 0.08652663370586172
+      }
+    },
+    "7bfa233c-24ed-4c7a-9096-11e3aa00c55d": {
+      "uuid": "7bfa233c-24ed-4c7a-9096-11e3aa00c55d",
+      "artist": "Firefly",
+      "title": "Song For Anyone",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 13768567,
+      "frames_max": 13768567,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3682798147201538,
+        "instrumental": 0.7851027250289917,
+        "mixture": 0.7465379238128662
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.03678957378550762,
+        "instrumental": 0.06262219375948239,
+        "mixture": 0.07261472475203665
+      }
+    },
+    "a1dcaeb2-f4e6-4818-b490-09f44d624afc": {
+      "uuid": "a1dcaeb2-f4e6-4818-b490-09f44d624afc",
+      "artist": "Vinegar Stroke",
+      "title": "Spicy",
+      "role_before": "train_review",
+      "status": "recover_silent_tail",
+      "frames_min": 10936800,
+      "frames_max": 10944512,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.4193453788757324,
+        "instrumental": 0.45341336727142334,
+        "mixture": 0.599111795425415
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.04172098765197365,
+        "instrumental": 0.0735594329685006,
+        "mixture": 0.08459489647088708
+      }
+    },
+    "c8752696-4ae5-4e47-b2ad-622496966fa9": {
+      "uuid": "c8752696-4ae5-4e47-b2ad-622496966fa9",
+      "artist": "The Followers",
+      "title": "Try Anything",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8595987,
+      "frames_max": 8595987,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3684425354003906,
+        "instrumental": 0.47419965267181396,
+        "mixture": 0.5364469289779663
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02791872645053629,
+        "instrumental": 0.042115073885814217,
+        "mixture": 0.050516829892886014
+      }
+    },
+    "e3ab3975-033b-40e2-b538-09396b3d4244": {
+      "uuid": "e3ab3975-033b-40e2-b538-09396b3d4244",
+      "artist": "Centenary",
+      "title": "By Now",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 9547517,
+      "frames_max": 9547517,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.14113521575927734,
+        "instrumental": 0.39937567710876465,
+        "mixture": 0.4336944818496704
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.023517641185077483,
+        "instrumental": 0.030872678999066525,
+        "mixture": 0.038810373703226035
+      }
+    },
+    "92ba4404-76ff-4523-a787-652057e06c13": {
+      "uuid": "92ba4404-76ff-4523-a787-652057e06c13",
+      "artist": "Ben James",
+      "title": "Songbird",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 12171600,
+      "frames_max": 12171600,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3147721290588379,
+        "instrumental": 0.706086277961731,
+        "mixture": 0.7242690324783325
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.029355809022969345,
+        "instrumental": 0.04382190273895465,
+        "mixture": 0.05273410727121848
+      }
+    },
+    "49478a32-483f-48d2-a594-d272b44bf587": {
+      "uuid": "49478a32-483f-48d2-a594-d272b44bf587",
+      "artist": "Vinegar Stroke",
+      "title": "Killing Science",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 11322675,
+      "frames_max": 11322675,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.1601201295852661,
+        "instrumental": 0.5100845098495483,
+        "mixture": 0.5100845098495483
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.01994251874977237,
+        "instrumental": 0.07649088165896079,
+        "mixture": 0.07905972896180014
+      }
+    },
+    "2dc237cd-1637-46f0-8f58-ca68dc6f6031": {
+      "uuid": "2dc237cd-1637-46f0-8f58-ca68dc6f6031",
+      "artist": "Holy Magick",
+      "title": "Can I Get A Minute",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 8232000,
+      "frames_max": 8232000,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.3800480365753174,
+        "instrumental": 0.7067893743515015,
+        "mixture": 0.7067909240722656
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.043048518361748604,
+        "instrumental": 0.12171322319283757,
+        "mixture": 0.12905393408980584
+      }
+    },
+    "adb5e3fd-d039-42e4-b09b-fd0784fa0c82": {
+      "uuid": "adb5e3fd-d039-42e4-b09b-fd0784fa0c82",
+      "artist": " Rivum",
+      "title": "Never Gonna Stop",
+      "role_before": "train_review",
+      "status": "review_vocal_taxonomy",
+      "frames_min": 9827145,
+      "frames_max": 9827145,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.49627208709716797,
+        "instrumental": 0.7749875783920288,
+        "mixture": 0.8654264211654663
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.05034415728724069,
+        "instrumental": 0.0592879666080084,
+        "mixture": 0.07779303546098032
+      }
+    },
+    "014f3712-293b-42af-9f29-0ed1785be792": {
+      "uuid": "014f3712-293b-42af-9f29-0ed1785be792",
+      "artist": "Modified Freq",
+      "title": "Sunspot",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 15170400,
+      "frames_max": 15170400,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2741655111312866,
+        "instrumental": 0.5542292594909668,
+        "mixture": 0.5542292594909668
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.021249260368605995,
+        "instrumental": 0.0411277178944666,
+        "mixture": 0.04632192211469344
+      }
+    },
+    "444fcc6d-1ad1-4584-b3e5-bf3f4f613c8f": {
+      "uuid": "444fcc6d-1ad1-4584-b3e5-bf3f4f613c8f",
+      "artist": "Firefly",
+      "title": "Life On Earth",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 11056490,
+      "frames_max": 11056490,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.38707423210144043,
+        "instrumental": 0.7792423963546753,
+        "mixture": 0.8289228677749634
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02636861983724453,
+        "instrumental": 0.0745384161313907,
+        "mixture": 0.07907033965583059
+      }
+    },
+    "028c6f6a-f4f6-4795-84f2-a81222b38e7e": {
+      "uuid": "028c6f6a-f4f6-4795-84f2-a81222b38e7e",
+      "artist": "Halos On Hooligans",
+      "title": "Scream And Shout",
+      "role_before": "train_clean",
+      "status": "exclude_start_conflict",
+      "frames_min": 10602687,
+      "frames_max": 10602687,
+      "time_reference_count": 2,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.2479006052017212,
+        "instrumental": 0.48894286155700684,
+        "mixture": 0.5216312408447266
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.0328993817509987,
+        "instrumental": 0.05859924994245397,
+        "mixture": 0.06721126931137505
+      }
+    },
+    "6e50565e-8179-4913-af54-a2a7f0dcab2f": {
+      "uuid": "6e50565e-8179-4913-af54-a2a7f0dcab2f",
+      "artist": "Centenary",
+      "title": "What It Takes",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 8211708,
+      "frames_max": 8211708,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.227996826171875,
+        "instrumental": 0.492919921875,
+        "mixture": 0.512664794921875
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.019612742448418232,
+        "instrumental": 0.05210360766966832,
+        "mixture": 0.05565521441139873
+      }
+    },
+    "e2e4ce50-cd0d-4144-809d-4cf8c8e4912e": {
+      "uuid": "e2e4ce50-cd0d-4144-809d-4cf8c8e4912e",
+      "artist": "Fröst",
+      "title": "Éternelle",
+      "role_before": "train_review",
+      "status": "review_reported_bleed",
+      "frames_min": 9849949,
+      "frames_max": 9849949,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.365098237991333,
+        "instrumental": 0.6137857437133789,
+        "mixture": 0.6089655160903931
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.02389391255717828,
+        "instrumental": 0.07569986997300468,
+        "mixture": 0.0793592108231385
+      }
+    },
+    "bdd109ec-d5dd-4d91-92ad-66b679518026": {
+      "uuid": "bdd109ec-d5dd-4d91-92ad-66b679518026",
+      "artist": "Juniper",
+      "title": "All I Want",
+      "role_before": "train_clean",
+      "status": "eligible_strict",
+      "frames_min": 11939269,
+      "frames_max": 11939269,
+      "time_reference_count": 1,
+      "missing_bwf": false,
+      "peak": {
+        "vocals": 0.25536203384399414,
+        "instrumental": 0.47936713695526123,
+        "mixture": 0.48719024658203125
+      },
+      "overs": {
+        "vocals": 0,
+        "instrumental": 0,
+        "mixture": 0
+      },
+      "rms": {
+        "vocals": 0.025482048051091243,
+        "instrumental": 0.058537213194459224,
+        "mixture": 0.0637715912940473
+      }
+    }
+  }
+}

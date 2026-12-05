@@ -1,0 +1,25 @@
+{
+  "exp04": "C:\\Users\\pasha\\music_source_separation\\models\\experiments\\exp04_asymmetric_leakage\\best.pt",
+  "exp04_sha256": "c2bddec2b084a4c022b269aa19c8460c6273dda91bf1cfe1256065edf3a8427f",
+  "exp08": "C:\\Users\\pasha\\music_source_separation\\models\\experiments\\exp08_subband\\full_20261111_seed42\\best.pt",
+  "exp08_sha256": "195ec1db7ed67776be0397bcfccb312031207505ba6c5ce8a70f1633dfbb4ba3",
+  "exp08_epoch": 53,
+  "manifest_sha256": "c0a43936b86bff9956906f66c50134b09154ab376bb0b5e76c81ce335da0e93c",
+  "development_validation_tracks": [
+    "James May - On The Line.stem",
+    "James May - If You Say.stem",
+    "Traffic Experiment - Once More (With Feeling).stem",
+    "ANiMAL - Easy Tiger.stem",
+    "Music Delta - Rock.stem",
+    "Lushlife - Toynbee Suite.stem",
+    "Actions - Devil_s Words.stem",
+    "Patrick Talbot - Set Me Free.stem",
+    "Bill Chudziak - Children Of No-one.stem",
+    "Spike Mullings - Mike_s Sulking.stem",
+    "Remember December - C U Next Time.stem",
+    "ANiMAL - Rockshow.stem",
+    "Music Delta - Beatles.stem",
+    "Music Delta - Britpop.stem",
+    "Port St Willow - Stay Even.stem"
+  ]
+}

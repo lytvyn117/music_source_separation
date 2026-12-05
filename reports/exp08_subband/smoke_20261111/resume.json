@@ -1,0 +1,67 @@
+{
+  "checks": {
+    "next_batch": true,
+    "step_metrics": true,
+    "model": true,
+    "optimizer": true,
+    "scheduler": true,
+    "rng": true,
+    "history": true,
+    "selection": true,
+    "selected_checkpoint": true,
+    "latest_epoch": true
+  },
+  "epoch0_val": {
+    "complex_mse": 0.25220516820748645,
+    "log_magnitude": 0.05753731230894724,
+    "waveform": 0.39245758454004925,
+    "stereo_side": 0.14291067918141684,
+    "vocal_leakage": 0.20871399241988942,
+    "val_total_loss": 1.1537951613423851
+  },
+  "epoch1_val": {
+    "complex_mse": 0.25219452877839404,
+    "log_magnitude": 0.05753699690103531,
+    "waveform": 0.39245033264160156,
+    "stereo_side": 0.1429083620508512,
+    "vocal_leakage": 0.20872630911358334,
+    "val_total_loss": 1.1537723603032235
+  },
+  "epoch1_step": {
+    "loss": {
+      "total": 1.1257007122039795,
+      "complex_mse": 0.24945373833179474,
+      "log_magnitude": 0.06224096938967705,
+      "waveform": 0.38434579968452454,
+      "stereo_side": 0.10152179002761841,
+      "vocal_leakage": 0.20421797037124634
+    },
+    "preclip_norm": 3.1546130180358887,
+    "clipped": true,
+    "update_norm": 0.0009049949585460126,
+    "relative_update": 1.4376071001092144e-05,
+    "guard": [
+      0.12242382764816284,
+      -9.999999747378752e-06,
+      0.02384185791015625,
+      4.76837158203125e-07
+    ],
+    "signal_max_by_microbatch": [
+      6.8689069747924805,
+      5.766567707061768,
+      0.0,
+      0.0,
+      0.00028350669890642166,
+      0.00014415697660297155,
+      0.024951772764325142,
+      0.025099050253629684,
+      0.0,
+      0.0
+    ],
+    "branch_gradient_norms": {},
+    "component_gradient_norms": {}
+  },
+  "selected_epoch": 0,
+  "improved": false,
+  "continuation_preclip_norm": 1.8038071393966675
+}

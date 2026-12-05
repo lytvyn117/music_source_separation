@@ -1,0 +1,3873 @@
+{
+  "metadata": {
+    "checkpoint": "models\\experiments\\exp04_asymmetric_leakage\\best.pt",
+    "source_mask_mode": "softmax",
+    "probe_mask_mode": "sigmoid",
+    "weights_identical": true,
+    "base_channels": 16,
+    "pad_mode": "exact",
+    "log_input": false,
+    "device": "cuda",
+    "num_tracks": 15,
+    "overlap_ratio": 0.5,
+    "batch_size": 8,
+    "frequency_bands": [
+      [
+        "sub_bass_20_80_hz",
+        20.0,
+        80.0
+      ],
+      [
+        "bass_80_250_hz",
+        80.0,
+        250.0
+      ],
+      [
+        "low_mid_250_1000_hz",
+        250.0,
+        1000.0
+      ],
+      [
+        "vocal_mid_1000_4000_hz",
+        1000.0,
+        4000.0
+      ],
+      [
+        "presence_4000_8000_hz",
+        4000.0,
+        8000.0
+      ],
+      [
+        "air_8000_22050_hz",
+        8000.0,
+        22050.0001
+      ]
+    ],
+    "quantile_aggregation": "active-bin-weighted mean of per-batch quantiles"
+  },
+  "summary": {
+    "softmax": {
+      "tracks": 15,
+      "mask_sum_mean_median": 0.9999999921441207,
+      "mask_sum_std_median": 3.4309254449375114e-08,
+      "mask_product_mean_median": 0.09229451227257425,
+      "both_masks_gt_0_5_fraction_median": 0.0,
+      "vocal_mask_irm_mae_median": 0.1382964367950387,
+      "instrumental_mask_irm_mae_median": 0.1382964367950387,
+      "vocals_gain_db_median": -7.004197609899271,
+      "instrumental_gain_db_median": -1.5399632158160297,
+      "combined_gain_db_median": -1.305087893923169e-06,
+      "mixture_reconstruction_residual_ratio_median": 9.386094739977496e-05,
+      "source_waveform_cosine_median": 0.131892893019944,
+      "all_finite": true,
+      "frequency_bands": {
+        "sub_bass_20_80_hz": {
+          "vocals_sdr_db_median": 0.07470678520843185,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.912139201108498,
+          "vocal_to_instrumental_bleed_energy_pct_median": 83.1997922198849
+        },
+        "bass_80_250_hz": {
+          "vocals_sdr_db_median": 2.563450768895346,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.4981864965399476,
+          "vocal_to_instrumental_bleed_energy_pct_median": 24.818978533474727
+        },
+        "low_mid_250_1000_hz": {
+          "vocals_sdr_db_median": 6.71781097889225,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.17874000956353175,
+          "vocal_to_instrumental_bleed_energy_pct_median": 3.1947991018771424
+        },
+        "vocal_mid_1000_4000_hz": {
+          "vocals_sdr_db_median": 6.383828137302214,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.19093631101931616,
+          "vocal_to_instrumental_bleed_energy_pct_median": 3.6456674865665035
+        },
+        "presence_4000_8000_hz": {
+          "vocals_sdr_db_median": 3.9000517463653264,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.23286828949454041,
+          "vocal_to_instrumental_bleed_energy_pct_median": 5.4227640252113085
+        },
+        "air_8000_22050_hz": {
+          "vocals_sdr_db_median": 5.70512029538111,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.17578212827358647,
+          "vocal_to_instrumental_bleed_energy_pct_median": 3.089935662039161
+        }
+      },
+      "regions": {
+        "vocal_dominant": {
+          "total_bins": 28038695,
+          "vocal_mask_irm_mae_median": 0.17648900193368347,
+          "instrumental_mask_irm_mae_median": 0.17648900193368347,
+          "vocal_prediction_nmae_median": 0.1454658108482911,
+          "instrumental_prediction_nmae_median": 0.1454658108482911
+        },
+        "instrumental_dominant": {
+          "total_bins": 150252445,
+          "vocal_mask_irm_mae_median": 0.07167870154332219,
+          "instrumental_mask_irm_mae_median": 0.07167870154332219,
+          "vocal_prediction_nmae_median": 0.055797767733231175,
+          "instrumental_prediction_nmae_median": 0.055797767733231175
+        },
+        "overlap": {
+          "total_bins": 74490286,
+          "vocal_mask_irm_mae_median": 0.23084108858355817,
+          "instrumental_mask_irm_mae_median": 0.23084108858355817,
+          "vocal_prediction_nmae_median": 0.2389604310925884,
+          "instrumental_prediction_nmae_median": 0.23896043417275414
+        }
+      },
+      "vocal_mask_distribution_median": {
+        "mean": 0.24730205547447845,
+        "std": 0.29319795372215757,
+        "min": 7.178876214789945e-08,
+        "p10": 0.0050051644474316285,
+        "p50": 0.10748259723186493,
+        "p90": 0.7538270249512546,
+        "max": 0.9987792776852175
+      },
+      "instrumental_mask_distribution_median": {
+        "mean": 0.752697946255913,
+        "std": 0.2931979534257032,
+        "min": 0.0012207302329203778,
+        "p10": 0.24617293431077947,
+        "p50": 0.8925174474716187,
+        "p90": 0.9949948416969269,
+        "max": 0.9999999290581358
+      }
+    },
+    "sigmoid": {
+      "tracks": 15,
+      "mask_sum_mean_median": 1.0256864629909157,
+      "mask_sum_std_median": 0.05771302431821823,
+      "mask_product_mean_median": 0.17097134109990444,
+      "both_masks_gt_0_5_fraction_median": 0.01882827510405748,
+      "vocal_mask_irm_mae_median": 0.15270074514172077,
+      "instrumental_mask_irm_mae_median": 0.16099619271198926,
+      "vocals_gain_db_median": -7.7244788200996695,
+      "instrumental_gain_db_median": -1.8474764131238866,
+      "combined_gain_db_median": 0.006328647226207988,
+      "mixture_reconstruction_residual_ratio_median": 0.04161202043379405,
+      "source_waveform_cosine_median": 0.3133953183577952,
+      "all_finite": true,
+      "frequency_bands": {
+        "sub_bass_20_80_hz": {
+          "vocals_sdr_db_median": -4.638537861591705,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.8423112832061593,
+          "vocal_to_instrumental_bleed_energy_pct_median": 70.94882978164068
+        },
+        "bass_80_250_hz": {
+          "vocals_sdr_db_median": 2.1174973520711253,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.5039882007567594,
+          "vocal_to_instrumental_bleed_energy_pct_median": 25.400410650203565
+        },
+        "low_mid_250_1000_hz": {
+          "vocals_sdr_db_median": 6.737099101372586,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.27136214790782437,
+          "vocal_to_instrumental_bleed_energy_pct_median": 7.363741531714794
+        },
+        "vocal_mid_1000_4000_hz": {
+          "vocals_sdr_db_median": 6.446565784687383,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.3026761027110894,
+          "vocal_to_instrumental_bleed_energy_pct_median": 9.161282315237393
+        },
+        "presence_4000_8000_hz": {
+          "vocals_sdr_db_median": 3.7440156668259355,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.34993380673548996,
+          "vocal_to_instrumental_bleed_energy_pct_median": 12.245366909639124
+        },
+        "air_8000_22050_hz": {
+          "vocals_sdr_db_median": 5.134968143517914,
+          "vocal_to_instrumental_bleed_coefficient_median": 0.2980934692907577,
+          "vocal_to_instrumental_bleed_energy_pct_median": 8.88597164337999
+        }
+      },
+      "regions": {
+        "vocal_dominant": {
+          "total_bins": 28038695,
+          "vocal_mask_irm_mae_median": 0.19076919578635979,
+          "instrumental_mask_irm_mae_median": 0.2792930819387864,
+          "vocal_prediction_nmae_median": 0.1752220927048918,
+          "instrumental_prediction_nmae_median": 0.2161736953687483
+        },
+        "instrumental_dominant": {
+          "total_bins": 150252445,
+          "vocal_mask_irm_mae_median": 0.13274694111086716,
+          "instrumental_mask_irm_mae_median": 0.12380205231727823,
+          "vocal_prediction_nmae_median": 0.10943064714464892,
+          "instrumental_prediction_nmae_median": 0.11429536776703697
+        },
+        "overlap": {
+          "total_bins": 74490286,
+          "vocal_mask_irm_mae_median": 0.1721225529909134,
+          "instrumental_mask_irm_mae_median": 0.16334693906560077,
+          "vocal_prediction_nmae_median": 0.1688741321818079,
+          "instrumental_prediction_nmae_median": 0.15584722512381935
+        }
+      },
+      "vocal_mask_distribution_median": {
+        "mean": 0.3219452714831553,
+        "std": 0.23981268564471828,
+        "min": 0.00022941394126974046,
+        "p10": 0.05203557499596933,
+        "p50": 0.2568008986488507,
+        "p90": 0.6847236343472809,
+        "max": 0.9861040326479179
+      },
+      "instrumental_mask_distribution_median": {
+        "mean": 0.6989710932547815,
+        "std": 0.20999836028616026,
+        "min": 0.042439922665823915,
+        "p10": 0.39351332660076715,
+        "p50": 0.7494398355484009,
+        "p90": 0.9512867773865189,
+        "max": 0.999892794369212
+      }
+    }
+  },
+  "tracks": [
+    {
+      "track_name": "James May - On The Line.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 12893439,
+          "mask_sum_mean": 1.0,
+          "mask_sum_std": 3.378739037738901e-08,
+          "mask_product_mean": 0.09229451227257425,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.114421373332588,
+          "instrumental_mask_irm_mae": 0.11442137343813208,
+          "vocal_mask_distribution": {
+            "mean": 0.3421301937474283,
+            "std": 0.34817893165522495,
+            "min": 5.215795205600329e-08,
+            "p10": 0.005596926266498537,
+            "p50": 0.2061912732804887,
+            "p90": 0.8974808841420027,
+            "max": 0.9991979462559701
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6578697914312361,
+            "std": 0.3481789314441368,
+            "min": 0.0008020223803226469,
+            "p10": 0.10251908387085146,
+            "p50": 0.7938087372240937,
+            "p90": 0.9944030652474835,
+            "max": 0.9999999459883901
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 2483852,
+              "vocal_mask_irm_mae": 0.1144515256433456,
+              "instrumental_mask_irm_mae": 0.1144515256433456,
+              "vocal_prediction_nmae": 0.08598256464929974,
+              "instrumental_prediction_nmae": 0.08598256199869037
+            },
+            "instrumental_dominant": {
+              "count": 6730866,
+              "vocal_mask_irm_mae": 0.061997442789450324,
+              "instrumental_mask_irm_mae": 0.06199744299162731,
+              "vocal_prediction_nmae": 0.03160208344658935,
+              "instrumental_prediction_nmae": 0.03160208358090512
+            },
+            "overlap": {
+              "count": 3678721,
+              "vocal_mask_irm_mae": 0.21031980127271674,
+              "instrumental_mask_irm_mae": 0.21031980127271674,
+              "vocal_prediction_nmae": 0.22205161838866413,
+              "instrumental_prediction_nmae": 0.22205161838866413
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -8.471004901138873,
+          "instrumental_gain_db": -0.9378901822132741,
+          "combined_gain_db": -1.2830274398473258e-06,
+          "mixture_reconstruction_residual_ratio": 2.555313230339912e-07,
+          "mixture_reconstruction_residual_db": -131.85111712882167,
+          "source_waveform_cosine": 0.07685428593514652
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 146834.70384108624,
+            "vocals_error_energy": 128966.70015792549,
+            "vocal_to_instrumental_projection": 132623.98157958942,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.5635112382871846,
+            "vocal_to_instrumental_bleed_coefficient": 0.9032195939396142,
+            "vocal_to_instrumental_bleed_energy_pct": 81.58056348764414
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 10916887.019602384,
+            "vocals_error_energy": 6049977.2124769855,
+            "vocal_to_instrumental_projection": 5055107.342406037,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 2.563450768895346,
+            "vocal_to_instrumental_bleed_coefficient": 0.46305392126245115,
+            "vocal_to_instrumental_bleed_energy_pct": 21.44189339965323
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 60065163.74914114,
+            "vocals_error_energy": 7037363.66703953,
+            "vocal_to_instrumental_projection": 6253497.899238596,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 9.312126709111386,
+            "vocal_to_instrumental_bleed_coefficient": 0.10411189296604578,
+            "vocal_to_instrumental_bleed_energy_pct": 1.0839286256973373
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 11053199.986833543,
+            "vocals_error_energy": 729684.5026968634,
+            "vocal_to_instrumental_projection": 723338.2900679146,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 11.803529051867569,
+            "vocal_to_instrumental_bleed_coefficient": 0.06544152742459629,
+            "vocal_to_instrumental_bleed_energy_pct": 0.4282593511664188
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 820030.2682759917,
+            "vocals_error_energy": 87539.7646622374,
+            "vocal_to_instrumental_projection": 94737.08010412165,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 9.716245082547603,
+            "vocal_to_instrumental_bleed_coefficient": 0.11552876005820394,
+            "vocal_to_instrumental_bleed_energy_pct": 1.3346894400586058
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 202120.9806501537,
+            "vocals_error_energy": 23575.97818509862,
+            "vocal_to_instrumental_projection": 23476.388360994286,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 9.331416756918967,
+            "vocal_to_instrumental_bleed_coefficient": 0.11615018037948764,
+            "vocal_to_instrumental_bleed_energy_pct": 1.3490864402187517
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 12893439,
+          "mask_sum_mean": 1.0367431963410445,
+          "mask_sum_std": 0.06562070217787118,
+          "mask_product_mean": 0.17097134109990444,
+          "both_masks_gt_0_5_fraction": 0.026916791698068005,
+          "vocal_mask_irm_mae": 0.13395587058879335,
+          "instrumental_mask_irm_mae": 0.1470741016503438,
+          "vocal_mask_distribution": {
+            "mean": 0.37850439334127634,
+            "std": 0.2882799171007661,
+            "min": 9.309062966964736e-05,
+            "p10": 0.04314435382581468,
+            "p50": 0.3188475553085055,
+            "p90": 0.8179881709164479,
+            "max": 0.988197327855648
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6582388252378522,
+            "std": 0.2452894977880418,
+            "min": 0.04494748047697618,
+            "p10": 0.306871238815084,
+            "p50": 0.691252942148244,
+            "p90": 0.9579430875209394,
+            "max": 0.999892794369212
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 2483852,
+              "vocal_mask_irm_mae": 0.13792215360527857,
+              "instrumental_mask_irm_mae": 0.2396348271295517,
+              "vocal_prediction_nmae": 0.10245134014049034,
+              "instrumental_prediction_nmae": 0.17052083263756224
+            },
+            "instrumental_dominant": {
+              "count": 6730866,
+              "vocal_mask_irm_mae": 0.11963005210559785,
+              "instrumental_mask_irm_mae": 0.11446729590179452,
+              "vocal_prediction_nmae": 0.06806700989105416,
+              "instrumental_prediction_nmae": 0.08153944206744902
+            },
+            "overlap": {
+              "count": 3678721,
+              "vocal_mask_irm_mae": 0.15748944742288853,
+              "instrumental_mask_irm_mae": 0.1442374880974535,
+              "vocal_prediction_nmae": 0.15845811513047914,
+              "instrumental_prediction_nmae": 0.143147511648657
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -9.105449798617983,
+          "instrumental_gain_db": -1.3701257330561019,
+          "combined_gain_db": -0.0644484359417396,
+          "mixture_reconstruction_residual_ratio": 0.041708299924108884,
+          "mixture_reconstruction_residual_db": -27.595550242223034,
+          "source_waveform_cosine": 0.2220610263826244
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 146834.70384108624,
+            "vocals_error_energy": 222565.70058774948,
+            "vocal_to_instrumental_projection": 123680.52781158173,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -1.806295247874064,
+            "vocal_to_instrumental_bleed_coefficient": 0.8423112832061593,
+            "vocal_to_instrumental_bleed_energy_pct": 70.94882978164068
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 10916887.019602384,
+            "vocals_error_energy": 6895827.289176941,
+            "vocal_to_instrumental_projection": 5440007.891856952,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 1.9951244001107602,
+            "vocal_to_instrumental_bleed_coefficient": 0.49831127519125756,
+            "vocal_to_instrumental_bleed_energy_pct": 24.831412698273724
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 60065163.74914114,
+            "vocals_error_energy": 7618918.902219236,
+            "vocal_to_instrumental_projection": 13395295.367530119,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 8.967293145287291,
+            "vocal_to_instrumental_bleed_coefficient": 0.22301271704635375,
+            "vocal_to_instrumental_bleed_energy_pct": 4.973467196439704
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 11053199.986833543,
+            "vocals_error_energy": 860981.4288814373,
+            "vocal_to_instrumental_projection": 2188952.767803696,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 11.084942438849898,
+            "vocal_to_instrumental_bleed_coefficient": 0.19803792299163625,
+            "vocal_to_instrumental_bleed_energy_pct": 3.921901894284125
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 820030.2682759917,
+            "vocals_error_energy": 98651.97434711456,
+            "vocal_to_instrumental_projection": 213646.18140857364,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 9.197241016753047,
+            "vocal_to_instrumental_bleed_coefficient": 0.2605345066807562,
+            "vocal_to_instrumental_bleed_energy_pct": 6.787822917138499
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 202120.9806501537,
+            "vocals_error_energy": 25615.913638800383,
+            "vocal_to_instrumental_projection": 52142.44706007184,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 8.971015462781484,
+            "vocal_to_instrumental_bleed_coefficient": 0.25797642032186624,
+            "vocal_to_instrumental_bleed_energy_pct": 6.655183344208421
+          }
+        }
+      }
+    },
+    {
+      "track_name": "James May - If You Say.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 9405258,
+          "mask_sum_mean": 1.0,
+          "mask_sum_std": 3.462254207765712e-08,
+          "mask_product_mean": 0.08034596237610496,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.11717624559872186,
+          "instrumental_mask_irm_mae": 0.11717624559872186,
+          "vocal_mask_distribution": {
+            "mean": 0.2916583688374109,
+            "std": 0.3492452285888894,
+            "min": 6.607797431028469e-08,
+            "p10": 0.0018393035548069415,
+            "p50": 0.1047108004569148,
+            "p90": 0.9156542835400648,
+            "max": 0.9994276816214008
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7083416452417326,
+            "std": 0.3492452285888894,
+            "min": 0.0005723245143962803,
+            "p10": 0.08434560389815964,
+            "p50": 0.8952892012164397,
+            "p90": 0.9981606626390697,
+            "max": 0.9999999430857103
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1408709,
+              "vocal_mask_irm_mae": 0.12097033799763358,
+              "instrumental_mask_irm_mae": 0.12097034273845104,
+              "vocal_prediction_nmae": 0.09371273062432943,
+              "instrumental_prediction_nmae": 0.09371273235811152
+            },
+            "instrumental_dominant": {
+              "count": 5744267,
+              "vocal_mask_irm_mae": 0.07167870154332219,
+              "instrumental_mask_irm_mae": 0.07167870154332219,
+              "vocal_prediction_nmae": 0.03797618613944732,
+              "instrumental_prediction_nmae": 0.03797618613944732
+            },
+            "overlap": {
+              "count": 2252282,
+              "vocal_mask_irm_mae": 0.23084108858355817,
+              "instrumental_mask_irm_mae": 0.23084108858355817,
+              "vocal_prediction_nmae": 0.2389604310925884,
+              "instrumental_prediction_nmae": 0.23896043417275414
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.152968438247052,
+          "instrumental_gain_db": -1.6185385475425804,
+          "combined_gain_db": -1.6750350389562976e-05,
+          "mixture_reconstruction_residual_ratio": 0.0015247267357114374,
+          "mixture_reconstruction_residual_db": -56.33615968774401,
+          "source_waveform_cosine": 0.08394140053825454
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 8252.459406852722,
+            "vocals_error_energy": 14705.901774004102,
+            "vocal_to_instrumental_projection": 7527.391730546951,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -2.5090826408678266,
+            "vocal_to_instrumental_bleed_coefficient": 0.912139201108498,
+            "vocal_to_instrumental_bleed_energy_pct": 83.1997922198849
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4173538.37109375,
+            "vocals_error_energy": 1974091.4752601609,
+            "vocal_to_instrumental_projection": 1589259.423828125,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 3.2513713761992493,
+            "vocal_to_instrumental_bleed_coefficient": 0.38079425238676584,
+            "vocal_to_instrumental_bleed_energy_pct": 14.500426265079591
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 28867410.8046875,
+            "vocals_error_energy": 3884327.9773483337,
+            "vocal_to_instrumental_projection": 3101347.162109375,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 8.710919396945176,
+            "vocal_to_instrumental_bleed_coefficient": 0.10743419917680241,
+            "vocal_to_instrumental_bleed_energy_pct": 1.1542107152760852
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 7035637.2626953125,
+            "vocals_error_energy": 427826.2533990178,
+            "vocal_to_instrumental_projection": 294587.81829833984,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 12.16036009010407,
+            "vocal_to_instrumental_bleed_coefficient": 0.041870808186817314,
+            "vocal_to_instrumental_bleed_energy_pct": 0.17531645782172478
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 110484.40235519409,
+            "vocals_error_energy": 121384.69288504124,
+            "vocal_to_instrumental_projection": 14537.250423431396,
+            "frequency_bins": 186,
+            "vocals_sdr_db": -0.4086295306193819,
+            "vocal_to_instrumental_bleed_coefficient": 0.13157740018990086,
+            "vocal_to_instrumental_bleed_energy_pct": 1.731261224073332
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 50119.28681945801,
+            "vocals_error_energy": 42507.91933709383,
+            "vocal_to_instrumental_projection": 5316.2295026779175,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 0.7153503471057571,
+            "vocal_to_instrumental_bleed_coefficient": 0.10607153134138327,
+            "vocal_to_instrumental_bleed_energy_pct": 1.1251169761106052
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 9405258,
+          "mask_sum_mean": 1.0396190819563282,
+          "mask_sum_std": 0.06947504511142481,
+          "mask_product_mean": 0.16261590585912794,
+          "both_masks_gt_0_5_fraction": 0.0351014297077551,
+          "vocal_mask_irm_mae": 0.14243406997986757,
+          "instrumental_mask_irm_mae": 0.14738913665325304,
+          "vocal_mask_distribution": {
+            "mean": 0.3406480035430511,
+            "std": 0.2954209881734163,
+            "min": 0.00032038212871701277,
+            "p10": 0.030180473731538027,
+            "p50": 0.2419391395761667,
+            "p90": 0.835859880820443,
+            "max": 0.9908161017562853
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6989710932547815,
+            "std": 0.24736118960051415,
+            "min": 0.042439922665823915,
+            "p10": 0.3106064524811901,
+            "p50": 0.7709599563094398,
+            "p90": 0.9706396341217359,
+            "max": 0.9999140082787418
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1408709,
+              "vocal_mask_irm_mae": 0.1369316711635513,
+              "instrumental_mask_irm_mae": 0.24919994788574845,
+              "vocal_prediction_nmae": 0.10850671909814436,
+              "instrumental_prediction_nmae": 0.18400013241565208
+            },
+            "instrumental_dominant": {
+              "count": 5744267,
+              "vocal_mask_irm_mae": 0.1314089749928576,
+              "instrumental_mask_irm_mae": 0.1197045319341446,
+              "vocal_prediction_nmae": 0.0785558388156955,
+              "instrumental_prediction_nmae": 0.08981755101842916
+            },
+            "overlap": {
+              "count": 2252282,
+              "vocal_mask_irm_mae": 0.17399425683472236,
+              "instrumental_mask_irm_mae": 0.154318083912774,
+              "vocal_prediction_nmae": 0.17430780573278354,
+              "instrumental_prediction_nmae": 0.1496835412365459
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.7349570867714315,
+          "instrumental_gain_db": -1.996308864397875,
+          "combined_gain_db": 0.0851382609772501,
+          "mixture_reconstruction_residual_ratio": 0.04832855577305889,
+          "mixture_reconstruction_residual_db": -26.315923658225003,
+          "source_waveform_cosine": 0.24076389044838553
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 8252.459406852722,
+            "vocals_error_energy": 43039.513790130615,
+            "vocal_to_instrumental_projection": 6839.866956710815,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -7.172839597872289,
+            "vocal_to_instrumental_bleed_coefficient": 0.8288277008707355,
+            "vocal_to_instrumental_bleed_energy_pct": 68.69553577306695
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4173538.37109375,
+            "vocals_error_energy": 1991797.5309324265,
+            "vocal_to_instrumental_projection": 1904285.7412109375,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 3.21259221039458,
+            "vocal_to_instrumental_bleed_coefficient": 0.456276083239145,
+            "vocal_to_instrumental_bleed_energy_pct": 20.818786413605515
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 28867410.8046875,
+            "vocals_error_energy": 4064714.2422697544,
+            "vocal_to_instrumental_projection": 6640848.190917969,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 8.513778133811027,
+            "vocal_to_instrumental_bleed_coefficient": 0.23004654750122674,
+            "vocal_to_instrumental_bleed_energy_pct": 5.292141401723417
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 7035637.2626953125,
+            "vocals_error_energy": 474995.3016922027,
+            "vocal_to_instrumental_projection": 1185036.4971313477,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 11.706141264618994,
+            "vocal_to_instrumental_bleed_coefficient": 0.16843342726247473,
+            "vocal_to_instrumental_bleed_energy_pct": 2.8369819419383364
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 110484.40235519409,
+            "vocals_error_energy": 116268.23330678791,
+            "vocal_to_instrumental_projection": 31458.98494720459,
+            "frequency_bins": 186,
+            "vocals_sdr_db": -0.22160102632318618,
+            "vocal_to_instrumental_bleed_coefficient": 0.28473688843487366,
+            "vocal_to_instrumental_bleed_energy_pct": 8.107509563557368
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 50119.28681945801,
+            "vocals_error_energy": 41691.437815755606,
+            "vocal_to_instrumental_projection": 12785.389518737793,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 0.7995800957105523,
+            "vocal_to_instrumental_bleed_coefficient": 0.25509919095205624,
+            "vocal_to_instrumental_bleed_energy_pct": 6.507559722439366
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Traffic Experiment - Once More (With Feeling).stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 34903666,
+          "mask_sum_mean": 1.0,
+          "mask_sum_std": 3.704839976777574e-08,
+          "mask_product_mean": 0.09066201015217641,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.11893070341988014,
+          "instrumental_mask_irm_mae": 0.11893070513735146,
+          "vocal_mask_distribution": {
+            "mean": 0.24707619680720014,
+            "std": 0.3008354081509484,
+            "min": 1.0062487950796893e-07,
+            "p10": 0.0010309751889497417,
+            "p50": 0.10423438844625708,
+            "p90": 0.768072092628774,
+            "max": 0.9983602226414183
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7529237883942246,
+            "std": 0.3008354081509484,
+            "min": 0.0016397732182222929,
+            "p10": 0.2319278227200541,
+            "p50": 0.89576560040502,
+            "p90": 0.9989690352669627,
+            "max": 0.9999999070777544
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 4522326,
+              "vocal_mask_irm_mae": 0.19095990272224173,
+              "instrumental_mask_irm_mae": 0.19095989913860933,
+              "vocal_prediction_nmae": 0.217161031710292,
+              "instrumental_prediction_nmae": 0.217161031710292
+            },
+            "instrumental_dominant": {
+              "count": 19485104,
+              "vocal_mask_irm_mae": 0.0478337990278846,
+              "instrumental_mask_irm_mae": 0.0478337990820055,
+              "vocal_prediction_nmae": 0.030126137541908397,
+              "instrumental_prediction_nmae": 0.0301261380349981
+            },
+            "overlap": {
+              "count": 10896236,
+              "vocal_mask_irm_mae": 0.216174480188972,
+              "instrumental_mask_irm_mae": 0.2161744763265136,
+              "vocal_prediction_nmae": 0.2514314929074507,
+              "instrumental_prediction_nmae": 0.2514314828934839
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -11.794093997484499,
+          "instrumental_gain_db": -0.6038293315203662,
+          "combined_gain_db": -1.2636763182408794e-06,
+          "mixture_reconstruction_residual_ratio": 1.157238025045393e-06,
+          "mixture_reconstruction_residual_db": -118.73154609093959,
+          "source_waveform_cosine": 0.1326254768167014
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 162146.30153193144,
+            "vocals_error_energy": 188079.38159463927,
+            "vocal_to_instrumental_projection": 158809.2632647797,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -0.6443414105475896,
+            "vocal_to_instrumental_bleed_coefficient": 0.9794195844393369,
+            "vocal_to_instrumental_bleed_energy_pct": 95.92627223833233
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 18261161.48372939,
+            "vocals_error_energy": 13490608.429619731,
+            "vocal_to_instrumental_projection": 12185276.574083883,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 1.314968600652828,
+            "vocal_to_instrumental_bleed_coefficient": 0.6672782881275602,
+            "vocal_to_instrumental_bleed_energy_pct": 44.52603138064472
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 61677648.371194735,
+            "vocals_error_energy": 22667727.177673314,
+            "vocal_to_instrumental_projection": 24639127.086482167,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 4.347198297393779,
+            "vocal_to_instrumental_bleed_coefficient": 0.3994822717331318,
+            "vocal_to_instrumental_bleed_energy_pct": 15.958608542906374
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 17223556.479390297,
+            "vocals_error_energy": 5074356.8708729055,
+            "vocal_to_instrumental_projection": 5894489.965334154,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 5.307418263719956,
+            "vocal_to_instrumental_bleed_coefficient": 0.34223419375594694,
+            "vocal_to_instrumental_bleed_energy_pct": 11.712424337578303
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 2252642.5007855073,
+            "vocals_error_energy": 444559.7918308894,
+            "vocal_to_instrumental_projection": 524569.006000625,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 7.047620933080684,
+            "vocal_to_instrumental_bleed_coefficient": 0.23286828949454041,
+            "vocal_to_instrumental_bleed_energy_pct": 5.4227640252113085
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 1894256.2977048082,
+            "vocals_error_energy": 218990.08413497172,
+            "vocal_to_instrumental_projection": 233644.42215697697,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 9.370142893500924,
+            "vocal_to_instrumental_bleed_coefficient": 0.12334361640506315,
+            "vocal_to_instrumental_bleed_energy_pct": 1.5213647707879365
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 34903666,
+          "mask_sum_mean": 1.021591456006829,
+          "mask_sum_std": 0.052846685742224536,
+          "mask_product_mean": 0.15955066117229735,
+          "both_masks_gt_0_5_fraction": 0.01578991726124685,
+          "vocal_mask_irm_mae": 0.13756507773309626,
+          "instrumental_mask_irm_mae": 0.14226147894199417,
+          "vocal_mask_distribution": {
+            "mean": 0.3022463211676156,
+            "std": 0.2488754863658996,
+            "min": 0.0002900285629238944,
+            "p10": 0.03088116922335158,
+            "p50": 0.24220975175293344,
+            "p90": 0.6876650626737136,
+            "max": 0.984860637354604
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7193451395437103,
+            "std": 0.22353048752781515,
+            "min": 0.07559003173704258,
+            "p10": 0.3837818691384906,
+            "p50": 0.7680815910367903,
+            "p90": 0.9718067700574673,
+            "max": 0.9998666104041243
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 4522326,
+              "vocal_mask_irm_mae": 0.2181813931611697,
+              "instrumental_mask_irm_mae": 0.291810025164885,
+              "vocal_prediction_nmae": 0.2339694636835829,
+              "instrumental_prediction_nmae": 0.2854524963032237
+            },
+            "instrumental_dominant": {
+              "count": 19485104,
+              "vocal_mask_irm_mae": 0.10791195598455476,
+              "instrumental_mask_irm_mae": 0.09953018493702737,
+              "vocal_prediction_nmae": 0.06931400423265652,
+              "instrumental_prediction_nmae": 0.07369386520155485
+            },
+            "overlap": {
+              "count": 10896236,
+              "vocal_mask_irm_mae": 0.15713337808213704,
+              "instrumental_mask_irm_mae": 0.15660737356778293,
+              "vocal_prediction_nmae": 0.18186011354684106,
+              "instrumental_prediction_nmae": 0.17615968784148134
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -12.141688631560966,
+          "instrumental_gain_db": -1.0352171365938325,
+          "combined_gain_db": -0.04527113215294521,
+          "mixture_reconstruction_residual_ratio": 0.03563741386685439,
+          "mixture_reconstruction_residual_db": -28.961876386814204,
+          "source_waveform_cosine": 0.32058596037914205
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 162146.30153193144,
+            "vocals_error_energy": 269810.71148711443,
+            "vocal_to_instrumental_projection": 149372.5796686625,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -2.211521400686797,
+            "vocal_to_instrumental_bleed_coefficient": 0.9212210100225233,
+            "vocal_to_instrumental_bleed_energy_pct": 84.86481493069181
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 18261161.48372939,
+            "vocals_error_energy": 14555731.441008687,
+            "vocal_to_instrumental_projection": 11767489.276862962,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 0.9849436287889766,
+            "vocal_to_instrumental_bleed_coefficient": 0.6443998256818297,
+            "vocal_to_instrumental_bleed_energy_pct": 41.52511353387725
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 61677648.371194735,
+            "vocals_error_energy": 21778523.19128343,
+            "vocal_to_instrumental_projection": 27527604.994142234,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 4.520993799266244,
+            "vocal_to_instrumental_bleed_coefficient": 0.44631411412563565,
+            "vocal_to_instrumental_bleed_energy_pct": 19.91962884677509
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 17223556.479390297,
+            "vocals_error_energy": 5030848.0149897775,
+            "vocal_to_instrumental_projection": 7023629.331421066,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 5.344816363019951,
+            "vocal_to_instrumental_bleed_coefficient": 0.4077920457267661,
+            "vocal_to_instrumental_bleed_energy_pct": 16.62943525580209
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 2252642.5007855073,
+            "vocals_error_energy": 482290.93499847874,
+            "vocal_to_instrumental_projection": 765588.4438892902,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 6.693831745985675,
+            "vocal_to_instrumental_bleed_coefficient": 0.3398623810135545,
+            "vocal_to_instrumental_bleed_energy_pct": 11.550643802820248
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 1894256.2977048082,
+            "vocals_error_energy": 232246.04441061895,
+            "vocal_to_instrumental_projection": 470548.4921570523,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 9.114904139208646,
+            "vocal_to_instrumental_bleed_coefficient": 0.24840803893707328,
+            "vocal_to_instrumental_bleed_energy_pct": 6.170655380856251
+          }
+        }
+      }
+    },
+    {
+      "track_name": "ANiMAL - Easy Tiger.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 20366521,
+          "mask_sum_mean": 1.0,
+          "mask_sum_std": 3.64035731181476e-08,
+          "mask_product_mean": 0.07800610654495238,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.16803509500862285,
+          "instrumental_mask_irm_mae": 0.16803508810660364,
+          "vocal_mask_distribution": {
+            "mean": 0.19780827921022262,
+            "std": 0.27938305784068684,
+            "min": 1.674064680549442e-07,
+            "p10": 0.0017105575319417213,
+            "p50": 0.05647340953536048,
+            "p90": 0.7061810706014503,
+            "max": 0.9995108708916464
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.802191762695855,
+            "std": 0.27938305561940385,
+            "min": 0.0004891086219448866,
+            "p10": 0.2938189536162389,
+            "p50": 0.9435265869311277,
+            "p90": 0.9982894447799343,
+            "max": 0.9999998179424192
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 2205714,
+              "vocal_mask_irm_mae": 0.2981488186811942,
+              "instrumental_mask_irm_mae": 0.2981488186811942,
+              "vocal_prediction_nmae": 0.20155775115770574,
+              "instrumental_prediction_nmae": 0.20155775836985318
+            },
+            "instrumental_dominant": {
+              "count": 11195745,
+              "vocal_mask_irm_mae": 0.07263276110714872,
+              "instrumental_mask_irm_mae": 0.07263276111770794,
+              "vocal_prediction_nmae": 0.05547291941216838,
+              "instrumental_prediction_nmae": 0.05547291941216838
+            },
+            "overlap": {
+              "count": 6965062,
+              "vocal_mask_irm_mae": 0.28018146682108414,
+              "instrumental_mask_irm_mae": 0.2801814584811721,
+              "vocal_prediction_nmae": 0.2775238907396651,
+              "instrumental_prediction_nmae": 0.2775238907396651
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.97412741286044,
+          "instrumental_gain_db": -1.0348512616400092,
+          "combined_gain_db": -1.6373362815155953e-06,
+          "mixture_reconstruction_residual_ratio": 0.00022573582786651985,
+          "mixture_reconstruction_residual_db": -72.92799012018466,
+          "source_waveform_cosine": 0.07417740179255297
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 1219322.9884879328,
+            "vocals_error_energy": 1149164.6015399098,
+            "vocal_to_instrumental_projection": 1170106.539488798,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.2573652217082239,
+            "vocal_to_instrumental_bleed_coefficient": 0.959636249407413,
+            "vocal_to_instrumental_bleed_energy_pct": 92.09017311767266
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 10423255.045273239,
+            "vocals_error_energy": 4980663.902842328,
+            "vocal_to_instrumental_projection": 5273022.63663438,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 3.20716128232874,
+            "vocal_to_instrumental_bleed_coefficient": 0.5058902054810221,
+            "vocal_to_instrumental_bleed_energy_pct": 25.59249000016308
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 59951968.39092623,
+            "vocals_error_energy": 7383306.594714854,
+            "vocal_to_instrumental_projection": 8839719.992983287,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 9.095525437260175,
+            "vocal_to_instrumental_bleed_coefficient": 0.14744670158855344,
+            "vocal_to_instrumental_bleed_energy_pct": 2.1740529809343925
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 13812642.628259085,
+            "vocals_error_energy": 2414154.471212782,
+            "vocal_to_instrumental_projection": 2593278.2094593644,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 7.575117202832521,
+            "vocal_to_instrumental_bleed_coefficient": 0.18774670997089393,
+            "vocal_to_instrumental_bleed_energy_pct": 3.5248827104894964
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 1076071.5891089141,
+            "vocals_error_energy": 570459.2506778315,
+            "vocal_to_instrumental_projection": 580500.618026942,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 2.756165379949741,
+            "vocal_to_instrumental_bleed_coefficient": 0.5394628237584543,
+            "vocal_to_instrumental_bleed_energy_pct": 29.102013821744517
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 653044.9569999874,
+            "vocals_error_energy": 347876.68775367737,
+            "vocal_to_instrumental_projection": 325139.4163584709,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 2.7351775369328184,
+            "vocal_to_instrumental_bleed_coefficient": 0.4978821333405951,
+            "vocal_to_instrumental_bleed_energy_pct": 24.788661869978213
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 20366521,
+          "mask_sum_mean": 1.0178883096559868,
+          "mask_sum_std": 0.052524150827815766,
+          "mask_product_mean": 0.14892820406742477,
+          "both_masks_gt_0_5_fraction": 0.016492900554450362,
+          "vocal_mask_irm_mae": 0.15794711825449986,
+          "instrumental_mask_irm_mae": 0.16322719111069997,
+          "vocal_mask_distribution": {
+            "mean": 0.2633131880872973,
+            "std": 0.23322137845315022,
+            "min": 0.00025350978504657204,
+            "p10": 0.03786350816111545,
+            "p50": 0.18660416735159246,
+            "p90": 0.6449032946844713,
+            "max": 0.9927443222931749
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7545750632547232,
+            "std": 0.20683242010556355,
+            "min": 0.030419419066976375,
+            "p10": 0.42035112354289517,
+            "p50": 0.8185873385766413,
+            "p90": 0.9647921396959429,
+            "max": 0.9998387729669503
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 2205714,
+              "vocal_mask_irm_mae": 0.2930332193866767,
+              "instrumental_mask_irm_mae": 0.36594421589493564,
+              "vocal_prediction_nmae": 0.21527386437633741,
+              "instrumental_prediction_nmae": 0.27641674099086666
+            },
+            "instrumental_dominant": {
+              "count": 11195745,
+              "vocal_mask_irm_mae": 0.10305652370354186,
+              "instrumental_mask_irm_mae": 0.09872931503417769,
+              "vocal_prediction_nmae": 0.08668611773126414,
+              "instrumental_prediction_nmae": 0.08331788246060487
+            },
+            "overlap": {
+              "count": 6965062,
+              "vocal_mask_irm_mae": 0.2033996458200622,
+              "instrumental_mask_irm_mae": 0.20270507828816842,
+              "vocal_prediction_nmae": 0.19866585482795276,
+              "instrumental_prediction_nmae": 0.1978421808950125
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -8.493054896556098,
+          "instrumental_gain_db": -1.416538635440915,
+          "combined_gain_db": 0.06830236907108171,
+          "mixture_reconstruction_residual_ratio": 0.040084646216337796,
+          "mixture_reconstruction_residual_db": -27.940438901913282,
+          "source_waveform_cosine": 0.23892312293619056
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 1219322.9884879328,
+            "vocals_error_energy": 1216161.744468689,
+            "vocal_to_instrumental_projection": 1129207.571655537,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.011274237000554065,
+            "vocal_to_instrumental_bleed_coefficient": 0.9260938917061288,
+            "vocal_to_instrumental_bleed_energy_pct": 85.7649896255403
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 10423255.045273239,
+            "vocals_error_energy": 5072600.722372055,
+            "vocal_to_instrumental_projection": 5551591.669728836,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 3.127726853799284,
+            "vocal_to_instrumental_bleed_coefficient": 0.532615929056287,
+            "vocal_to_instrumental_bleed_energy_pct": 28.36797278844917
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 59951968.39092623,
+            "vocals_error_energy": 7605913.390456915,
+            "vocal_to_instrumental_projection": 14803388.63089389,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 8.966520710374374,
+            "vocal_to_instrumental_bleed_coefficient": 0.24692081057899665,
+            "vocal_to_instrumental_bleed_energy_pct": 6.096988669698875
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 13812642.628259085,
+            "vocals_error_energy": 2359491.1559762955,
+            "vocal_to_instrumental_projection": 4041177.8309744596,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 7.674584217164258,
+            "vocal_to_instrumental_bleed_coefficient": 0.29257093951787855,
+            "vocal_to_instrumental_bleed_energy_pct": 8.559775465037415
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 1076071.5891089141,
+            "vocals_error_energy": 618807.3716421127,
+            "vocal_to_instrumental_projection": 597014.3724082038,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 2.4028568646202535,
+            "vocal_to_instrumental_bleed_coefficient": 0.5548091580994033,
+            "vocal_to_instrumental_bleed_energy_pct": 30.781320191096874
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 653044.9569999874,
+            "vocals_error_energy": 358298.29375839233,
+            "vocal_to_instrumental_projection": 356612.34980019927,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 2.606983400272838,
+            "vocal_to_instrumental_bleed_coefficient": 0.5460762631694378,
+            "vocal_to_instrumental_bleed_energy_pct": 29.81992851970971
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Music Delta - Rock.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 882595,
+          "mask_sum_mean": 0.9999999403953552,
+          "mask_sum_std": 3.2482656564525314e-08,
+          "mask_product_mean": 0.10389803349971771,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.1386309415102005,
+          "instrumental_mask_irm_mae": 0.1386309415102005,
+          "vocal_mask_distribution": {
+            "mean": 0.21002797782421112,
+            "std": 0.24903452396392822,
+            "min": 1.5232528483011265e-07,
+            "p10": 0.015165837481617928,
+            "p50": 0.10748259723186493,
+            "p90": 0.6267563700675964,
+            "max": 0.9995026588439941
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7899720072746277,
+            "std": 0.24903450906276703,
+            "min": 0.000497294997330755,
+            "p10": 0.37324362993240356,
+            "p50": 0.8925174474716187,
+            "p90": 0.9848341345787048,
+            "max": 0.9999998807907104
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 65889,
+              "vocal_mask_irm_mae": 0.21654823422431946,
+              "instrumental_mask_irm_mae": 0.21654823422431946,
+              "vocal_prediction_nmae": 0.11268751420687322,
+              "instrumental_prediction_nmae": 0.11268751420687322
+            },
+            "instrumental_dominant": {
+              "count": 525635,
+              "vocal_mask_irm_mae": 0.08181402832269669,
+              "instrumental_mask_irm_mae": 0.08181402832269669,
+              "vocal_prediction_nmae": 0.0633358689419833,
+              "instrumental_prediction_nmae": 0.0633358689419833
+            },
+            "overlap": {
+              "count": 291071,
+              "vocal_mask_irm_mae": 0.2235966920852661,
+              "instrumental_mask_irm_mae": 0.2235966920852661,
+              "vocal_prediction_nmae": 0.20942367179805352,
+              "instrumental_prediction_nmae": 0.20942367179805352
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -4.213693352086338,
+          "instrumental_gain_db": -3.129810214269394,
+          "combined_gain_db": -4.624218229801296e-05,
+          "mixture_reconstruction_residual_ratio": 0.0026509816618526514,
+          "mixture_reconstruction_residual_db": -51.531865529711936,
+          "source_waveform_cosine": 0.15670689369144392
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 2571.9229125976562,
+            "vocals_error_energy": 2134.919158935547,
+            "vocal_to_instrumental_projection": 1699.5567779541016,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.80876512847436,
+            "vocal_to_instrumental_bleed_coefficient": 0.6608117100358735,
+            "vocal_to_instrumental_bleed_energy_pct": 43.66721161205353
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4139773.4375,
+            "vocals_error_energy": 1255141.546875,
+            "vocal_to_instrumental_projection": 1217675.71875,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 5.18283868053712,
+            "vocal_to_instrumental_bleed_coefficient": 0.29414066666540856,
+            "vocal_to_instrumental_bleed_energy_pct": 8.651873178637098
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 18072043.5,
+            "vocals_error_energy": 1381491.46875,
+            "vocal_to_instrumental_projection": 1551082.015625,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 11.166590559520216,
+            "vocal_to_instrumental_bleed_coefficient": 0.08582770485390874,
+            "vocal_to_instrumental_bleed_energy_pct": 0.736639492048967
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 991408.7744140625,
+            "vocals_error_energy": 269530.32421875,
+            "vocal_to_instrumental_projection": 256746.84704589844,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 5.656451245721489,
+            "vocal_to_instrumental_bleed_coefficient": 0.2589717316125628,
+            "vocal_to_instrumental_bleed_energy_pct": 6.706635777440926
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 23805.79248046875,
+            "vocals_error_energy": 19978.473388671875,
+            "vocal_to_instrumental_projection": 12394.566101074219,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 0.7612034395718024,
+            "vocal_to_instrumental_bleed_coefficient": 0.5206533708652308,
+            "vocal_to_instrumental_bleed_energy_pct": 27.10799325933275
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 11566.333023071289,
+            "vocals_error_energy": 3956.4540405273438,
+            "vocal_to_instrumental_projection": 2809.4848670959473,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 4.658895673648259,
+            "vocal_to_instrumental_bleed_coefficient": 0.24290195185387506,
+            "vocal_to_instrumental_bleed_energy_pct": 5.900135821442223
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 882595,
+          "mask_sum_mean": 1.0277016162872314,
+          "mask_sum_std": 0.059329550713300705,
+          "mask_product_mean": 0.19273149967193604,
+          "both_masks_gt_0_5_fraction": 0.02473161369562149,
+          "vocal_mask_irm_mae": 0.16548912227153778,
+          "instrumental_mask_irm_mae": 0.16259799897670746,
+          "vocal_mask_distribution": {
+            "mean": 0.31372642517089844,
+            "std": 0.19322653114795685,
+            "min": 0.0002124205930158496,
+            "p10": 0.11372685432434082,
+            "p50": 0.2705388069152832,
+            "p90": 0.5955341458320618,
+            "max": 0.9886330962181091
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7139752507209778,
+            "std": 0.16942931711673737,
+            "min": 0.03317825496196747,
+            "p10": 0.46334466338157654,
+            "p50": 0.7509220242500305,
+            "p90": 0.897037148475647,
+            "max": 0.9997667670249939
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 65889,
+              "vocal_mask_irm_mae": 0.219216451048851,
+              "instrumental_mask_irm_mae": 0.30764463543891907,
+              "vocal_prediction_nmae": 0.1366009306933659,
+              "instrumental_prediction_nmae": 0.1729561081772266
+            },
+            "instrumental_dominant": {
+              "count": 525635,
+              "vocal_mask_irm_mae": 0.16876228153705597,
+              "instrumental_mask_irm_mae": 0.14998742938041687,
+              "vocal_prediction_nmae": 0.12893150898627137,
+              "instrumental_prediction_nmae": 0.12526577404779082
+            },
+            "overlap": {
+              "count": 291071,
+              "vocal_mask_irm_mae": 0.1474161297082901,
+              "instrumental_mask_irm_mae": 0.15253712236881256,
+              "vocal_prediction_nmae": 0.1398337150088483,
+              "instrumental_prediction_nmae": 0.1384504470675249
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -4.998504866409508,
+          "instrumental_gain_db": -3.708274024135908,
+          "combined_gain_db": 0.05290025172733609,
+          "mixture_reconstruction_residual_ratio": 0.04511715087223465,
+          "mixture_reconstruction_residual_db": -26.913166673196095,
+          "source_waveform_cosine": 0.368057351667406
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 2571.9229125976562,
+            "vocals_error_energy": 10264.71484375,
+            "vocal_to_instrumental_projection": 1320.2401580810547,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -6.010889415877886,
+            "vocal_to_instrumental_bleed_coefficient": 0.5133280440149759,
+            "vocal_to_instrumental_bleed_energy_pct": 26.3505680772241
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4139773.4375,
+            "vocals_error_energy": 1383738.328125,
+            "vocal_to_instrumental_projection": 1557899.4921875,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 4.759226029850984,
+            "vocal_to_instrumental_bleed_coefficient": 0.3763248196327169,
+            "vocal_to_instrumental_bleed_energy_pct": 14.162036987159693
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 18072043.5,
+            "vocals_error_energy": 1774560.0546875,
+            "vocal_to_instrumental_projection": 3715473.296875,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 10.079165619420289,
+            "vocal_to_instrumental_bleed_coefficient": 0.2055923170434489,
+            "vocal_to_instrumental_bleed_energy_pct": 4.226820082729401
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 991408.7744140625,
+            "vocals_error_energy": 334339.3642578125,
+            "vocal_to_instrumental_projection": 331128.1328125,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 4.720652459683629,
+            "vocal_to_instrumental_bleed_coefficient": 0.333997581379287,
+            "vocal_to_instrumental_bleed_energy_pct": 11.155438436721344
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 23805.79248046875,
+            "vocals_error_energy": 28630.904296875,
+            "vocal_to_instrumental_projection": 13196.26416015625,
+            "frequency_bins": 186,
+            "vocals_sdr_db": -0.8015242182170206,
+            "vocal_to_instrumental_bleed_coefficient": 0.554329967002065,
+            "vocal_to_instrumental_bleed_energy_pct": 30.728171231651054
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 11566.333023071289,
+            "vocals_error_energy": 5447.6671142578125,
+            "vocal_to_instrumental_projection": 4061.1229248046875,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 3.269851308805491,
+            "vocal_to_instrumental_bleed_coefficient": 0.351115856400122,
+            "vocal_to_instrumental_bleed_energy_pct": 12.32823446155911
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Lushlife - Toynbee Suite.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 35118358,
+          "mask_sum_mean": 0.9999999921441207,
+          "mask_sum_std": 3.3473604924424606e-08,
+          "mask_product_mean": 0.09646753070788466,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.1599916704303789,
+          "instrumental_mask_irm_mae": 0.15999166895010378,
+          "vocal_mask_distribution": {
+            "mean": 0.3001715814690761,
+            "std": 0.2823631871841338,
+            "min": 2.864908386820314e-08,
+            "p10": 0.017450884147369016,
+            "p50": 0.22258441144552388,
+            "p90": 0.711978531679781,
+            "max": 0.9983297117957585
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6998284216249238,
+            "std": 0.2823631860127665,
+            "min": 0.0016702839357700821,
+            "p10": 0.2880214385917467,
+            "p50": 0.7774155995779635,
+            "p90": 0.9825491275067907,
+            "max": 0.999999980621865
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 4010042,
+              "vocal_mask_irm_mae": 0.15185079131811144,
+              "instrumental_mask_irm_mae": 0.15185079283845615,
+              "vocal_prediction_nmae": 0.16295137611977054,
+              "instrumental_prediction_nmae": 0.16295137558957049
+            },
+            "instrumental_dominant": {
+              "count": 21358288,
+              "vocal_mask_irm_mae": 0.12639214455043615,
+              "instrumental_mask_irm_mae": 0.12639214406742608,
+              "vocal_prediction_nmae": 0.09700411419758136,
+              "instrumental_prediction_nmae": 0.09700411379078924
+            },
+            "overlap": {
+              "count": 9750028,
+              "vocal_mask_irm_mae": 0.23694257027243457,
+              "instrumental_mask_irm_mae": 0.2369425726783829,
+              "vocal_prediction_nmae": 0.2576889177158818,
+              "instrumental_prediction_nmae": 0.2576889215335639
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -15.061040589635077,
+          "instrumental_gain_db": -0.24288849150555206,
+          "combined_gain_db": -1.248793456851457e-06,
+          "mixture_reconstruction_residual_ratio": 0.00011865172304986911,
+          "mixture_reconstruction_residual_db": -78.51451901229285,
+          "source_waveform_cosine": 0.06758440082409191
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 29448.244682651013,
+            "vocals_error_energy": 30623.1215621233,
+            "vocal_to_instrumental_projection": 28315.437105539255,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -0.16990045379896362,
+            "vocal_to_instrumental_bleed_coefficient": 0.9615322546617139,
+            "vocal_to_instrumental_bleed_energy_pct": 92.4544276754839
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 5190618.375067322,
+            "vocals_error_energy": 3665809.9460232276,
+            "vocal_to_instrumental_projection": 3592719.372932157,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 1.510491546242298,
+            "vocal_to_instrumental_bleed_coefficient": 0.6921563315441313,
+            "vocal_to_instrumental_bleed_energy_pct": 47.908038729662934
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 24439124.18297015,
+            "vocals_error_energy": 17398632.930779077,
+            "vocal_to_instrumental_projection": 7176842.660581779,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 1.4757051253559708,
+            "vocal_to_instrumental_bleed_coefficient": 0.29366202351812587,
+            "vocal_to_instrumental_bleed_energy_pct": 8.623738405676031
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 10297224.22284554,
+            "vocals_error_energy": 5126877.287785828,
+            "vocal_to_instrumental_projection": 3075814.9974933714,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 3.0286724694837384,
+            "vocal_to_instrumental_bleed_coefficient": 0.29870331372112235,
+            "vocal_to_instrumental_bleed_energy_pct": 8.922366962797925
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 1294905.1307488233,
+            "vocals_error_energy": 1182273.881032735,
+            "vocal_to_instrumental_projection": 338088.30338948965,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 0.3951985646522058,
+            "vocal_to_instrumental_bleed_coefficient": 0.2610911759952472,
+            "vocal_to_instrumental_bleed_energy_pct": 6.816860218258117
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 412265.89171254635,
+            "vocals_error_energy": 193034.68259119987,
+            "vocal_to_instrumental_projection": 99235.27642071247,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 3.295420596731477,
+            "vocal_to_instrumental_bleed_coefficient": 0.24070697677290406,
+            "vocal_to_instrumental_bleed_energy_pct": 5.793984866715138
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 35118358,
+          "mask_sum_mean": 1.0340029082223452,
+          "mask_sum_std": 0.0597340768942238,
+          "mask_product_mean": 0.17312173547281046,
+          "both_masks_gt_0_5_fraction": 0.029907320838887794,
+          "vocal_mask_irm_mae": 0.18427350334218653,
+          "instrumental_mask_irm_mae": 0.18178258361848662,
+          "vocal_mask_distribution": {
+            "mean": 0.3513080701278484,
+            "std": 0.23575176480950397,
+            "min": 0.00011216169775134653,
+            "p10": 0.07290939687833728,
+            "p50": 0.30971526652467574,
+            "p90": 0.6847236343472809,
+            "max": 0.9855974432302054
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6826948337260784,
+            "std": 0.20033527016363686,
+            "min": 0.0793266778790375,
+            "p10": 0.4074021555348515,
+            "p50": 0.7124359738526622,
+            "p90": 0.9257794794083599,
+            "max": 0.9999436298386997
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 4010042,
+              "vocal_mask_irm_mae": 0.1623717229743821,
+              "instrumental_mask_irm_mae": 0.2640547715232797,
+              "vocal_prediction_nmae": 0.17879772618440246,
+              "instrumental_prediction_nmae": 0.2638446050529976
+            },
+            "instrumental_dominant": {
+              "count": 21358288,
+              "vocal_mask_irm_mae": 0.1874815195037534,
+              "instrumental_mask_irm_mae": 0.17149751497377352,
+              "vocal_prediction_nmae": 0.13234690242009892,
+              "instrumental_prediction_nmae": 0.13268140925456898
+            },
+            "overlap": {
+              "count": 9750028,
+              "vocal_mask_irm_mae": 0.18625393894435316,
+              "instrumental_mask_irm_mae": 0.17047558977374397,
+              "vocal_prediction_nmae": 0.19144235517622318,
+              "instrumental_prediction_nmae": 0.1819894810429141
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -15.401094924272707,
+          "instrumental_gain_db": -0.5629625779391879,
+          "combined_gain_db": -0.11519676599087422,
+          "mixture_reconstruction_residual_ratio": 0.03473552755591133,
+          "mixture_reconstruction_residual_db": -29.184522015319622,
+          "source_waveform_cosine": 0.20913914216601376
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 29448.244682651013,
+            "vocals_error_energy": 85686.6569275856,
+            "vocal_to_instrumental_projection": 28721.56688765064,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -4.638537861591705,
+            "vocal_to_instrumental_bleed_coefficient": 0.9753235616305346,
+            "vocal_to_instrumental_bleed_energy_pct": 95.12560498716712
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 5190618.375067322,
+            "vocals_error_energy": 4334083.659723878,
+            "vocal_to_instrumental_projection": 3447613.5210926305,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 0.7832180968797341,
+            "vocal_to_instrumental_bleed_coefficient": 0.6642009240465333,
+            "vocal_to_instrumental_bleed_energy_pct": 44.116286750426866
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 24439124.18297015,
+            "vocals_error_energy": 16314721.309333682,
+            "vocal_to_instrumental_projection": 9461079.77404563,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 1.7550597867798765,
+            "vocal_to_instrumental_bleed_coefficient": 0.38712842993933344,
+            "vocal_to_instrumental_bleed_energy_pct": 14.986842126729341
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 10297224.22284554,
+            "vocals_error_energy": 5072065.32019195,
+            "vocal_to_instrumental_projection": 4089916.504189849,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 3.075353317035141,
+            "vocal_to_instrumental_bleed_coefficient": 0.39718631115324393,
+            "vocal_to_instrumental_bleed_energy_pct": 15.775696576752152
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 1294905.1307488233,
+            "vocals_error_energy": 1221149.1329037547,
+            "vocal_to_instrumental_projection": 479456.2275798395,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 0.25469246238504056,
+            "vocal_to_instrumental_bleed_coefficient": 0.3702635939843543,
+            "vocal_to_instrumental_bleed_energy_pct": 13.709512903021079
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 412265.89171254635,
+            "vocals_error_energy": 196382.1078259945,
+            "vocal_to_instrumental_projection": 145372.78685206175,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 3.220754883681161,
+            "vocal_to_instrumental_bleed_coefficient": 0.3526190009272544,
+            "vocal_to_instrumental_bleed_energy_pct": 12.434015981493504
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Actions - Devil_s Words.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 20441059,
+          "mask_sum_mean": 0.9999999865789162,
+          "mask_sum_std": 3.4309254449375114e-08,
+          "mask_product_mean": 0.10239936950459134,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.1382964367950387,
+          "instrumental_mask_irm_mae": 0.1382964367950387,
+          "vocal_mask_distribution": {
+            "mean": 0.24730205547447845,
+            "std": 0.27958088669384956,
+            "min": 5.27732143898142e-07,
+            "p10": 0.01715881138076494,
+            "p50": 0.12324267800326691,
+            "p90": 0.7430110744111031,
+            "max": 0.999802076359016
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.752697946255913,
+            "std": 0.27958088669384956,
+            "min": 0.00019791306192494613,
+            "p10": 0.2569889327892803,
+            "p50": 0.8767573022068381,
+            "p90": 0.9828411664843679,
+            "max": 0.9999994611304396
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 2126206,
+              "vocal_mask_irm_mae": 0.17648900193368347,
+              "instrumental_mask_irm_mae": 0.17648900193368347,
+              "vocal_prediction_nmae": 0.15594342334252054,
+              "instrumental_prediction_nmae": 0.15594341808192175
+            },
+            "instrumental_dominant": {
+              "count": 10919826,
+              "vocal_mask_irm_mae": 0.06969116372339507,
+              "instrumental_mask_irm_mae": 0.06969116185097975,
+              "vocal_prediction_nmae": 0.05218956942798707,
+              "instrumental_prediction_nmae": 0.05218957011622007
+            },
+            "overlap": {
+              "count": 7395027,
+              "vocal_mask_irm_mae": 0.2286209842012139,
+              "instrumental_mask_irm_mae": 0.2286209839116589,
+              "vocal_prediction_nmae": 0.23930724537732537,
+              "instrumental_prediction_nmae": 0.2393072409968389
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -5.836112802144839,
+          "instrumental_gain_db": -1.9950228864118293,
+          "combined_gain_db": -1.2591842632756242e-06,
+          "mixture_reconstruction_residual_ratio": 2.361068129967629e-07,
+          "mixture_reconstruction_residual_db": -132.53782961850936,
+          "source_waveform_cosine": 0.13237762282836807
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 213608.50931930542,
+            "vocals_error_energy": 204271.8243174255,
+            "vocal_to_instrumental_projection": 192260.0884990692,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.19410081751362174,
+            "vocal_to_instrumental_bleed_coefficient": 0.9000581910886132,
+            "vocal_to_instrumental_bleed_energy_pct": 81.01047473457065
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 933675.6180114746,
+            "vocals_error_energy": 876176.6306482553,
+            "vocal_to_instrumental_projection": 532720.4555664062,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 0.27604352286789474,
+            "vocal_to_instrumental_bleed_coefficient": 0.5705626721847836,
+            "vocal_to_instrumental_bleed_energy_pct": 32.55417628906409
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 173585101.8125,
+            "vocals_error_energy": 36959947.92202097,
+            "vocal_to_instrumental_projection": 44249601.3828125,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 6.71781097889225,
+            "vocal_to_instrumental_bleed_coefficient": 0.25491589382255414,
+            "vocal_to_instrumental_bleed_energy_pct": 6.49821129233517
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 55599844.48828125,
+            "vocals_error_energy": 7767590.684925586,
+            "vocal_to_instrumental_projection": 8937917.350585938,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 8.547872446203833,
+            "vocal_to_instrumental_bleed_coefficient": 0.16075435880885922,
+            "vocal_to_instrumental_bleed_energy_pct": 2.584196387604745
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 3126806.017272949,
+            "vocals_error_energy": 1276860.7806472778,
+            "vocal_to_instrumental_projection": 1309271.9882202148,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 3.889573914272671,
+            "vocal_to_instrumental_bleed_coefficient": 0.41872504433840746,
+            "vocal_to_instrumental_bleed_energy_pct": 17.53306627562013
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 3668122.607788086,
+            "vocals_error_energy": 492108.7663331032,
+            "vocal_to_instrumental_projection": 538289.2761230469,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 8.723827420838852,
+            "vocal_to_instrumental_bleed_coefficient": 0.1467478963162686,
+            "vocal_to_instrumental_bleed_energy_pct": 2.153494507325032
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 20441059,
+          "mask_sum_mean": 1.0114699297882006,
+          "mask_sum_std": 0.058486681460275664,
+          "mask_product_mean": 0.17620055626439057,
+          "both_masks_gt_0_5_fraction": 0.015755983844303496,
+          "vocal_mask_irm_mae": 0.15270074514172077,
+          "instrumental_mask_irm_mae": 0.16099619271198926,
+          "vocal_mask_distribution": {
+            "mean": 0.3219452714831553,
+            "std": 0.22197176257475043,
+            "min": 0.0006029794200139592,
+            "p10": 0.0963115708524738,
+            "p50": 0.2568008986488507,
+            "p90": 0.6769040501552555,
+            "max": 0.9947077598372803
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6895246368207966,
+            "std": 0.19092384900387385,
+            "min": 0.019225177230242023,
+            "p10": 0.39351332660076715,
+            "p50": 0.7393884724011748,
+            "p90": 0.8956122837093464,
+            "max": 0.9997142468399349
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 2126206,
+              "vocal_mask_irm_mae": 0.19076919578635979,
+              "instrumental_mask_irm_mae": 0.269847825652886,
+              "vocal_prediction_nmae": 0.1752220927048918,
+              "instrumental_prediction_nmae": 0.22053723753287666
+            },
+            "instrumental_dominant": {
+              "count": 10919826,
+              "vocal_mask_irm_mae": 0.14111278631845076,
+              "instrumental_mask_irm_mae": 0.14497450531963846,
+              "vocal_prediction_nmae": 0.1113325593169454,
+              "instrumental_prediction_nmae": 0.12072594688821921
+            },
+            "overlap": {
+              "count": 7395027,
+              "vocal_mask_irm_mae": 0.15886667394867687,
+              "instrumental_mask_irm_mae": 0.15335768223658436,
+              "vocal_prediction_nmae": 0.1688741321818079,
+              "instrumental_prediction_nmae": 0.16125959689819838
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.541841521225919,
+          "instrumental_gain_db": -2.5254522584115917,
+          "combined_gain_db": 0.006328647226207988,
+          "mixture_reconstruction_residual_ratio": 0.04378972359514166,
+          "mixture_reconstruction_residual_db": -27.17255592213767,
+          "source_waveform_cosine": 0.3133953183577952
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 213608.50931930542,
+            "vocals_error_energy": 272550.9133377075,
+            "vocal_to_instrumental_projection": 173842.64679336548,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -1.0582909244027534,
+            "vocal_to_instrumental_bleed_coefficient": 0.8138376478883746,
+            "vocal_to_instrumental_bleed_energy_pct": 66.2331717120482
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 933675.6180114746,
+            "vocals_error_energy": 1824617.6880493164,
+            "vocal_to_instrumental_projection": 531948.1878356934,
+            "frequency_bins": 8,
+            "vocals_sdr_db": -2.9097586285125345,
+            "vocal_to_instrumental_bleed_coefficient": 0.5697355458083257,
+            "vocal_to_instrumental_bleed_energy_pct": 32.45985921575109
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 173585101.8125,
+            "vocals_error_energy": 36796163.36694336,
+            "vocal_to_instrumental_projection": 56897200.671875,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 6.737099101372586,
+            "vocal_to_instrumental_bleed_coefficient": 0.32777698130645555,
+            "vocal_to_instrumental_bleed_energy_pct": 10.74377494743725
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 55599844.48828125,
+            "vocals_error_energy": 8630364.104309082,
+            "vocal_to_instrumental_projection": 14410395.04296875,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 8.090444584254355,
+            "vocal_to_instrumental_bleed_coefficient": 0.2591804918808005,
+            "vocal_to_instrumental_bleed_energy_pct": 6.71745273715737
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 3126806.017272949,
+            "vocals_error_energy": 1363096.9736328125,
+            "vocal_to_instrumental_projection": 1439173.3844604492,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 3.6057418547712117,
+            "vocal_to_instrumental_bleed_coefficient": 0.4602694815445019,
+            "vocal_to_instrumental_bleed_energy_pct": 21.18479956412446
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 3668122.607788086,
+            "vocals_error_energy": 515959.657623291,
+            "vocal_to_instrumental_projection": 993559.537109375,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 8.518280977296712,
+            "vocal_to_instrumental_bleed_coefficient": 0.27086322987128864,
+            "vocal_to_instrumental_bleed_energy_pct": 7.336688929630656
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Patrick Talbot - Set Me Free.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 13588698,
+          "mask_sum_mean": 0.9999999880723055,
+          "mask_sum_std": 3.630455766845651e-08,
+          "mask_product_mean": 0.05391733849885693,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.0970914816169731,
+          "instrumental_mask_irm_mae": 0.09709148187637065,
+          "vocal_mask_distribution": {
+            "mean": 0.2220025481262118,
+            "std": 0.29319795372215757,
+            "min": 1.7104675909393496e-09,
+            "p10": 0.0033578772259993763,
+            "p50": 0.07996990017575617,
+            "p90": 0.7538270249512546,
+            "max": 0.9944794938642348
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7779974584790417,
+            "std": 0.2931979534257032,
+            "min": 0.005520535818422389,
+            "p10": 0.24617293431077947,
+            "p50": 0.920030115877333,
+            "p90": 0.9966421387593063,
+            "max": 1.0
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1710004,
+              "vocal_mask_irm_mae": 0.16228598054217674,
+              "instrumental_mask_irm_mae": 0.1622859787172332,
+              "vocal_prediction_nmae": 0.1615648354991151,
+              "instrumental_prediction_nmae": 0.1615648364735763
+            },
+            "instrumental_dominant": {
+              "count": 9484362,
+              "vocal_mask_irm_mae": 0.048113339426231035,
+              "instrumental_mask_irm_mae": 0.04811334046071432,
+              "vocal_prediction_nmae": 0.03350829255769754,
+              "instrumental_prediction_nmae": 0.03350829370751054
+            },
+            "overlap": {
+              "count": 2394332,
+              "vocal_mask_irm_mae": 0.24454124623114268,
+              "instrumental_mask_irm_mae": 0.24454123889112905,
+              "vocal_prediction_nmae": 0.23872636038738532,
+              "instrumental_prediction_nmae": 0.23872635943449866
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.595406430506618,
+          "instrumental_gain_db": -1.606211281345329,
+          "combined_gain_db": -1.1619588914665431e-06,
+          "mixture_reconstruction_residual_ratio": 2.3006973997902456e-07,
+          "mixture_reconstruction_residual_db": -132.76280996685588,
+          "source_waveform_cosine": 0.11588194556133823
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 55348.170060791075,
+            "vocals_error_energy": 38157.23080806993,
+            "vocal_to_instrumental_projection": 39322.53982274234,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 1.6152641762653064,
+            "vocal_to_instrumental_bleed_coefficient": 0.7104578124182398,
+            "vocal_to_instrumental_bleed_energy_pct": 50.47503032261108
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 30831213.15435937,
+            "vocals_error_energy": 7321684.128517592,
+            "vocal_to_instrumental_projection": 9530588.27419734,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 6.243796251380881,
+            "vocal_to_instrumental_bleed_coefficient": 0.30912141622457584,
+            "vocal_to_instrumental_bleed_energy_pct": 9.555604996868745
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 57431507.51527803,
+            "vocals_error_energy": 10610105.0436412,
+            "vocal_to_instrumental_projection": 9422043.401413739,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 7.334305326082461,
+            "vocal_to_instrumental_bleed_coefficient": 0.16405704480083988,
+            "vocal_to_instrumental_bleed_energy_pct": 2.6914713948784783
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 1944321.0930674486,
+            "vocals_error_energy": 447079.9296635383,
+            "vocal_to_instrumental_projection": 447717.0652101252,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 6.383828137302214,
+            "vocal_to_instrumental_bleed_coefficient": 0.23026909845625682,
+            "vocal_to_instrumental_bleed_energy_pct": 5.30238577038573
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 553724.769890985,
+            "vocals_error_energy": 63348.91738544637,
+            "vocal_to_instrumental_projection": 58457.57846265368,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 9.41554754019686,
+            "vocal_to_instrumental_bleed_coefficient": 0.10557154319493882,
+            "vocal_to_instrumental_bleed_energy_pct": 1.1145350732560833
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 445210.84992236225,
+            "vocals_error_energy": 24792.767394911498,
+            "vocal_to_instrumental_projection": 18194.629346970643,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 12.54240733796036,
+            "vocal_to_instrumental_bleed_coefficient": 0.040867443707051386,
+            "vocal_to_instrumental_bleed_energy_pct": 0.1670147955149014
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 13588698,
+          "mask_sum_mean": 1.0264096891345258,
+          "mask_sum_std": 0.05173087865443777,
+          "mask_product_mean": 0.11042588081638145,
+          "both_masks_gt_0_5_fraction": 0.01694783406499585,
+          "vocal_mask_irm_mae": 0.10939994355606003,
+          "instrumental_mask_irm_mae": 0.11050663525279934,
+          "vocal_mask_distribution": {
+            "mean": 0.24674808521215927,
+            "std": 0.2592156051721361,
+            "min": 3.343444487800143e-05,
+            "p10": 0.016709534850660412,
+            "p50": 0.13707970367396208,
+            "p90": 0.6889782316306783,
+            "max": 0.9729860882203869
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7796616346828936,
+            "std": 0.22475307730528307,
+            "min": 0.06600861496769428,
+            "p10": 0.4152935670016347,
+            "p50": 0.8689453554866566,
+            "p90": 0.9864762578240286,
+            "max": 0.9999939261018316
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1710004,
+              "vocal_mask_irm_mae": 0.1885894503474401,
+              "instrumental_mask_irm_mae": 0.2792930819387864,
+              "vocal_prediction_nmae": 0.18029779500700233,
+              "instrumental_prediction_nmae": 0.22755551101620797
+            },
+            "instrumental_dominant": {
+              "count": 9484362,
+              "vocal_mask_irm_mae": 0.07613523711287727,
+              "instrumental_mask_irm_mae": 0.06673535054034192,
+              "vocal_prediction_nmae": 0.05335533789741017,
+              "instrumental_prediction_nmae": 0.057013071043893575
+            },
+            "overlap": {
+              "count": 2394332,
+              "vocal_mask_irm_mae": 0.18461097553301933,
+              "instrumental_mask_irm_mae": 0.16334693906560077,
+              "vocal_prediction_nmae": 0.17262282243213706,
+              "instrumental_prediction_nmae": 0.15584722512381935
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.4806458195356775,
+          "instrumental_gain_db": -1.77563056045281,
+          "combined_gain_db": 0.014504322402775962,
+          "mixture_reconstruction_residual_ratio": 0.03421298809769768,
+          "mixture_reconstruction_residual_db": -29.31617987398955,
+          "source_waveform_cosine": 0.23267497639060306
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 55348.170060791075,
+            "vocals_error_energy": 42700.02654603496,
+            "vocal_to_instrumental_projection": 36784.83577295393,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 1.1267512164644893,
+            "vocal_to_instrumental_bleed_coefficient": 0.6646079849171471,
+            "vocal_to_instrumental_bleed_energy_pct": 44.170377361563084
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 30831213.15435937,
+            "vocals_error_energy": 7982290.844280366,
+            "vocal_to_instrumental_projection": 12327862.328106314,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 5.86863066018302,
+            "vocal_to_instrumental_bleed_coefficient": 0.3998500567066794,
+            "vocal_to_instrumental_bleed_energy_pct": 15.988006784833471
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 57431507.51527803,
+            "vocals_error_energy": 10421013.188737592,
+            "vocal_to_instrumental_projection": 14829811.69568932,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 7.412402706575464,
+            "vocal_to_instrumental_bleed_coefficient": 0.258217350323675,
+            "vocal_to_instrumental_bleed_energy_pct": 6.667620000817949
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 1944321.0930674486,
+            "vocals_error_energy": 440667.89316969743,
+            "vocal_to_instrumental_projection": 648413.4681056961,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 6.446565784687383,
+            "vocal_to_instrumental_bleed_coefficient": 0.3334909395457567,
+            "vocal_to_instrumental_bleed_energy_pct": 11.121620675911155
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 553724.769890985,
+            "vocals_error_energy": 61414.89700471237,
+            "vocal_to_instrumental_projection": 127026.01020927995,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 9.5502022348138,
+            "vocal_to_instrumental_bleed_coefficient": 0.22940279560599808,
+            "vocal_to_instrumental_bleed_energy_pct": 5.262564263184733
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 445210.84992236225,
+            "vocals_error_energy": 25712.790855996776,
+            "vocal_to_instrumental_projection": 76211.49330837035,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 12.384165223288921,
+            "vocal_to_instrumental_bleed_coefficient": 0.171180673879939,
+            "vocal_to_instrumental_bleed_energy_pct": 2.9302823109990026
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Bill Chudziak - Children Of No-one.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 16771850,
+          "mask_sum_mean": 0.9999999884471753,
+          "mask_sum_std": 3.311147437928689e-08,
+          "mask_product_mean": 0.1086004679342467,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.16548354620568634,
+          "instrumental_mask_irm_mae": 0.16548354620568634,
+          "vocal_mask_distribution": {
+            "mean": 0.28335001849758074,
+            "std": 0.3018590398229284,
+            "min": 5.266040666889563e-08,
+            "p10": 0.0032335422286952245,
+            "p50": 0.1634637374465556,
+            "p90": 0.7634109760317973,
+            "max": 0.9987792776852175
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7166499735936487,
+            "std": 0.3018590398229284,
+            "min": 0.0012207302329203778,
+            "p10": 0.23658902164717854,
+            "p50": 0.8365362298520388,
+            "p90": 0.9967664589157572,
+            "max": 0.999999967846468
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1795574,
+              "vocal_mask_irm_mae": 0.2461526603056551,
+              "instrumental_mask_irm_mae": 0.2461526603056551,
+              "vocal_prediction_nmae": 0.13306132671354307,
+              "instrumental_prediction_nmae": 0.13306132671740628
+            },
+            "instrumental_dominant": {
+              "count": 8753526,
+              "vocal_mask_irm_mae": 0.10424613440543029,
+              "instrumental_mask_irm_mae": 0.1042461378793235,
+              "vocal_prediction_nmae": 0.05715421321578472,
+              "instrumental_prediction_nmae": 0.057154212320400376
+            },
+            "overlap": {
+              "count": 6222750,
+              "vocal_mask_irm_mae": 0.22834898346705626,
+              "instrumental_mask_irm_mae": 0.22834898905804424,
+              "vocal_prediction_nmae": 0.21226503030720617,
+              "instrumental_prediction_nmae": 0.2122650262227597
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.952009779689727,
+          "instrumental_gain_db": -1.554076863496414,
+          "combined_gain_db": -1.2563539424648933e-06,
+          "mixture_reconstruction_residual_ratio": 4.337043567193537e-07,
+          "mixture_reconstruction_residual_db": -127.25612430363896,
+          "source_waveform_cosine": 0.131892893019944
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 8725.485812586732,
+            "vocals_error_energy": 12320.007269171998,
+            "vocal_to_instrumental_projection": 8219.805867510382,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -1.4982134737211141,
+            "vocal_to_instrumental_bleed_coefficient": 0.9420456401009908,
+            "vocal_to_instrumental_bleed_energy_pct": 88.74499880332854
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 1831814.8032544525,
+            "vocals_error_energy": 1794348.822124429,
+            "vocal_to_instrumental_projection": 1251231.0206934782,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 0.08974690379903016,
+            "vocal_to_instrumental_bleed_coefficient": 0.6830554150291321,
+            "vocal_to_instrumental_bleed_energy_pct": 46.656470000061994
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 46850914.312368326,
+            "vocals_error_energy": 10513563.790069006,
+            "vocal_to_instrumental_projection": 8552160.432985209,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 6.489681166302811,
+            "vocal_to_instrumental_bleed_coefficient": 0.18253988334070775,
+            "vocal_to_instrumental_bleed_energy_pct": 3.33208090100392
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 50311955.86070238,
+            "vocals_error_energy": 5972728.371402926,
+            "vocal_to_instrumental_projection": 6728882.950535537,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 9.254984364192975,
+            "vocal_to_instrumental_bleed_coefficient": 0.13374321938836264,
+            "vocal_to_instrumental_bleed_energy_pct": 1.7887248732363703
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 2465582.7761863694,
+            "vocals_error_energy": 792903.5130069741,
+            "vocal_to_instrumental_projection": 745377.8058402799,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 4.926992455117761,
+            "vocal_to_instrumental_bleed_coefficient": 0.3023130324560387,
+            "vocal_to_instrumental_bleed_energy_pct": 9.13931695927659
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 548222.6675453335,
+            "vocals_error_energy": 220403.32554112189,
+            "vocal_to_instrumental_projection": 253914.17227598187,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 3.957388454404096,
+            "vocal_to_instrumental_bleed_coefficient": 0.4631588354653089,
+            "vocal_to_instrumental_bleed_energy_pct": 21.45161068695811
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 16771850,
+          "mask_sum_mean": 1.0138164322810752,
+          "mask_sum_std": 0.05094617689455305,
+          "mask_product_mean": 0.17310369935161107,
+          "both_masks_gt_0_5_fraction": 0.01882827510405748,
+          "vocal_mask_irm_mae": 0.17724376004773162,
+          "instrumental_mask_irm_mae": 0.17505786374421656,
+          "vocal_mask_distribution": {
+            "mean": 0.334566732434709,
+            "std": 0.23981268564471828,
+            "min": 0.00035650981541627934,
+            "p10": 0.05203557499596933,
+            "p50": 0.3015458065780324,
+            "p90": 0.6705910250122147,
+            "max": 0.9861040326479179
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6792496792375259,
+            "std": 0.22127258499633037,
+            "min": 0.038101397759720615,
+            "p10": 0.3736106250431327,
+            "p50": 0.7030152150039496,
+            "p90": 0.9512867773865189,
+            "max": 0.9999209403233024
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1795574,
+              "vocal_mask_irm_mae": 0.27126200491162816,
+              "instrumental_mask_irm_mae": 0.3074172781477382,
+              "vocal_prediction_nmae": 0.18334447756396277,
+              "instrumental_prediction_nmae": 0.20977694523518198
+            },
+            "instrumental_dominant": {
+              "count": 8753526,
+              "vocal_mask_irm_mae": 0.16338695215208146,
+              "instrumental_mask_irm_mae": 0.15490052717182473,
+              "vocal_prediction_nmae": 0.11323659476492463,
+              "instrumental_prediction_nmae": 0.1191314921090156
+            },
+            "overlap": {
+              "count": 6222750,
+              "vocal_mask_irm_mae": 0.16960713552718643,
+              "instrumental_mask_irm_mae": 0.16522082185431783,
+              "vocal_prediction_nmae": 0.15574605418504076,
+              "instrumental_prediction_nmae": 0.1479985013941746
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.7244788200996695,
+          "instrumental_gain_db": -2.071234607382392,
+          "combined_gain_db": -0.012513736808040141,
+          "mixture_reconstruction_residual_ratio": 0.03975166652986792,
+          "mixture_reconstruction_residual_db": -28.01289318943124,
+          "source_waveform_cosine": 0.32055315529447476
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 8725.485812586732,
+            "vocals_error_energy": 115291.73256832734,
+            "vocal_to_instrumental_projection": 7411.405518131331,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -11.210085489724795,
+            "vocal_to_instrumental_bleed_coefficient": 0.8493974636277779,
+            "vocal_to_instrumental_bleed_energy_pct": 72.14760512173022
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 1831814.8032544525,
+            "vocals_error_energy": 2626133.714579962,
+            "vocal_to_instrumental_projection": 1151610.6531172125,
+            "frequency_bins": 8,
+            "vocals_sdr_db": -1.564352709285467,
+            "vocal_to_instrumental_bleed_coefficient": 0.6286719875127275,
+            "vocal_to_instrumental_bleed_energy_pct": 39.522846788320294
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 46850914.312368326,
+            "vocals_error_energy": 11758311.057518944,
+            "vocal_to_instrumental_projection": 12713564.739249699,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 6.00373125770912,
+            "vocal_to_instrumental_bleed_coefficient": 0.27136214790782437,
+            "vocal_to_instrumental_bleed_energy_pct": 7.363741531714794
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 50311955.86070238,
+            "vocals_error_energy": 7204681.033919297,
+            "vocal_to_instrumental_projection": 12411130.923578708,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 8.440564422451054,
+            "vocal_to_instrumental_bleed_coefficient": 0.24668353100684728,
+            "vocal_to_instrumental_bleed_energy_pct": 6.085276447000618
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 2465582.7761863694,
+            "vocals_error_energy": 813146.2426536815,
+            "vocal_to_instrumental_projection": 960866.5624110545,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 4.817509279611343,
+            "vocal_to_instrumental_bleed_coefficient": 0.3897117434837338,
+            "vocal_to_instrumental_bleed_energy_pct": 15.187524300913152
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 548222.6675453335,
+            "vocals_error_energy": 204355.28735840134,
+            "vocal_to_instrumental_projection": 273397.78956082603,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 4.285711096419158,
+            "vocal_to_instrumental_bleed_coefficient": 0.49869844088163007,
+            "vocal_to_instrumental_bleed_energy_pct": 24.87001349377687
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Spike Mullings - Mike_s Sulking.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 24550540,
+          "mask_sum_mean": 0.9999999872852808,
+          "mask_sum_std": 3.644101007560146e-08,
+          "mask_product_mean": 0.07880417832643384,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.10098104269199318,
+          "instrumental_mask_irm_mae": 0.10098104269199318,
+          "vocal_mask_distribution": {
+            "mean": 0.28240493802517164,
+            "std": 0.29586336393850904,
+            "min": 2.3874895975700534e-07,
+            "p10": 0.01707963793864824,
+            "p50": 0.15559751844423325,
+            "p90": 0.7679932931751265,
+            "max": 0.9976210665644557
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7175950440287073,
+            "std": 0.2958633705475488,
+            "min": 0.0023789405458747134,
+            "p10": 0.2320067098630404,
+            "p50": 0.8444024919854919,
+            "p90": 0.9829203688669588,
+            "max": 0.9999997755060465
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 3377542,
+              "vocal_mask_irm_mae": 0.0930700125924649,
+              "instrumental_mask_irm_mae": 0.09307001643581814,
+              "vocal_prediction_nmae": 0.1028265181872286,
+              "instrumental_prediction_nmae": 0.1028265181872286
+            },
+            "instrumental_dominant": {
+              "count": 15167786,
+              "vocal_mask_irm_mae": 0.058153989360432125,
+              "instrumental_mask_irm_mae": 0.058153988172449565,
+              "vocal_prediction_nmae": 0.055797767733231175,
+              "instrumental_prediction_nmae": 0.055797767733231175
+            },
+            "overlap": {
+              "count": 6005212,
+              "vocal_mask_irm_mae": 0.213601805907979,
+              "instrumental_mask_irm_mae": 0.21360180056120184,
+              "vocal_prediction_nmae": 0.2204864256443756,
+              "instrumental_prediction_nmae": 0.2204864280960072
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -8.525431153084067,
+          "instrumental_gain_db": -1.2054696253894681,
+          "combined_gain_db": -1.552855525115033e-06,
+          "mixture_reconstruction_residual_ratio": 0.00021576317400550426,
+          "mixture_reconstruction_residual_db": -73.32045355552515,
+          "source_waveform_cosine": 0.15627624181493124
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 9946.380356665002,
+            "vocals_error_energy": 12986.841170500964,
+            "vocal_to_instrumental_projection": 8753.567522455705,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -1.1583846618546096,
+            "vocal_to_instrumental_bleed_coefficient": 0.8800756866883739,
+            "vocal_to_instrumental_bleed_energy_pct": 77.45332143000128
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 15460075.001671597,
+            "vocals_error_energy": 8124838.048522264,
+            "vocal_to_instrumental_projection": 7702000.601327598,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 2.7939688349172114,
+            "vocal_to_instrumental_bleed_coefficient": 0.4981864965399476,
+            "vocal_to_instrumental_bleed_energy_pct": 24.818978533474727
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 65287365.26466176,
+            "vocals_error_energy": 29696976.183370996,
+            "vocal_to_instrumental_projection": 13920947.620142817,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 3.421169119074225,
+            "vocal_to_instrumental_bleed_coefficient": 0.2132257530030522,
+            "vocal_to_instrumental_bleed_energy_pct": 4.546522174371862
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 12118386.126992898,
+            "vocals_error_energy": 2804942.220477432,
+            "vocal_to_instrumental_projection": 2572188.9289365895,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 6.355208666929219,
+            "vocal_to_instrumental_bleed_coefficient": 0.21225507274497632,
+            "vocal_to_instrumental_bleed_energy_pct": 4.505221590597519
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 3043211.6366922017,
+            "vocals_error_energy": 366867.63812312484,
+            "vocal_to_instrumental_projection": 417389.94411087595,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 9.18822752166157,
+            "vocal_to_instrumental_bleed_coefficient": 0.13715442563322844,
+            "vocal_to_instrumental_bleed_energy_pct": 1.881133647078079
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 3177966.051576913,
+            "vocals_error_energy": 374708.91681718826,
+            "vocal_to_instrumental_projection": 292463.5191242588,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 9.284552256017372,
+            "vocal_to_instrumental_bleed_coefficient": 0.092028522135766,
+            "vocal_to_instrumental_bleed_energy_pct": 0.8469248886493173
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 24550540,
+          "mask_sum_mean": 1.0309668659231106,
+          "mask_sum_std": 0.057779955619084146,
+          "mask_product_mean": 0.1597136976536878,
+          "both_masks_gt_0_5_fraction": 0.017438312727843006,
+          "vocal_mask_irm_mae": 0.1367931516919426,
+          "instrumental_mask_irm_mae": 0.14187459368129357,
+          "vocal_mask_distribution": {
+            "mean": 0.33255874636925387,
+            "std": 0.24489406381721562,
+            "min": 0.00024321766341679416,
+            "p10": 0.06521854698653483,
+            "p50": 0.27029875450366087,
+            "p90": 0.7224864803013782,
+            "max": 0.9811429913647859
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6984080967813603,
+            "std": 0.20999836028616026,
+            "min": 0.060244046779492084,
+            "p10": 0.3866573118225699,
+            "p50": 0.7434508842757489,
+            "p90": 0.9375058609734737,
+            "max": 0.9998450395156506
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 3377542,
+              "vocal_mask_irm_mae": 0.11635852713207663,
+              "instrumental_mask_irm_mae": 0.22165229494069572,
+              "vocal_prediction_nmae": 0.12687769120016806,
+              "instrumental_prediction_nmae": 0.1950545565415692
+            },
+            "instrumental_dominant": {
+              "count": 15167786,
+              "vocal_mask_irm_mae": 0.13274694111086716,
+              "instrumental_mask_irm_mae": 0.12380205231727823,
+              "vocal_prediction_nmae": 0.10943064714464892,
+              "instrumental_prediction_nmae": 0.11429536776703697
+            },
+            "overlap": {
+              "count": 6005212,
+              "vocal_mask_irm_mae": 0.15850610723585248,
+              "instrumental_mask_irm_mae": 0.14265191726579504,
+              "vocal_prediction_nmae": 0.1591360939786581,
+              "instrumental_prediction_nmae": 0.14697066885969187
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -9.094441581810628,
+          "instrumental_gain_db": -1.6916007827395245,
+          "combined_gain_db": -0.024597869856919904,
+          "mixture_reconstruction_residual_ratio": 0.03826005230685515,
+          "mixture_reconstruction_residual_db": -28.34508881133754,
+          "source_waveform_cosine": 0.335406859948808
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 9946.380356665002,
+            "vocals_error_energy": 64405.61568951607,
+            "vocal_to_instrumental_projection": 7967.637838885188,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -8.112586733078519,
+            "vocal_to_instrumental_bleed_coefficient": 0.8010590338570883,
+            "vocal_to_instrumental_bleed_energy_pct": 64.16955757240518
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 15460075.001671597,
+            "vocals_error_energy": 9361468.536392212,
+            "vocal_to_instrumental_projection": 7791695.383657023,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 2.1786761449750633,
+            "vocal_to_instrumental_bleed_coefficient": 0.5039882007567594,
+            "vocal_to_instrumental_bleed_energy_pct": 25.400410650203565
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 65287365.26466176,
+            "vocals_error_energy": 28229747.81777954,
+            "vocal_to_instrumental_projection": 19781815.32605228,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 3.641221440593296,
+            "vocal_to_instrumental_bleed_coefficient": 0.3029960735260307,
+            "vocal_to_instrumental_bleed_energy_pct": 9.18066205721918
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 12118386.126992898,
+            "vocals_error_energy": 3129953.3071479797,
+            "vocal_to_instrumental_projection": 3822493.6509492695,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 5.879069275042915,
+            "vocal_to_instrumental_bleed_coefficient": 0.31542926680929234,
+            "vocal_to_instrumental_bleed_energy_pct": 9.949562235984773
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 3043211.6366922017,
+            "vocals_error_energy": 389723.2889471054,
+            "vocal_to_instrumental_projection": 815027.9620544743,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 8.925757969393201,
+            "vocal_to_instrumental_bleed_coefficient": 0.26781836406894244,
+            "vocal_to_instrumental_bleed_energy_pct": 7.17266761325646
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 3177966.051576913,
+            "vocals_error_energy": 422563.38115119934,
+            "vocal_to_instrumental_projection": 726463.2633008454,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 8.762573946779279,
+            "vocal_to_instrumental_bleed_coefficient": 0.22859377712369613,
+            "vocal_to_instrumental_bleed_energy_pct": 5.225511493967806
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Remember December - C U Next Time.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 23529693,
+          "mask_sum_mean": 1.0,
+          "mask_sum_std": 3.676013587149095e-08,
+          "mask_product_mean": 0.07681720582465722,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.12762062388619527,
+          "instrumental_mask_irm_mae": 0.12762062388619527,
+          "vocal_mask_distribution": {
+            "mean": 0.15230493642695203,
+            "std": 0.22264184441062626,
+            "min": 6.872428591210239e-07,
+            "p10": 0.0024445644553487576,
+            "p50": 0.05398128406184742,
+            "p90": 0.46980970343854483,
+            "max": 0.9979461334940409
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.8476950690317562,
+            "std": 0.22264184441062626,
+            "min": 0.002053830770170838,
+            "p10": 0.5301902301376613,
+            "p50": 0.9460187015249897,
+            "p90": 0.9975554443752437,
+            "max": 0.9999993010821825
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1252337,
+              "vocal_mask_irm_mae": 0.2599521379765262,
+              "instrumental_mask_irm_mae": 0.25995214302052083,
+              "vocal_prediction_nmae": 0.2200187579467564,
+              "instrumental_prediction_nmae": 0.2200187579467564
+            },
+            "instrumental_dominant": {
+              "count": 14726472,
+              "vocal_mask_irm_mae": 0.05476777547009992,
+              "instrumental_mask_irm_mae": 0.05476777547009992,
+              "vocal_prediction_nmae": 0.05261294461759021,
+              "instrumental_prediction_nmae": 0.05261294556232658
+            },
+            "overlap": {
+              "count": 7550884,
+              "vocal_mask_irm_mae": 0.2477577976105983,
+              "instrumental_mask_irm_mae": 0.2477577976105983,
+              "vocal_prediction_nmae": 0.2399535368576818,
+              "instrumental_prediction_nmae": 0.2399535368576818
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.546157812421752,
+          "instrumental_gain_db": -1.5399632158160297,
+          "combined_gain_db": -1.2986522327795372e-06,
+          "mixture_reconstruction_residual_ratio": 2.4022203244324056e-07,
+          "mixture_reconstruction_residual_db": -132.38774325842007,
+          "source_waveform_cosine": 0.17447487716573282
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 43936.78901672363,
+            "vocals_error_energy": 43409.551048677415,
+            "vocal_to_instrumental_projection": 43056.77705574036,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.05243020394782506,
+            "vocal_to_instrumental_bleed_coefficient": 0.9799709541667162,
+            "vocal_to_instrumental_bleed_energy_pct": 96.03430710104242
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 1517849.8663330078,
+            "vocals_error_energy": 1270042.8392984197,
+            "vocal_to_instrumental_projection": 1109170.381225586,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 0.7741044650556492,
+            "vocal_to_instrumental_bleed_coefficient": 0.7307510484585964,
+            "vocal_to_instrumental_bleed_energy_pct": 53.39970948233379
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 102366140.0,
+            "vocals_error_energy": 27307589.703231897,
+            "vocal_to_instrumental_projection": 30695559.296875,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 5.738729583639001,
+            "vocal_to_instrumental_bleed_coefficient": 0.29986047434117374,
+            "vocal_to_instrumental_bleed_energy_pct": 8.991630407211373
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 67230155.5625,
+            "vocals_error_energy": 19785692.951118905,
+            "vocal_to_instrumental_projection": 22132465.3359375,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 5.312128510674338,
+            "vocal_to_instrumental_bleed_coefficient": 0.32920443439049046,
+            "vocal_to_instrumental_bleed_energy_pct": 10.837555962236275
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 5008866.76171875,
+            "vocals_error_energy": 3137474.8864010125,
+            "vocal_to_instrumental_projection": 3269114.12109375,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 2.031592211627022,
+            "vocal_to_instrumental_bleed_coefficient": 0.652665418469223,
+            "vocal_to_instrumental_bleed_energy_pct": 42.5972148465606
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 1483967.0118408203,
+            "vocals_error_energy": 398944.25672520604,
+            "vocal_to_instrumental_projection": 419490.1708984375,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 5.70512029538111,
+            "vocal_to_instrumental_bleed_coefficient": 0.2826816011078787,
+            "vocal_to_instrumental_bleed_energy_pct": 7.990888760491385
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 23529693,
+          "mask_sum_mean": 1.004510145425353,
+          "mask_sum_std": 0.04826359244865428,
+          "mask_product_mean": 0.14444151058454627,
+          "both_masks_gt_0_5_fraction": 0.008461691201453353,
+          "vocal_mask_irm_mae": 0.13233463285067912,
+          "instrumental_mask_irm_mae": 0.13506759493234188,
+          "vocal_mask_distribution": {
+            "mean": 0.23228700355999618,
+            "std": 0.1914054121480185,
+            "min": 0.0007379881910247005,
+            "p10": 0.04199000644055852,
+            "p50": 0.1823866782514166,
+            "p90": 0.49313225125829857,
+            "max": 0.9781052791813503
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7722231190924265,
+            "std": 0.1780320738158708,
+            "min": 0.05790092188040837,
+            "p10": 0.5188055645955123,
+            "p50": 0.813380802383968,
+            "p90": 0.9590365283141609,
+            "max": 0.9996049583439323
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1252337,
+              "vocal_mask_irm_mae": 0.26309584304582617,
+              "instrumental_mask_irm_mae": 0.3158453727241119,
+              "vocal_prediction_nmae": 0.2430732496966237,
+              "instrumental_prediction_nmae": 0.2665476205736652
+            },
+            "instrumental_dominant": {
+              "count": 14726472,
+              "vocal_mask_irm_mae": 0.10042134200459142,
+              "instrumental_mask_irm_mae": 0.1011713585615672,
+              "vocal_prediction_nmae": 0.09842497151542888,
+              "instrumental_prediction_nmae": 0.10537634821077344
+            },
+            "overlap": {
+              "count": 7550884,
+              "vocal_mask_irm_mae": 0.17288791319770852,
+              "instrumental_mask_irm_mae": 0.17119283750472422,
+              "vocal_prediction_nmae": 0.16747114032456445,
+              "instrumental_prediction_nmae": 0.16420070027332836
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -8.266302214805311,
+          "instrumental_gain_db": -2.121182667522399,
+          "combined_gain_db": -0.046636473251833864,
+          "mixture_reconstruction_residual_ratio": 0.03985816538754211,
+          "mixture_reconstruction_residual_db": -27.9896539021755,
+          "source_waveform_cosine": 0.3747324707081351
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 43936.78901672363,
+            "vocals_error_energy": 189836.18903136253,
+            "vocal_to_instrumental_projection": 40671.200717926025,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -6.355506921330528,
+            "vocal_to_instrumental_bleed_coefficient": 0.9256753082808434,
+            "vocal_to_instrumental_bleed_energy_pct": 85.68747763608346
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 1517849.8663330078,
+            "vocals_error_energy": 1796223.9602470398,
+            "vocal_to_instrumental_projection": 1019900.9747314453,
+            "frequency_bins": 8,
+            "vocals_sdr_db": -0.7313166852728585,
+            "vocal_to_instrumental_bleed_coefficient": 0.6719379810570044,
+            "vocal_to_instrumental_bleed_energy_pct": 45.150065038696326
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 102366140.0,
+            "vocals_error_energy": 27149472.210086823,
+            "vocal_to_instrumental_projection": 37517903.421875,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 5.763949360588264,
+            "vocal_to_instrumental_bleed_coefficient": 0.36650696628665497,
+            "vocal_to_instrumental_bleed_energy_pct": 13.432735633664725
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 67230155.5625,
+            "vocals_error_energy": 20585311.48181036,
+            "vocal_to_instrumental_projection": 26275228.2578125,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 5.140066733528538,
+            "vocal_to_instrumental_bleed_coefficient": 0.3908250403107566,
+            "vocal_to_instrumental_bleed_energy_pct": 15.274421213390452
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 5008866.76171875,
+            "vocals_error_energy": 3172271.5065467954,
+            "vocal_to_instrumental_projection": 3117583.7255859375,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 1.9836912901733665,
+            "vocal_to_instrumental_bleed_coefficient": 0.6224129875868699,
+            "vocal_to_instrumental_bleed_energy_pct": 38.73979271168131
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 1483967.0118408203,
+            "vocals_error_energy": 454912.04120776616,
+            "vocal_to_instrumental_projection": 564022.1069335938,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 5.134968143517914,
+            "vocal_to_instrumental_bleed_coefficient": 0.38007725403136816,
+            "vocal_to_instrumental_bleed_energy_pct": 14.445871903202518
+          }
+        }
+      }
+    },
+    {
+      "track_name": "ANiMAL - Rockshow.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 14698255,
+          "mask_sum_mean": 0.9999999836003329,
+          "mask_sum_std": 3.3647501848321054e-08,
+          "mask_product_mean": 0.10940272048678802,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.1768563249966094,
+          "instrumental_mask_irm_mae": 0.1768563249966094,
+          "vocal_mask_distribution": {
+            "mean": 0.2798846406238991,
+            "std": 0.298415130155119,
+            "min": 2.591978555282398e-09,
+            "p10": 0.0050051644474316285,
+            "p50": 0.15745718773158715,
+            "p90": 0.7908526655557565,
+            "max": 0.9995206502694757
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7201153972915542,
+            "std": 0.298415130155119,
+            "min": 0.00047937508679234093,
+            "p10": 0.2091473043032546,
+            "p50": 0.8425428265922259,
+            "p90": 0.9949948416969269,
+            "max": 1.0
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1167500,
+              "vocal_mask_irm_mae": 0.2240116234672912,
+              "instrumental_mask_irm_mae": 0.2240116234672912,
+              "vocal_prediction_nmae": 0.15712277189919754,
+              "instrumental_prediction_nmae": 0.15712277189919754
+            },
+            "instrumental_dominant": {
+              "count": 9116256,
+              "vocal_mask_irm_mae": 0.1424957771377655,
+              "instrumental_mask_irm_mae": 0.1424957771377655,
+              "vocal_prediction_nmae": 0.14894182038957732,
+              "instrumental_prediction_nmae": 0.14894181691636157
+            },
+            "overlap": {
+              "count": 4414499,
+              "vocal_mask_irm_mae": 0.2353421695336919,
+              "instrumental_mask_irm_mae": 0.2353421695336919,
+              "vocal_prediction_nmae": 0.24420406129068745,
+              "instrumental_prediction_nmae": 0.24420406129068745
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.625929139752251,
+          "instrumental_gain_db": -1.2279775095204701,
+          "combined_gain_db": -1.305087893923169e-06,
+          "mixture_reconstruction_residual_ratio": 1.444072898623048e-05,
+          "mixture_reconstruction_residual_db": -96.80821764958507,
+          "source_waveform_cosine": 0.10191397544778286
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 469834.4072685912,
+            "vocals_error_energy": 454353.2192403376,
+            "vocal_to_instrumental_projection": 459423.24003586173,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.14551208671017252,
+            "vocal_to_instrumental_bleed_coefficient": 0.9778407731071562,
+            "vocal_to_instrumental_bleed_energy_pct": 95.6172577550801
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 290046.553217195,
+            "vocals_error_energy": 355963.6679549217,
+            "vocal_to_instrumental_projection": 209532.9063541293,
+            "frequency_bins": 8,
+            "vocals_sdr_db": -0.8893796434635428,
+            "vocal_to_instrumental_bleed_coefficient": 0.7224112958074879,
+            "vocal_to_instrumental_bleed_energy_pct": 52.18780803102538
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 28295633.617635727,
+            "vocals_error_energy": 9837445.527961731,
+            "vocal_to_instrumental_projection": 4358685.859853148,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 4.588370828445697,
+            "vocal_to_instrumental_bleed_coefficient": 0.15404093503446145,
+            "vocal_to_instrumental_bleed_energy_pct": 2.3728609666291174
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 15918905.211391926,
+            "vocals_error_energy": 7838665.731109023,
+            "vocal_to_instrumental_projection": 2509317.619939089,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 3.0767105179227494,
+            "vocal_to_instrumental_bleed_coefficient": 0.15763129352283378,
+            "vocal_to_instrumental_bleed_energy_pct": 2.484762469768178
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 2818520.5624467432,
+            "vocals_error_energy": 1148196.0088422,
+            "vocal_to_instrumental_projection": 861151.9353544116,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 3.9000517463653264,
+            "vocal_to_instrumental_bleed_coefficient": 0.3055333166016891,
+            "vocal_to_instrumental_bleed_energy_pct": 9.335060755362798
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 1117207.4108768255,
+            "vocals_error_energy": 237077.35392305255,
+            "vocal_to_instrumental_projection": 196385.09640695155,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 6.732437365552557,
+            "vocal_to_instrumental_bleed_coefficient": 0.17578212827358647,
+            "vocal_to_instrumental_bleed_energy_pct": 3.089935662039161
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 14698255,
+          "mask_sum_mean": 1.0256864629909157,
+          "mask_sum_std": 0.05507105414671122,
+          "mask_product_mean": 0.1835372803552855,
+          "both_masks_gt_0_5_fraction": 0.024521959110595588,
+          "vocal_mask_irm_mae": 0.20016650315835055,
+          "instrumental_mask_irm_mae": 0.1935946019858077,
+          "vocal_mask_distribution": {
+            "mean": 0.34305982664731677,
+            "std": 0.23512612876342529,
+            "min": 7.587803459673735e-05,
+            "p10": 0.06542316643358034,
+            "p50": 0.30242829438443636,
+            "p90": 0.7045159162078926,
+            "max": 0.9893190171379329
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6826266637696116,
+            "std": 0.21031568840385612,
+            "min": 0.03203791669479155,
+            "p10": 0.3764628652311199,
+            "p50": 0.7123636701467299,
+            "p90": 0.9404261478434175,
+            "max": 0.9999740988798147
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1167500,
+              "vocal_mask_irm_mae": 0.23041740006836375,
+              "instrumental_mask_irm_mae": 0.2997992185899992,
+              "vocal_prediction_nmae": 0.17456487372803592,
+              "instrumental_prediction_nmae": 0.22911789754889142
+            },
+            "instrumental_dominant": {
+              "count": 9116256,
+              "vocal_mask_irm_mae": 0.2095030185501623,
+              "instrumental_mask_irm_mae": 0.19301656513291668,
+              "vocal_prediction_nmae": 0.20097461645346254,
+              "instrumental_prediction_nmae": 0.19336936546412914
+            },
+            "overlap": {
+              "count": 4414499,
+              "vocal_mask_irm_mae": 0.1728854847283271,
+              "instrumental_mask_irm_mae": 0.1667004340984276,
+              "vocal_prediction_nmae": 0.17844704233217998,
+              "instrumental_prediction_nmae": 0.16895561159288794
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -8.245798141177064,
+          "instrumental_gain_db": -1.639425624685855,
+          "combined_gain_db": 0.03689190477733135,
+          "mixture_reconstruction_residual_ratio": 0.0427437786420339,
+          "mixture_reconstruction_residual_db": -27.382541758157572,
+          "source_waveform_cosine": 0.2702326830324627
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 469834.4072685912,
+            "vocals_error_energy": 485362.92822670937,
+            "vocal_to_instrumental_projection": 426823.35768422484,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -0.14121783883169237,
+            "vocal_to_instrumental_bleed_coefficient": 0.9084548749113256,
+            "vocal_to_instrumental_bleed_energy_pct": 82.52902597501523
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 290046.553217195,
+            "vocals_error_energy": 755649.073061943,
+            "vocal_to_instrumental_projection": 194539.65914821625,
+            "frequency_bins": 8,
+            "vocals_sdr_db": -4.158524450714085,
+            "vocal_to_instrumental_bleed_coefficient": 0.6707187414929889,
+            "vocal_to_instrumental_bleed_energy_pct": 44.98636301899389
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 28295633.617635727,
+            "vocals_error_energy": 9330243.244121552,
+            "vocal_to_instrumental_projection": 7148430.725340366,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 4.818264572679059,
+            "vocal_to_instrumental_bleed_coefficient": 0.2526337039112984,
+            "vocal_to_instrumental_bleed_energy_pct": 6.382378835194159
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 15918905.211391926,
+            "vocals_error_energy": 7257192.208595276,
+            "vocal_to_instrumental_projection": 4388973.656148434,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 3.411445711213927,
+            "vocal_to_instrumental_bleed_coefficient": 0.27570825995041326,
+            "vocal_to_instrumental_bleed_energy_pct": 7.6015044604884645
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 2818520.5624467432,
+            "vocals_error_energy": 1190199.1639748812,
+            "vocal_to_instrumental_projection": 1083430.9323827028,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 3.7440156668259355,
+            "vocal_to_instrumental_bleed_coefficient": 0.3843970297105734,
+            "vocal_to_instrumental_bleed_energy_pct": 14.776107645031145
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 1117207.4108768255,
+            "vocals_error_energy": 242686.30215331912,
+            "vocal_to_instrumental_projection": 333032.2330256179,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 6.630885435723618,
+            "vocal_to_instrumental_bleed_coefficient": 0.2980934692907577,
+            "vocal_to_instrumental_bleed_energy_pct": 8.88597164337999
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Music Delta - Beatles.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 2739779,
+          "mask_sum_mean": 1.0,
+          "mask_sum_std": 3.2069181088445475e-08,
+          "mask_product_mean": 0.11402411758899689,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.2116372436285019,
+          "instrumental_mask_irm_mae": 0.2116372436285019,
+          "vocal_mask_distribution": {
+            "mean": 0.3439137935638428,
+            "std": 0.33408525586128235,
+            "min": 7.303518345658233e-10,
+            "p10": 0.01591276004910469,
+            "p50": 0.20278719067573547,
+            "p90": 0.9083945155143738,
+            "max": 0.9999141693115234
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.656086266040802,
+            "std": 0.33408528566360474,
+            "min": 8.585799514548853e-05,
+            "p10": 0.09160545468330383,
+            "p50": 0.7972127795219421,
+            "p90": 0.9840872287750244,
+            "max": 1.0
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 227692,
+              "vocal_mask_irm_mae": 0.1578420251607895,
+              "instrumental_mask_irm_mae": 0.1578420251607895,
+              "vocal_prediction_nmae": 0.10056317062750188,
+              "instrumental_prediction_nmae": 0.10056317062750188
+            },
+            "instrumental_dominant": {
+              "count": 1709420,
+              "vocal_mask_irm_mae": 0.2103210985660553,
+              "instrumental_mask_irm_mae": 0.2103210985660553,
+              "vocal_prediction_nmae": 0.08844206734683868,
+              "instrumental_prediction_nmae": 0.08844206734683868
+            },
+            "overlap": {
+              "count": 802667,
+              "vocal_mask_irm_mae": 0.2297002375125885,
+              "instrumental_mask_irm_mae": 0.2297002375125885,
+              "vocal_prediction_nmae": 0.21958932796319114,
+              "instrumental_prediction_nmae": 0.21958932796319114
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.004197609899271,
+          "instrumental_gain_db": -1.4153320459401257,
+          "combined_gain_db": -2.7560008502662816e-06,
+          "mixture_reconstruction_residual_ratio": 0.0004538938015175107,
+          "mixture_reconstruction_residual_db": -66.8609149609228,
+          "source_waveform_cosine": 0.10384332121487708
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 2014.534352498129,
+            "vocals_error_energy": 1980.1769415340386,
+            "vocal_to_instrumental_projection": 1892.0707991281524,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.07470678520843185,
+            "vocal_to_instrumental_bleed_coefficient": 0.9392099949955605,
+            "vocal_to_instrumental_bleed_energy_pct": 88.21154146995607
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4226270.212973717,
+            "vocals_error_energy": 1344080.7776003825,
+            "vocal_to_instrumental_projection": 1494838.0446571428,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 4.975318908121454,
+            "vocal_to_instrumental_bleed_coefficient": 0.35370148365533277,
+            "vocal_to_instrumental_bleed_energy_pct": 12.510473953998364
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 21310475.288553745,
+            "vocals_error_energy": 3020375.5773680806,
+            "vocal_to_instrumental_projection": 3078900.4196355343,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 8.485321859899262,
+            "vocal_to_instrumental_bleed_coefficient": 0.1444782614158432,
+            "vocal_to_instrumental_bleed_energy_pct": 2.087396802174472
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 8592045.773422875,
+            "vocals_error_energy": 1074062.0784956887,
+            "vocal_to_instrumental_projection": 888409.2539914511,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 9.030671986469905,
+            "vocal_to_instrumental_bleed_coefficient": 0.1033990364366424,
+            "vocal_to_instrumental_bleed_energy_pct": 1.0691360736026103
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 396978.33286943025,
+            "vocals_error_energy": 180890.3828033656,
+            "vocal_to_instrumental_projection": 47069.18039218179,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 3.4135132573431486,
+            "vocal_to_instrumental_bleed_coefficient": 0.11856863837367988,
+            "vocal_to_instrumental_bleed_energy_pct": 1.4058522005788474
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 37788.644887996255,
+            "vocals_error_energy": 305882.1026051503,
+            "vocal_to_instrumental_projection": 7336.96156211698,
+            "frequency_bins": 653,
+            "vocals_sdr_db": -9.081927485596328,
+            "vocal_to_instrumental_bleed_coefficient": 0.194157837198539,
+            "vocal_to_instrumental_bleed_energy_pct": 3.769726574561437
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 2739779,
+          "mask_sum_mean": 1.0377023220062256,
+          "mask_sum_std": 0.07624267786741257,
+          "mask_product_mean": 0.2037794440984726,
+          "both_masks_gt_0_5_fraction": 0.044134948402643204,
+          "vocal_mask_irm_mae": 0.2325332760810852,
+          "instrumental_mask_irm_mae": 0.21957923471927643,
+          "vocal_mask_distribution": {
+            "mean": 0.40507209300994873,
+            "std": 0.25982606410980225,
+            "min": 3.2209314667852595e-05,
+            "p10": 0.10477737337350845,
+            "p50": 0.34407079219818115,
+            "p90": 0.8233553171157837,
+            "max": 0.9957647323608398
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.6326301693916321,
+            "std": 0.2080051153898239,
+            "min": 0.019788572564721107,
+            "p10": 0.32060718536376953,
+            "p50": 0.6684664487838745,
+            "p90": 0.8847095370292664,
+            "max": 0.9999889135360718
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 227692,
+              "vocal_mask_irm_mae": 0.16587212681770325,
+              "instrumental_mask_irm_mae": 0.2679250240325928,
+              "vocal_prediction_nmae": 0.11090292997407601,
+              "instrumental_prediction_nmae": 0.16856733197219434
+            },
+            "instrumental_dominant": {
+              "count": 1709420,
+              "vocal_mask_irm_mae": 0.26977860927581787,
+              "instrumental_mask_irm_mae": 0.24442973732948303,
+              "vocal_prediction_nmae": 0.13631185441043653,
+              "instrumental_prediction_nmae": 0.14364687405070667
+            },
+            "overlap": {
+              "count": 802667,
+              "vocal_mask_irm_mae": 0.1721225529909134,
+              "instrumental_mask_irm_mae": 0.15294155478477478,
+              "vocal_prediction_nmae": 0.15322138479802655,
+              "instrumental_prediction_nmae": 0.13923064226208878
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.669414398915968,
+          "instrumental_gain_db": -1.8474764131238866,
+          "combined_gain_db": 0.009361559788630928,
+          "mixture_reconstruction_residual_ratio": 0.043623807494818374,
+          "mixture_reconstruction_residual_db": -27.20552863584089,
+          "source_waveform_cosine": 0.26565259652160067
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 2014.534352498129,
+            "vocals_error_energy": 12933.581628248328,
+            "vocal_to_instrumental_projection": 2031.9108727170387,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -8.075441308872513,
+            "vocal_to_instrumental_bleed_coefficient": 1.0086255765246008,
+            "vocal_to_instrumental_bleed_energy_pct": 101.73255536195833
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4226270.212973717,
+            "vocals_error_energy": 1518176.7120009763,
+            "vocal_to_instrumental_projection": 1812258.224045422,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 4.446349355766984,
+            "vocal_to_instrumental_bleed_coefficient": 0.4288079400323693,
+            "vocal_to_instrumental_bleed_energy_pct": 18.3876249434804
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 21310475.288553745,
+            "vocals_error_energy": 3408639.521291077,
+            "vocal_to_instrumental_projection": 5525977.485443383,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 7.960120608183549,
+            "vocal_to_instrumental_bleed_coefficient": 0.25930803563126015,
+            "vocal_to_instrumental_bleed_energy_pct": 6.724065734294288
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 8592045.773422875,
+            "vocals_error_energy": 1253708.2127078176,
+            "vocal_to_instrumental_projection": 1963054.12641678,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 8.359001112102433,
+            "vocal_to_instrumental_bleed_coefficient": 0.22847342509381724,
+            "vocal_to_instrumental_bleed_energy_pct": 5.2200105974100115
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 396978.33286943025,
+            "vocals_error_energy": 183231.51408427954,
+            "vocal_to_instrumental_projection": 108122.15115852984,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 3.3576663326715623,
+            "vocal_to_instrumental_bleed_coefficient": 0.2723628525945072,
+            "vocal_to_instrumental_bleed_energy_pct": 7.418152347341726
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 37788.644887996255,
+            "vocals_error_energy": 284290.25509594125,
+            "vocal_to_instrumental_projection": 12586.991890524107,
+            "frequency_bins": 653,
+            "vocals_sdr_db": -8.7640065492778,
+            "vocal_to_instrumental_bleed_coefficient": 0.3330892633972812,
+            "vocal_to_instrumental_bleed_energy_pct": 11.094845739054335
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Music Delta - Britpop.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 3411189,
+          "mask_sum_mean": 1.0,
+          "mask_sum_std": 3.378655932806396e-08,
+          "mask_product_mean": 0.10099785774946213,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.15650945901870728,
+          "instrumental_mask_irm_mae": 0.15650945901870728,
+          "vocal_mask_distribution": {
+            "mean": 0.2111511081457138,
+            "std": 0.25606340169906616,
+            "min": 2.047527374315905e-07,
+            "p10": 0.006481934804469347,
+            "p50": 0.098463274538517,
+            "p90": 0.649645984172821,
+            "max": 0.9987413287162781
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7888488173484802,
+            "std": 0.25606340169906616,
+            "min": 0.0012586687225848436,
+            "p10": 0.3503538966178894,
+            "p50": 0.9015367031097412,
+            "p90": 0.993518054485321,
+            "max": 0.9999997615814209
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 281816,
+              "vocal_mask_irm_mae": 0.31966209411621094,
+              "instrumental_mask_irm_mae": 0.31966209411621094,
+              "vocal_prediction_nmae": 0.14534177846024962,
+              "instrumental_prediction_nmae": 0.14534177846024962
+            },
+            "instrumental_dominant": {
+              "count": 1913261,
+              "vocal_mask_irm_mae": 0.0827060267329216,
+              "instrumental_mask_irm_mae": 0.0827060267329216,
+              "vocal_prediction_nmae": 0.06431646228358183,
+              "instrumental_prediction_nmae": 0.06431646228358183
+            },
+            "overlap": {
+              "count": 1216112,
+              "vocal_mask_irm_mae": 0.23481328785419464,
+              "instrumental_mask_irm_mae": 0.23481328785419464,
+              "vocal_prediction_nmae": 0.20709391720107767,
+              "instrumental_prediction_nmae": 0.20709391720107767
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.080870327428922,
+          "instrumental_gain_db": -2.2134464450370404,
+          "combined_gain_db": -1.552918070441368e-06,
+          "mixture_reconstruction_residual_ratio": 0.0001833066566394551,
+          "mixture_reconstruction_residual_db": -74.73643527366438,
+          "source_waveform_cosine": 0.1984550472704791
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 3850.6091871261597,
+            "vocals_error_energy": 3795.6102867126465,
+            "vocal_to_instrumental_projection": 3495.1377894878387,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.0624782769905199,
+            "vocal_to_instrumental_bleed_coefficient": 0.9076843739876855,
+            "vocal_to_instrumental_bleed_energy_pct": 82.38909227814166
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4644012.92578125,
+            "vocals_error_energy": 2660102.72265625,
+            "vocal_to_instrumental_projection": 2167827.71484375,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 2.419950121576658,
+            "vocal_to_instrumental_bleed_coefficient": 0.46680053425541707,
+            "vocal_to_instrumental_bleed_energy_pct": 21.79027387811428
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 32472803.515625,
+            "vocals_error_energy": 5459734.51171875,
+            "vocal_to_instrumental_projection": 5804189.2109375,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 7.743482597818288,
+            "vocal_to_instrumental_bleed_coefficient": 0.17874000956353175,
+            "vocal_to_instrumental_bleed_energy_pct": 3.1947991018771424
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 12445425.5703125,
+            "vocals_error_energy": 2114231.154296875,
+            "vocal_to_instrumental_projection": 2376283.6474609375,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 7.698572837697028,
+            "vocal_to_instrumental_bleed_coefficient": 0.19093631101931616,
+            "vocal_to_instrumental_bleed_energy_pct": 3.6456674865665035
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 472618.6843261719,
+            "vocals_error_energy": 101781.74304199219,
+            "vocal_to_instrumental_projection": 105478.83218383789,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 6.668410028471162,
+            "vocal_to_instrumental_bleed_coefficient": 0.22317956458751215,
+            "vocal_to_instrumental_bleed_energy_pct": 4.980911804947151
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 139336.45388031006,
+            "vocals_error_energy": 69201.90334320068,
+            "vocal_to_instrumental_projection": 69200.53521347046,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 3.039467139783636,
+            "vocal_to_instrumental_bleed_coefficient": 0.4966434359877831,
+            "vocal_to_instrumental_bleed_energy_pct": 24.665470250975122
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 3411189,
+          "mask_sum_mean": 1.0144635438919067,
+          "mask_sum_std": 0.05771302431821823,
+          "mask_product_mean": 0.1772535741329193,
+          "both_masks_gt_0_5_fraction": 0.027941282838582993,
+          "vocal_mask_irm_mae": 0.16219384968280792,
+          "instrumental_mask_irm_mae": 0.166856050491333,
+          "vocal_mask_distribution": {
+            "mean": 0.2962777018547058,
+            "std": 0.20406275987625122,
+            "min": 0.00022941394126974046,
+            "p10": 0.07584848254919052,
+            "p50": 0.24942974746227264,
+            "p90": 0.6051170229911804,
+            "max": 0.9738749265670776
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7181858420372009,
+            "std": 0.18096114695072174,
+            "min": 0.04012267291545868,
+            "p10": 0.4501921832561493,
+            "p50": 0.7494398355484009,
+            "p90": 0.9284305572509766,
+            "max": 0.9993571639060974
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 281816,
+              "vocal_mask_irm_mae": 0.30725088715553284,
+              "instrumental_mask_irm_mae": 0.3775363266468048,
+              "vocal_prediction_nmae": 0.17952445373138523,
+              "instrumental_prediction_nmae": 0.2161736953687483
+            },
+            "instrumental_dominant": {
+              "count": 1913261,
+              "vocal_mask_irm_mae": 0.13991083204746246,
+              "instrumental_mask_irm_mae": 0.13742639124393463,
+              "vocal_prediction_nmae": 0.1192275976882896,
+              "instrumental_prediction_nmae": 0.14095817520151904
+            },
+            "overlap": {
+              "count": 1216112,
+              "vocal_mask_irm_mae": 0.16363602876663208,
+              "instrumental_mask_irm_mae": 0.16433455049991608,
+              "vocal_prediction_nmae": 0.1441891909839487,
+              "instrumental_prediction_nmae": 0.13950751337608622
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.852226270121741,
+          "instrumental_gain_db": -2.967771559937007,
+          "combined_gain_db": -0.10601234470335757,
+          "mixture_reconstruction_residual_ratio": 0.049431073913898754,
+          "mixture_reconstruction_residual_db": -26.119999083596962,
+          "source_waveform_cosine": 0.40968438832001575
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 3850.6091871261597,
+            "vocals_error_energy": 15036.251708984375,
+            "vocal_to_instrumental_projection": 3034.618555545807,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -5.916101445821013,
+            "vocal_to_instrumental_bleed_coefficient": 0.7880879123468372,
+            "vocal_to_instrumental_bleed_energy_pct": 62.10825575871961
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 4644012.92578125,
+            "vocals_error_energy": 2851961.671875,
+            "vocal_to_instrumental_projection": 2258031.75390625,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 2.1174973520711253,
+            "vocal_to_instrumental_bleed_coefficient": 0.4862242612139989,
+            "vocal_to_instrumental_bleed_energy_pct": 23.641403219309908
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 32472803.515625,
+            "vocals_error_energy": 6574206.4453125,
+            "vocal_to_instrumental_projection": 9300215.4609375,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 6.936764469269474,
+            "vocal_to_instrumental_bleed_coefficient": 0.2864001396264569,
+            "vocal_to_instrumental_bleed_energy_pct": 8.2025039978054
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 12445425.5703125,
+            "vocals_error_energy": 2496748.705078125,
+            "vocal_to_instrumental_projection": 3766932.908203125,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 6.976349185583979,
+            "vocal_to_instrumental_bleed_coefficient": 0.3026761027110894,
+            "vocal_to_instrumental_bleed_energy_pct": 9.161282315237393
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 472618.6843261719,
+            "vocals_error_energy": 109476.02661132812,
+            "vocal_to_instrumental_projection": 165385.25534057617,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 6.351918603882412,
+            "vocal_to_instrumental_bleed_coefficient": 0.34993380673548996,
+            "vocal_to_instrumental_bleed_energy_pct": 12.245366909639124
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 139336.45388031006,
+            "vocals_error_energy": 62913.11279296875,
+            "vocal_to_instrumental_projection": 75814.29434204102,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 3.453235799360673,
+            "vocal_to_instrumental_bleed_coefficient": 0.5441095437032254,
+            "vocal_to_instrumental_bleed_energy_pct": 29.605519554893217
+          }
+        }
+      }
+    },
+    {
+      "track_name": "Port St Willow - Stay Even.stem",
+      "softmax": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 19480526,
+          "mask_sum_mean": 0.9999999917576468,
+          "mask_sum_std": 3.6040764615375156e-08,
+          "mask_product_mean": 0.06859618497125022,
+          "both_masks_gt_0_5_fraction": 0.0,
+          "vocal_mask_irm_mae": 0.10910077887163322,
+          "instrumental_mask_irm_mae": 0.10910077752198552,
+          "vocal_mask_distribution": {
+            "mean": 0.20435548283116559,
+            "std": 0.2787272447094483,
+            "min": 7.178876214789945e-08,
+            "p10": 0.0011259316446891629,
+            "p50": 0.07448817314618346,
+            "p90": 0.6441347082003026,
+            "max": 0.9974475320639273
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.7956445289204418,
+            "std": 0.2787272447094483,
+            "min": 0.002552465840585176,
+            "p10": 0.35586516889126624,
+            "p50": 0.9255118368061899,
+            "p90": 0.9988740491562695,
+            "max": 0.9999999290581358
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1403492,
+              "vocal_mask_irm_mae": 0.12178012845902912,
+              "instrumental_mask_irm_mae": 0.12178012845902912,
+              "vocal_prediction_nmae": 0.1454658108482911,
+              "instrumental_prediction_nmae": 0.1454658108482911
+            },
+            "instrumental_dominant": {
+              "count": 13421631,
+              "vocal_mask_irm_mae": 0.06325064569602215,
+              "instrumental_mask_irm_mae": 0.06325064538274708,
+              "vocal_prediction_nmae": 0.06361793475267032,
+              "instrumental_prediction_nmae": 0.06361793373469866
+            },
+            "overlap": {
+              "count": 4655403,
+              "vocal_mask_irm_mae": 0.23746522298059083,
+              "instrumental_mask_irm_mae": 0.23746522298059083,
+              "vocal_prediction_nmae": 0.27749972718702337,
+              "instrumental_prediction_nmae": 0.27749972718702337
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -6.636457261176586,
+          "instrumental_gain_db": -1.7863804132416479,
+          "combined_gain_db": -1.315694262351893e-06,
+          "mixture_reconstruction_residual_ratio": 9.386094739977496e-05,
+          "mixture_reconstruction_residual_db": -80.55030132967741,
+          "source_waveform_cosine": 0.1586056981389095
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 17088.184146165848,
+            "vocals_error_energy": 16476.713223576546,
+            "vocal_to_instrumental_projection": 14816.453100442886,
+            "frequency_bins": 3,
+            "vocals_sdr_db": 0.1582533253648823,
+            "vocal_to_instrumental_bleed_coefficient": 0.8670583704920642,
+            "vocal_to_instrumental_bleed_energy_pct": 75.17902178403537
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 7689015.448522091,
+            "vocals_error_energy": 3049171.117649555,
+            "vocal_to_instrumental_projection": 1140917.8652040958,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 4.016889360808069,
+            "vocal_to_instrumental_bleed_coefficient": 0.14838282909463943,
+            "vocal_to_instrumental_bleed_energy_pct": 2.2017463970128976
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 58711061.75459385,
+            "vocals_error_energy": 31584070.029841006,
+            "vocal_to_instrumental_projection": 14521715.392369926,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 2.692518404748982,
+            "vocal_to_instrumental_bleed_coefficient": 0.24734206737853234,
+            "vocal_to_instrumental_bleed_energy_pct": 6.117809829508643
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 8260417.093797684,
+            "vocals_error_energy": 4039093.097358763,
+            "vocal_to_instrumental_projection": 2213963.340218723,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 3.107181133632742,
+            "vocal_to_instrumental_bleed_coefficient": 0.26802076881578685,
+            "vocal_to_instrumental_bleed_energy_pct": 7.183513251660546
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 1326165.4669946432,
+            "vocals_error_energy": 125423.80492985249,
+            "vocal_to_instrumental_projection": 89589.27303647995,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 10.242177431569662,
+            "vocal_to_instrumental_bleed_coefficient": 0.06755512435375595,
+            "vocal_to_instrumental_bleed_energy_pct": 0.456369482645143
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 319948.3121843338,
+            "vocals_error_energy": 22415.54687643051,
+            "vocal_to_instrumental_projection": 23013.95100939274,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 11.545304845903805,
+            "vocal_to_instrumental_bleed_coefficient": 0.07193021539095842,
+            "vocal_to_instrumental_bleed_energy_pct": 0.5173955886189672
+          }
+        }
+      },
+      "sigmoid": {
+        "mask": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "active_bins": 19480526,
+          "mask_sum_mean": 1.0227994276173953,
+          "mask_sum_std": 0.05398570985452101,
+          "mask_product_mean": 0.13828953116639586,
+          "both_masks_gt_0_5_fraction": 0.017976670794834167,
+          "vocal_mask_irm_mae": 0.12547199525384997,
+          "instrumental_mask_irm_mae": 0.12322357049138614,
+          "vocal_mask_distribution": {
+            "mean": 0.2631711942465271,
+            "std": 0.24314777577771948,
+            "min": 0.00011701677666899181,
+            "p10": 0.024719370780712385,
+            "p50": 0.18365396334323872,
+            "p90": 0.6341027476490168,
+            "max": 0.9824843539359355
+          },
+          "instrumental_mask_distribution": {
+            "mean": 0.759628235427306,
+            "std": 0.21291200509718214,
+            "min": 0.06731902863016487,
+            "p10": 0.4413363013093394,
+            "p50": 0.825861852466432,
+            "p90": 0.9772195545808688,
+            "max": 0.9998928998964941
+          },
+          "regions": {
+            "vocal_dominant": {
+              "count": 1403492,
+              "vocal_mask_irm_mae": 0.11801007194207057,
+              "instrumental_mask_irm_mae": 0.19796811386430943,
+              "vocal_prediction_nmae": 0.13370557803348593,
+              "instrumental_prediction_nmae": 0.17007876056952595
+            },
+            "instrumental_dominant": {
+              "count": 13421631,
+              "vocal_mask_irm_mae": 0.10711558618252853,
+              "instrumental_mask_irm_mae": 0.10089428377922174,
+              "vocal_prediction_nmae": 0.10837211748051644,
+              "instrumental_prediction_nmae": 0.11116354595864716
+            },
+            "overlap": {
+              "count": 4655403,
+              "vocal_mask_irm_mae": 0.18064351831704922,
+              "instrumental_mask_irm_mae": 0.165065702489303,
+              "vocal_prediction_nmae": 0.207824349954986,
+              "instrumental_prediction_nmae": 0.1924307684151999
+            }
+          }
+        },
+        "waveform": {
+          "finite": true,
+          "nonfinite_values": 0,
+          "vocals_gain_db": -7.306367128772204,
+          "instrumental_gain_db": -2.3120825823176636,
+          "combined_gain_db": 0.017335436252032165,
+          "mixture_reconstruction_residual_ratio": 0.04161202043379405,
+          "mixture_reconstruction_residual_db": -27.61562393843317,
+          "source_waveform_cosine": 0.34932819792347475
+        },
+        "bands": {
+          "sub_bass_20_80_hz": {
+            "vocals_reference_energy": 17088.184146165848,
+            "vocals_error_energy": 35317.38156914711,
+            "vocal_to_instrumental_projection": 13858.471935153008,
+            "frequency_bins": 3,
+            "vocals_sdr_db": -3.152925820739621,
+            "vocal_to_instrumental_bleed_coefficient": 0.8109973427611087,
+            "vocal_to_instrumental_bleed_energy_pct": 65.77166899655792
+          },
+          "bass_80_250_hz": {
+            "vocals_reference_energy": 7689015.448522091,
+            "vocals_error_energy": 3160843.6868600845,
+            "vocal_to_instrumental_projection": 2007743.3708149195,
+            "frequency_bins": 8,
+            "vocals_sdr_db": 3.8606771426101267,
+            "vocal_to_instrumental_bleed_coefficient": 0.26111839470953707,
+            "vocal_to_instrumental_bleed_energy_pct": 6.81828160556856
+          },
+          "low_mid_250_1000_hz": {
+            "vocals_reference_energy": 58711061.75459385,
+            "vocals_error_energy": 30349369.65013504,
+            "vocal_to_instrumental_projection": 19744712.572712123,
+            "frequency_bins": 35,
+            "vocals_sdr_db": 2.8657025910361296,
+            "vocal_to_instrumental_bleed_coefficient": 0.33630310852225725,
+            "vocal_to_instrumental_bleed_energy_pct": 11.309978080173314
+          },
+          "vocal_mid_1000_4000_hz": {
+            "vocals_reference_energy": 8260417.093797684,
+            "vocals_error_energy": 4160774.809732318,
+            "vocal_to_instrumental_projection": 2821119.3177645206,
+            "frequency_bins": 139,
+            "vocals_sdr_db": 2.978277652764664,
+            "vocal_to_instrumental_bleed_coefficient": 0.341522623583106,
+            "vocal_to_instrumental_bleed_energy_pct": 11.66377024190879
+          },
+          "presence_4000_8000_hz": {
+            "vocals_reference_energy": 1326165.4669946432,
+            "vocals_error_energy": 141881.59195315838,
+            "vocal_to_instrumental_projection": 265507.0566883087,
+            "frequency_bins": 186,
+            "vocals_sdr_db": 9.706716620684157,
+            "vocal_to_instrumental_bleed_coefficient": 0.20020658303673142,
+            "vocal_to_instrumental_bleed_energy_pct": 4.0082675891243635
+          },
+          "air_8000_22050_hz": {
+            "vocals_reference_energy": 319948.3121843338,
+            "vocals_error_energy": 25077.424152851105,
+            "vocal_to_instrumental_projection": 67046.34784007072,
+            "frequency_bins": 653,
+            "vocals_sdr_db": 11.05796897934217,
+            "vocal_to_instrumental_bleed_coefficient": 0.2095536850384849,
+            "vocal_to_instrumental_bleed_energy_pct": 4.391274691320853
+          }
+        }
+      }
+    }
+  ]
+}

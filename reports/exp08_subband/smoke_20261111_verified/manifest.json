@@ -1,0 +1,1096 @@
+{
+  "train": [
+    "Johnny Lokke - Whisper To A Scream.stem",
+    "Leaf - Summerghost.stem",
+    "Traffic Experiment - Sirens.stem",
+    "Skelpolu - Together Alone.stem",
+    "Hop Along - Sister Cities.stem",
+    "Fergessen - The Wind.stem",
+    "Clara Berry And Wooldog - Waltz For My Victims.stem",
+    "Giselle - Moss.stem",
+    "Wall Of Death - Femme.stem",
+    "Steven Clark - Bounty.stem",
+    "Leaf - Wicked.stem",
+    "Swinging Steaks - Lost My Way.stem",
+    "Drumtracks - Ghost Bitch.stem",
+    "The So So Glos - Emergency.stem",
+    "Grants - PunchDrunk.stem",
+    "ANiMAL - Clinic A.stem",
+    "Leaf - Come Around.stem",
+    "Music Delta - Disco.stem",
+    "Music Delta - Punk.stem",
+    "Secret Mountains - High Horse.stem",
+    "Johnny Lokke - Promises & Lies.stem",
+    "Young Griffo - Facade.stem",
+    "Meaxic - Take A Step.stem",
+    "The Long Wait - Back Home To Blue.stem",
+    "Auctioneer - Our Future Faces.stem",
+    "Hollow Ground - Left Blind.stem",
+    "Creepoid - OldTree.stem",
+    "James May - All Souls Moon.stem",
+    "James May - Dont Let Go.stem",
+    "Chris Durban - Celebrate.stem",
+    "Music Delta - Rockabilly.stem",
+    "Music Delta - Grunge.stem",
+    "Music Delta - Gospel.stem",
+    "Angela Thomas Wade - Milk Cow Blues.stem",
+    "Helado Negro - Mitad Del Mundo.stem",
+    "Young Griffo - Pennies.stem",
+    "Jokers, Jacks & Kings - Sea Of Leaves.stem",
+    "Actions - One Minute Smile.stem",
+    "Matthew Entwistle - Dont You Ever.stem",
+    "Black Bloc - If You Want Success.stem",
+    "Invisible Familiars - Disturbing Wildlife.stem",
+    "Music Delta - Country2.stem",
+    "North To Alaska - All The Same.stem",
+    "Cnoc An Tursa - Bannockburn.stem",
+    "Music Delta - Hendrix.stem",
+    "Dark Ride - Burning Bridges.stem",
+    "Alexander Ross - Goodbye Bolero.stem",
+    "Alexander Ross - Velvet Curtain.stem",
+    "Night Panther - Fire.stem",
+    "Sweet Lights - You Let Me Down.stem",
+    "Clara Berry And Wooldog - Air Traffic.stem",
+    "St Vitus - Word Gets Around.stem",
+    "Jay Menon - Through My Eyes.stem",
+    "Titanium - Haunted Age.stem",
+    "Clara Berry And Wooldog - Stella.stem",
+    "A Classic Education - NightOwl.stem",
+    "Voelund - Comfort Lives In Belief.stem",
+    "Music Delta - Country1.stem",
+    "Triviul - Angelsaint.stem",
+    "Meaxic - You Listen.stem",
+    "Tim Taler - Stalker.stem",
+    "Dreamers Of The Ghetto - Heavy Love.stem",
+    "Phre The Eon - Everybody_s Falling Apart.stem",
+    "The Districts - Vermont.stem",
+    "Snowmine - Curfews.stem",
+    "Music Delta - Reggae.stem",
+    "Fergessen - Nos Palpitants.stem",
+    "Faces On Film - Waiting For Ga.stem",
+    "The Wrong_Uns - Rothko.stem",
+    "Young Griffo - Blood To Bone.stem",
+    "Aimee Norwich - Child.stem",
+    "Music Delta - 80s Rock.stem",
+    "Skelpolu - Human Mistakes.stem",
+    "Atlantis Bound - It Was My Fault For Waiting.stem",
+    "Patrick Talbot - A Reason To Leave.stem",
+    "The Scarlet Brand - Les Fleurs Du Mal.stem",
+    "AvaLuna - Waterduct.stem",
+    "Celestial Shore - Die For Us.stem",
+    "Fergessen - Back From The Start.stem",
+    "Flags - 54.stem",
+    "Hezekiah Jones - Borrowed Heart.stem",
+    "Triviul - Dorothy.stem",
+    "Actions - South Of The Water.stem",
+    "BigTroubles - Phantom.stem",
+    "Strand Of Oaks - Spacestation.stem"
+  ],
+  "validation": [
+    "James May - On The Line.stem",
+    "James May - If You Say.stem",
+    "Traffic Experiment - Once More (With Feeling).stem",
+    "ANiMAL - Easy Tiger.stem",
+    "Music Delta - Rock.stem",
+    "Lushlife - Toynbee Suite.stem",
+    "Actions - Devil_s Words.stem",
+    "Patrick Talbot - Set Me Free.stem",
+    "Bill Chudziak - Children Of No-one.stem",
+    "Spike Mullings - Mike_s Sulking.stem",
+    "Remember December - C U Next Time.stem",
+    "ANiMAL - Rockshow.stem",
+    "Music Delta - Beatles.stem",
+    "Music Delta - Britpop.stem",
+    "Port St Willow - Stay Even.stem"
+  ],
+  "wavs": {
+    "Johnny Lokke - Whisper To A Scream.stem/mixture.wav": "2e51ede48718ccbed96fa8ce4c5cdce1b8b08cbb2de8f241a083e7ae859cb351",
+    "Johnny Lokke - Whisper To A Scream.stem/vocals.wav": "b0aed8ef9810c2575867b3c2a3a473c48539c9f8242c818dc8163e83102850f7",
+    "Johnny Lokke - Whisper To A Scream.stem/instrumental.wav": "f7d632f204cf21a9b96ca887764a0718ea6285b5afd0195d51c09ac5b2c954b7",
+    "Leaf - Summerghost.stem/mixture.wav": "5a9b932a86442173e4c400141520f37592f4affa9c6265f90b1f6c1119a6c15f",
+    "Leaf - Summerghost.stem/vocals.wav": "373bd52e40f8b25bf6f5c4b09affd1be0ba78415c6706056b8f98ef0dcf96edb",
+    "Leaf - Summerghost.stem/instrumental.wav": "13d8547c184c3cadaba1e175cc788328bcf081574c9dd8796905af56aa50cfec",
+    "Traffic Experiment - Sirens.stem/mixture.wav": "0c86a1505176664cede0d55304258ac76bf50e07e650837f22c1b42f75e8f460",
+    "Traffic Experiment - Sirens.stem/vocals.wav": "ac84aeb8b8c234e17002e2627ec915459ddb442c66f858983450e33e3bbf0638",
+    "Traffic Experiment - Sirens.stem/instrumental.wav": "b7275ce35b1afd23c757c0793cd0ec67b2e2cbf3303be01e4b434ccfbd8fd2d4",
+    "Skelpolu - Together Alone.stem/mixture.wav": "fe885d4158f3ca4d5834ce45a026979a53f721f654193e0b88c9e5167bfb60b4",
+    "Skelpolu - Together Alone.stem/vocals.wav": "833ea814a67a44b284623b3e1c73cf1b41ca075459c03cef632b0371521082ff",
+    "Skelpolu - Together Alone.stem/instrumental.wav": "637c671ab064da552ba01ba82f352e3aa5780d00e74d93254aeace29b8b6a3ef",
+    "Hop Along - Sister Cities.stem/mixture.wav": "26455eb2f0076fdf5aa9a3b18cc0f2850e0dee4117c65f3038681cd7db7b0cfb",
+    "Hop Along - Sister Cities.stem/vocals.wav": "fda6a51c2ff8fe2512bdaeab6d77795e6f873c07d0077f2c1a6c9475e2c99e15",
+    "Hop Along - Sister Cities.stem/instrumental.wav": "58d87bad1c7213721d21ef1eada8aa18f9de8650062b1778591e12c53b07c2b0",
+    "Fergessen - The Wind.stem/mixture.wav": "7fb5c849f2579e4685e36cb52db8c617b3075e100ead684515dfdf598a83a84f",
+    "Fergessen - The Wind.stem/vocals.wav": "652af8e487ceea040af0f7ea9a3d8f6b82276c3bfc63c543c01e4db08f3c015d",
+    "Fergessen - The Wind.stem/instrumental.wav": "48c1346d68840ed0ab14316181666de6b4657fce1985a46ceed3b6c008ad8993",
+    "Clara Berry And Wooldog - Waltz For My Victims.stem/mixture.wav": "44c64e1f42d7644f677b97e5f4f3fe7960f9135778647459649d17b99633b76c",
+    "Clara Berry And Wooldog - Waltz For My Victims.stem/vocals.wav": "2be46dfb4f78bde534018f660b4a8c2cdc1f47e5557a762af0d21b182c0ceeaf",
+    "Clara Berry And Wooldog - Waltz For My Victims.stem/instrumental.wav": "2834f5463853e901a157e9c43bf6e70f17b6da72a43ba85dc03b3419162037f3",
+    "Giselle - Moss.stem/mixture.wav": "488d038fb6433f9d27ac29f41e6543d254a6b598d294a70c5e5b1e2af92b51eb",
+    "Giselle - Moss.stem/vocals.wav": "778ac24249b5db608a44c9cc54a6347a975c0fd911f346d12720a94bef026308",
+    "Giselle - Moss.stem/instrumental.wav": "785d33e3a4a71947a1474b0a6f9fc377d3a505db27f03bfb7be8e60b69cdebfb",
+    "Wall Of Death - Femme.stem/mixture.wav": "8bc55ab82e1181256326d6434ba3edd667d4a0b528fead084e42b15f8f430745",
+    "Wall Of Death - Femme.stem/vocals.wav": "19799e663c005809f84b32101038f57fa329871ecd5c47d2355d56ec5f971217",
+    "Wall Of Death - Femme.stem/instrumental.wav": "bd299a2712656c307382ef201f83601350db200b37e9e0048a618e51312a8b89",
+    "Steven Clark - Bounty.stem/mixture.wav": "b302ff55e1046999ff6e3d22e69bddd42fbc0f3a26994cbbe5d727b6e5dd6786",
+    "Steven Clark - Bounty.stem/vocals.wav": "5594da8fbd0807798873fe9fd23cbc341aeda3d22792d247ff00128f1e884665",
+    "Steven Clark - Bounty.stem/instrumental.wav": "f3c63f773783e875c5ea05fd482a38136905ac8fda70a461e06176c2746a3709",
+    "Leaf - Wicked.stem/mixture.wav": "f6f5bfa29b14d184baf51ca95f55d716896bb88b507d446f266e798560d99779",
+    "Leaf - Wicked.stem/vocals.wav": "3d6a7997314baf0503c1c2996e3591796e1cc8bb2e6f0142c30a07998af9ce83",
+    "Leaf - Wicked.stem/instrumental.wav": "e821159eb706fa21dcd542b804c3fb47a1005ecb8a3344198ea7577b8c26723c",
+    "Swinging Steaks - Lost My Way.stem/mixture.wav": "ddd0906b6583055be8d30f70124ef1eca3acec3daa7f5a8b2225f3db5558aa37",
+    "Swinging Steaks - Lost My Way.stem/vocals.wav": "d145704b9109e41886ccd51ca70cb8ae1c717fb8a0e37982b5e5265549dda3c4",
+    "Swinging Steaks - Lost My Way.stem/instrumental.wav": "58ec2bbf76fac52bbc4b46f4be3d9360c80e927b6706be765fc5d4e5afc4003c",
+    "Drumtracks - Ghost Bitch.stem/mixture.wav": "57a0c5da85b4aecdb484f52d7cebd57f7d13aa9d0fd1578143cc69c43a2f457e",
+    "Drumtracks - Ghost Bitch.stem/vocals.wav": "4499623be94423fb7ff27763cc3c1c9f64aff401bef91612d0677fb3a924185f",
+    "Drumtracks - Ghost Bitch.stem/instrumental.wav": "734b753fc31e99a964b86344f7c5c63765537cbe4bdbecff8654460248862e09",
+    "The So So Glos - Emergency.stem/mixture.wav": "a47e056c9d528d07f7f68b0ee6359ddceb1c6f352e30975be59bf4acbde25fed",
+    "The So So Glos - Emergency.stem/vocals.wav": "6c445edbe8436374b47dbd91d5da8e0a229c39428d38d16ac98d5b2a5d935219",
+    "The So So Glos - Emergency.stem/instrumental.wav": "52cc859e9f3a81ef3f4bf45f83a7f43885bfdb04a457b0afc121c5994f9b3298",
+    "Grants - PunchDrunk.stem/mixture.wav": "fda693f9c1f4580719f32a4793f7bd08d6e71955d2c7c65e9ceefd6cb399e201",
+    "Grants - PunchDrunk.stem/vocals.wav": "104446497f32a6697eddbef759b3191a1a6d212282b42704ec7159364ba76ae1",
+    "Grants - PunchDrunk.stem/instrumental.wav": "5af9453c401634901e3b43525703b5bfdf3ab4349269e720c6babff562c3b056",
+    "ANiMAL - Clinic A.stem/mixture.wav": "d54f16ebf881d423e492619e1a200c7fc3dc4f72d15194fcd7cfb8f36c7ac7ab",
+    "ANiMAL - Clinic A.stem/vocals.wav": "431a04203fdf0aa6f3083c43545908558a86e93b72de76406867edde5a274105",
+    "ANiMAL - Clinic A.stem/instrumental.wav": "b9ddbc507db727893f232b6d29ee70607d7f66329206ba4f05bf45594b081131",
+    "Leaf - Come Around.stem/mixture.wav": "509224d52426c5db6b190da190ae465589c8ba35b6d6253cca47a634eb176f60",
+    "Leaf - Come Around.stem/vocals.wav": "d8310a26ebf4815b3d47bd22b243e45ec54773743e56929cbd3efb72a91516fb",
+    "Leaf - Come Around.stem/instrumental.wav": "7557da71287a7f60b155eab4c1f988526879e3ce2f96bbaa0ba7932bda87e0e7",
+    "Music Delta - Disco.stem/mixture.wav": "8531ab0a09b0323ad6e1229c3ba3ba21aa07a197143426faeefc48a2c2febccd",
+    "Music Delta - Disco.stem/vocals.wav": "f93eeed6224d0fe7071772fedb8b89f1650013a49e44f7c01ce4703bbdcfdb88",
+    "Music Delta - Disco.stem/instrumental.wav": "137e5cbfe7c2694d78a644afadb9f884e473083ccc9f92e0bd7544c3c7216344",
+    "Music Delta - Punk.stem/mixture.wav": "623096b971818bbf659058127e8d48b768d21f3fff1f011bba13bfcf0e9e9958",
+    "Music Delta - Punk.stem/vocals.wav": "e4281bcd7fbdd35513aee26144296a47f952a8969f271c3fd5300e8146d07ce3",
+    "Music Delta - Punk.stem/instrumental.wav": "58a67e8760c1e0360fcc70211eb49907c776892f533b8d677fc50099c5e9873e",
+    "Secret Mountains - High Horse.stem/mixture.wav": "e43b3096048e919309dd01d86c170fd7f0c776f3c0ffbec7d697b991b1a5d8c0",
+    "Secret Mountains - High Horse.stem/vocals.wav": "41fe03e95cf0266293e7556a9b16defd7e47d232650ed93ef53289f5c7be49b7",
+    "Secret Mountains - High Horse.stem/instrumental.wav": "01df24ca3473518c2aed75fe272fdb6a690ab256ab4f6ce4f6ddb296d948b8d1",
+    "Johnny Lokke - Promises & Lies.stem/mixture.wav": "31d733cc1ad3a99a7769f118ab26152dbf1c6c2ff1c49fba1bb80710cc6e8976",
+    "Johnny Lokke - Promises & Lies.stem/vocals.wav": "669343d8bd85a11e9682c0de6e90212c66dbf417ff05993e604025f869edd56b",
+    "Johnny Lokke - Promises & Lies.stem/instrumental.wav": "05dcee43a1a60ec55e97440effbb75957c62bfe38a369da96b00d44f4fe06282",
+    "Young Griffo - Facade.stem/mixture.wav": "afc5b783b2c4d44a76f75540a255c9e8a1816d509e678b49c75de4146f12e31d",
+    "Young Griffo - Facade.stem/vocals.wav": "3b1c4cdbe303716cc05d3772baf36b369735dd5dca1fb36a2bf9df65970f7281",
+    "Young Griffo - Facade.stem/instrumental.wav": "b1834d84481936ba1fb35c7063d9205bf91c08f655565792d4fbced5e5f6e929",
+    "Meaxic - Take A Step.stem/mixture.wav": "9d2eb2e35718b7ac764de302fc96afe8735b26116a8a8b659c24846a2f79e0d4",
+    "Meaxic - Take A Step.stem/vocals.wav": "dc2b91138aa45449244e628ed71006d4ce0227f80b7967234df59943ef9dd2e7",
+    "Meaxic - Take A Step.stem/instrumental.wav": "99021308ebede9e9b9ea75d7e38c49eb1b88415d36832e774e291607749288c3",
+    "The Long Wait - Back Home To Blue.stem/mixture.wav": "652f59f911ea0c68fde6669fb906722b1a1fcd2a1d4681ac106d819e5ffaaa1d",
+    "The Long Wait - Back Home To Blue.stem/vocals.wav": "ffdbc4ab79fedd4b691d9a8299a71286500ac7821ed0cf03e8bea7679cc3debc",
+    "The Long Wait - Back Home To Blue.stem/instrumental.wav": "76205907585e6bfc1cff09e9471390ee2815ec4e0b4f90ad04e4165ead2eda8a",
+    "Auctioneer - Our Future Faces.stem/mixture.wav": "51304a76f002b5272a5b5ea97779ad0686ea98e2eab1e22cc0ce3b41a4b9fda6",
+    "Auctioneer - Our Future Faces.stem/vocals.wav": "d5cea010b4b0bd7632fe04f2e4f5f2bae03b9e8549d5730472a4b2f1b79f7afc",
+    "Auctioneer - Our Future Faces.stem/instrumental.wav": "57bf494ea86b5c3d41b11ecb5e9e0c6deb7fcd8115d0fcea59a60606b67c7337",
+    "Hollow Ground - Left Blind.stem/mixture.wav": "418fd3aa8f3b2d8117f01ed35dda50e14cd00f534c83fc858fad2ae2f7818c05",
+    "Hollow Ground - Left Blind.stem/vocals.wav": "9c58c7ab61e05a21d45cd2b12f3f539c51eac73b785c89f00cd0244c5b3d5f10",
+    "Hollow Ground - Left Blind.stem/instrumental.wav": "e375d003fbd4c9d7b066e0d89a070d2a6f4e50ba7ada596d0edb6a196464653d",
+    "Creepoid - OldTree.stem/mixture.wav": "8e66049b77d3d6b8a26355bf9886d97de4330403071a66ca5a2c67c8cc069306",
+    "Creepoid - OldTree.stem/vocals.wav": "43564c4211ae8af5fb720b0be7cb6b1946b8163c2b978d4ec2cc2f1b963fd6f8",
+    "Creepoid - OldTree.stem/instrumental.wav": "94a00388490dde2fe2724b2cc3a9f400fd1abbe33baf465bd078247a4888531e",
+    "James May - All Souls Moon.stem/mixture.wav": "71cfdd891d2d3727f599a719f907ebe9eade474f9623f3c60bb3a5843195a48d",
+    "James May - All Souls Moon.stem/vocals.wav": "70fc5aed769f78e3a11f873d0a46399ba4aa0cc23b26e65c90ae3ef566b30dbd",
+    "James May - All Souls Moon.stem/instrumental.wav": "32b895b8ff15ecd1e7203e0a16cc7e8d4691e66d9679f88f939ecc6f277150c9",
+    "James May - Dont Let Go.stem/mixture.wav": "a313ca8a64f878ae72392c3f48af0b73a3fc8fd1e1af6964ae126e7cb75036f2",
+    "James May - Dont Let Go.stem/vocals.wav": "560f3a2018dc0fa32b8dc1c8654617442cbb6e73712353e203f7dde8dad33290",
+    "James May - Dont Let Go.stem/instrumental.wav": "5076a2a0482559fc33cebbe4d9e469a6eaefc826e90ac1f3594084a6311208bf",
+    "Chris Durban - Celebrate.stem/mixture.wav": "3f10864824f97455b439766cb40b87d395dd97adcfda9cde15691b06037b7860",
+    "Chris Durban - Celebrate.stem/vocals.wav": "b6f4fa9f139ba9443a643e0f9b98f5bb3f45a4fea52a350d443c898d41ee1390",
+    "Chris Durban - Celebrate.stem/instrumental.wav": "280518d081b048633de0a5b5e01157e24a69980313457f0f5fcbf1545b270e34",
+    "Music Delta - Rockabilly.stem/mixture.wav": "1c7c8f0f1415baaba47a3b5cd08cf44378260023c5ba60cfc8a810546f78722e",
+    "Music Delta - Rockabilly.stem/vocals.wav": "f83c6213b6fada5627358721ef98236b926eff604529ba151d478aafa039643b",
+    "Music Delta - Rockabilly.stem/instrumental.wav": "67413379c05809e8e229b4618522328ff9a75991a540d6ceb7174ad46af22c71",
+    "Music Delta - Grunge.stem/mixture.wav": "a83c2eb36fad08f14f8d13c62c136198062230cd3e5c254bea9305de33185fee",
+    "Music Delta - Grunge.stem/vocals.wav": "9b2b8d78ef84cf2a68d63fc3d4c8e3e5c0024daa532fcaf8150194700930761f",
+    "Music Delta - Grunge.stem/instrumental.wav": "9f3135a3e1307db538d20052d003fae56b0372353913e022c0296810d40227f3",
+    "Music Delta - Gospel.stem/mixture.wav": "c469e5ddc118bcca56de739ec5b97517f359a3cd7b9587a3e14802c797f5365a",
+    "Music Delta - Gospel.stem/vocals.wav": "187f622fea80de38bb89e2413f398898a1b53417463b8765b322550a45b24bcf",
+    "Music Delta - Gospel.stem/instrumental.wav": "f9060f19cc4b7de551bc345fa08c2f1879c124c2175e841eb10fda6c6f070420",
+    "Angela Thomas Wade - Milk Cow Blues.stem/mixture.wav": "b206ec8dead3647c562cb1fd318b37260db8c50603deea857ab43a668c49179a",
+    "Angela Thomas Wade - Milk Cow Blues.stem/vocals.wav": "8520445039cf8a1004e3cfbe29a778ea3b0fdf2297eb087537b0972246a5a8a6",
+    "Angela Thomas Wade - Milk Cow Blues.stem/instrumental.wav": "6dc3541c20b5827297e94a8468ef1e03d619e66d423281607f1adbf816446337",
+    "Helado Negro - Mitad Del Mundo.stem/mixture.wav": "7c5a751861980f2ec6a95fc769e57a1447ec25b98ca5824e5fbc8f3c3a039ccb",
+    "Helado Negro - Mitad Del Mundo.stem/vocals.wav": "3834b817f084e744ab651c94f3e8ceb60f389e35d3fef1592ab1bb0228a4db61",
+    "Helado Negro - Mitad Del Mundo.stem/instrumental.wav": "0b62f06404e8f5c5e097075f3310d6171b9afa1945c796992262d9a45f6da90d",
+    "Young Griffo - Pennies.stem/mixture.wav": "575ec5b16cbf350f7eaed6132b4c3a197a5c83f62fc45797e7948d956b1542b2",
+    "Young Griffo - Pennies.stem/vocals.wav": "f03a8a9b3bf0126bb382022d67a49222d15cd7c750b53132f8140d92b96ea7e8",
+    "Young Griffo - Pennies.stem/instrumental.wav": "3429257cc8bf8722666ea11ba4ab0d2f62699a0169099a3fb014733cbee84bc8",
+    "Jokers, Jacks & Kings - Sea Of Leaves.stem/mixture.wav": "3ebc851e5296aded55913052a78771abc44255543ce54960ec486c61576c196c",
+    "Jokers, Jacks & Kings - Sea Of Leaves.stem/vocals.wav": "a4c698a747b58b9f9aa6245a4a1d6eba8fc2357fb27d553921062b50e6ee9a1d",
+    "Jokers, Jacks & Kings - Sea Of Leaves.stem/instrumental.wav": "5a2d0c0e51f4d3f6e17ca79dfdbfc64d6f5da6fe50c284fcaa8a82c0ac7bb057",
+    "Actions - One Minute Smile.stem/mixture.wav": "2ead5ece2ddfa09ca403c5a843b41128e3692d85313c34d88e085233b60a0afe",
+    "Actions - One Minute Smile.stem/vocals.wav": "ec9a80c51b54f938bf14a2a258cb1ae2339b9464b9ae0377f0dfd32004ea0d86",
+    "Actions - One Minute Smile.stem/instrumental.wav": "8120d4cc2f2d18687fd212e29993dc9f3dfc228078b0e2fbcedf165485151ceb",
+    "Matthew Entwistle - Dont You Ever.stem/mixture.wav": "2123c2864f14cda05a0824d26f54c244aaf89a8b03d36dd1780a38ccf608308e",
+    "Matthew Entwistle - Dont You Ever.stem/vocals.wav": "56b7926d1993e9d422a0786a46bce768554b1f9c8f950bad269c990e88134cbd",
+    "Matthew Entwistle - Dont You Ever.stem/instrumental.wav": "afdc4a63a7f545d89acef5dac9642a8d4c8f7ca854f6af950712cc6f12aa9a43",
+    "Black Bloc - If You Want Success.stem/mixture.wav": "f3ab2327491e0dcf2085beb1449d33ab418cc8a0c59355593240f14c1cefaecd",
+    "Black Bloc - If You Want Success.stem/vocals.wav": "85e94a2f27de54326a56307ab289bb42513081c0d4a34fd781aecb08241b1f87",
+    "Black Bloc - If You Want Success.stem/instrumental.wav": "ea92f204d58850a4fdd3bcca648a54dee1ec339de6bf7beaf56115b645565e91",
+    "Invisible Familiars - Disturbing Wildlife.stem/mixture.wav": "bf4de6c7cce65991b7f678f98ff7bdfb199289aae4c3bac80950dbea1c2e54e1",
+    "Invisible Familiars - Disturbing Wildlife.stem/vocals.wav": "45ce62ed119acd754ec03d602a89b74be19156b2aceddbe62759bf57f2e29484",
+    "Invisible Familiars - Disturbing Wildlife.stem/instrumental.wav": "d05a71d2209c079954943732eb0ce07b2c6d7acd0c4352903e0c6a2333648ee9",
+    "Music Delta - Country2.stem/mixture.wav": "0e0bb3a0c72f03be525671909f5b6b19773cf4e5e8daaa026c7f451123e7dc3f",
+    "Music Delta - Country2.stem/vocals.wav": "60ce22e5c9af738179d4e710a424bbbb30b428ca29b497a6152f75b6fcc1f22b",
+    "Music Delta - Country2.stem/instrumental.wav": "7b259e98b262020a1df8db46e34a7b6df0c9b80812bf92763edada742a2cc21e",
+    "North To Alaska - All The Same.stem/mixture.wav": "017c6c4496f048947fcb7f88e826bfb588c34fe70f7b4748442b2acc105d8e59",
+    "North To Alaska - All The Same.stem/vocals.wav": "ff3fd2aa63264056dc4bf4e0a425acefacb66044487a8711807bfedddfa1bd43",
+    "North To Alaska - All The Same.stem/instrumental.wav": "b014166b5adfdb0a7282e45851abda2ef3b27ed20984f989839b7824e37b634f",
+    "Cnoc An Tursa - Bannockburn.stem/mixture.wav": "10965865f3622fc85d156292093eb0c7c3d2cc4fc4f74d83e3b1e9d9b3333c19",
+    "Cnoc An Tursa - Bannockburn.stem/vocals.wav": "730a5413b72f3e69efd73df3a13ab561ae1d86bef33b9ad04c299b49c732b763",
+    "Cnoc An Tursa - Bannockburn.stem/instrumental.wav": "88923e4e4013232c24d8c4b049f045e30f5f29f6c11548b583f9bf6433f7ca8c",
+    "Music Delta - Hendrix.stem/mixture.wav": "e2c38065075ee5e5e973bfcca7fc474aecbe2ae692a0b5c1f1669593ffe33f4c",
+    "Music Delta - Hendrix.stem/vocals.wav": "c96e9d9ced48977c079f8343a70021b388b1bbf6691168ab2c587ecd60612e27",
+    "Music Delta - Hendrix.stem/instrumental.wav": "e1bd6743ac6b30fb20f94596cebff5e794e389714606b66b66097201bd6d348c",
+    "Dark Ride - Burning Bridges.stem/mixture.wav": "9084e8256511e61d3094b21109052793691f2f7164eaa048a5488f89e4758bfd",
+    "Dark Ride - Burning Bridges.stem/vocals.wav": "329b9f75b8e9f3eec5f5817949deae5ae4cb053e4270f1527ac0366293dd6380",
+    "Dark Ride - Burning Bridges.stem/instrumental.wav": "45717b7eb4028558704ba4d569ff254175f353d78acdf47ce67c06925115c297",
+    "Alexander Ross - Goodbye Bolero.stem/mixture.wav": "0268e529ec49237ce976c29bb40310475e7cf54954768811cd0b492ddff6595f",
+    "Alexander Ross - Goodbye Bolero.stem/vocals.wav": "ac1efe4e3dc00844acfac73a28f3d325674331dd4490d43f09b1c29d22bf932e",
+    "Alexander Ross - Goodbye Bolero.stem/instrumental.wav": "4a7393e2da92bd74c5150362aa5ed2e9995403e480ff26517872df86e9d67dc9",
+    "Alexander Ross - Velvet Curtain.stem/mixture.wav": "973dbf7904582511de149bf6d776b2b67f0d55760ff6b3e75b206a582e327434",
+    "Alexander Ross - Velvet Curtain.stem/vocals.wav": "5913617f7e60c01b1a45459f4c47642070462b1d282deb1ca7d3ab1fb1829875",
+    "Alexander Ross - Velvet Curtain.stem/instrumental.wav": "4b232f084e61cc97812e7bbbddb093a39e4f5a7e93dbb5ba0180f66c56dc5086",
+    "Night Panther - Fire.stem/mixture.wav": "9d338c9d04146892e87e49cf5bd5ee2b318d5fccda4dc616676d0adc3f6c9130",
+    "Night Panther - Fire.stem/vocals.wav": "0ee71b6bfba7c0907f315b25ea8263c8ebcfce198c8bb7d55d50d0705e1fff7f",
+    "Night Panther - Fire.stem/instrumental.wav": "21fd16ad62fdf7503d18c8c88fefedf3af1e7b9b5ccc4d2800ae962970501733",
+    "Sweet Lights - You Let Me Down.stem/mixture.wav": "964e9d71f001bfb10c614056ed8741af769a7d631d9badeab9e0bca9df026e6e",
+    "Sweet Lights - You Let Me Down.stem/vocals.wav": "17adda87dec13b33d914cf60651aca39df5b9ac4f686f252e3abbde580d9d600",
+    "Sweet Lights - You Let Me Down.stem/instrumental.wav": "1bad78c787c5f2c3b398a306381167adb8c7a40056a655b57ea5889d0095dc6a",
+    "Clara Berry And Wooldog - Air Traffic.stem/mixture.wav": "961883a4d231116604fd9b99fca30920341c4e38a14a1bcb21c8f5f4bd6558bb",
+    "Clara Berry And Wooldog - Air Traffic.stem/vocals.wav": "48ea4f0d4bb030cc8a5560e68def961a05bfd57e6079a9f2056d7483554c27fe",
+    "Clara Berry And Wooldog - Air Traffic.stem/instrumental.wav": "b72eaa055294594ac981afc324173ed1d7ce5b34b2f5a1346652366bfae915b2",
+    "St Vitus - Word Gets Around.stem/mixture.wav": "1e2591c4493666e248e90db6e8a465fe5238386fd2191f4429115e0480808835",
+    "St Vitus - Word Gets Around.stem/vocals.wav": "246404ad7f6bd51177e7cadeb3578b850b415f8c2defe7d9db574ff46fa4ed33",
+    "St Vitus - Word Gets Around.stem/instrumental.wav": "486e64a31693e68a3bd9ed925a100878c7edecf4192bd4dfa78d91d3ea93dc84",
+    "Jay Menon - Through My Eyes.stem/mixture.wav": "30acfba087a636c5af71ab7ebe79665c5465b191bee2d5562c6ad0f015244789",
+    "Jay Menon - Through My Eyes.stem/vocals.wav": "206cce8d1a094fbb0567e62dc938d207585125720d4755fb05f42c37017a6edf",
+    "Jay Menon - Through My Eyes.stem/instrumental.wav": "2c977ef95516b2b6d683a505e2b345808844c0376210d21d6b9938a8f29c93f6",
+    "Titanium - Haunted Age.stem/mixture.wav": "af4639da12d3f174a2d51e9ba75de16719b347e5e6b8061188919479c193b3db",
+    "Titanium - Haunted Age.stem/vocals.wav": "377ae126fb981b599313e80a60e5c93d6a4b26bf7bcf35f6add9ddb59cbdbeed",
+    "Titanium - Haunted Age.stem/instrumental.wav": "8ca8017b2c78035e682aee84a7f12a298c6c6110548d6d90358ae5aff086e4a8",
+    "Clara Berry And Wooldog - Stella.stem/mixture.wav": "e289b3c271d4f43b3d6f6339ff7af8e63db8d1f2da3c118a89cd0f78817fa41e",
+    "Clara Berry And Wooldog - Stella.stem/vocals.wav": "7692f5fa2056987a0369c082530ba92e22364d65046ba142d1ddc3094b597f54",
+    "Clara Berry And Wooldog - Stella.stem/instrumental.wav": "097a298fc9a43fe9fc315ab783b595132887d521db0b9424b9ea72b5ae44ed75",
+    "A Classic Education - NightOwl.stem/mixture.wav": "319d770575b682220556dc78b93b1b165033ed7f5113a2bd7f30f9fcade84b6b",
+    "A Classic Education - NightOwl.stem/vocals.wav": "f19234e9e42805cc0852b7681ed363da8ba118b15671e94933283028752fd863",
+    "A Classic Education - NightOwl.stem/instrumental.wav": "4b887cf2fc6dd1ffd706df754bf95c5b7d35882a6c588e385a802fc9fef83b14",
+    "Voelund - Comfort Lives In Belief.stem/mixture.wav": "f4a1661961cc22b0165ead341958a0b71ef756dda4a07eb93bb1843748a150b7",
+    "Voelund - Comfort Lives In Belief.stem/vocals.wav": "e1effd7d1d432b16c9641b40f620b5febf1b38a96ba299def240e45abd1fcdb5",
+    "Voelund - Comfort Lives In Belief.stem/instrumental.wav": "66b38388bcf80429aa8d6cd925a702f2ebd976712a3685ebf449afe207c26af2",
+    "Music Delta - Country1.stem/mixture.wav": "a6cec473d2a587dc46ba4333e3857da2eaf33ec808bc3c359b9d260aaf33388e",
+    "Music Delta - Country1.stem/vocals.wav": "8e7a3f33cc445b7d9538b7e06551c539335e97e6dae5b27dca63a1ee626a1aa2",
+    "Music Delta - Country1.stem/instrumental.wav": "e210dac409502377fd3aeda81f834356f55b827abdc33970e01d4db47ef4c51b",
+    "Triviul - Angelsaint.stem/mixture.wav": "75399d7c02efff2082f491695b6f4fbc9422b07f397e81c84adde7fe2c084bf8",
+    "Triviul - Angelsaint.stem/vocals.wav": "8d1aba3944390412fbdfc9ee448d15c06e0aee539dae8fa09ad39ef7729163c7",
+    "Triviul - Angelsaint.stem/instrumental.wav": "c1362aff3222086c6a5cbfd30a66b3771bae5ac89b07affa76b0c04f04a45a78",
+    "Meaxic - You Listen.stem/mixture.wav": "cef3fd38572f3b075474ff6f0db78eb70420f1f54a8f33e3400010792aa186d1",
+    "Meaxic - You Listen.stem/vocals.wav": "34b4e9887f5d55293220d09357a8e95759e9cc0e3c8d0f032e82e352c594109b",
+    "Meaxic - You Listen.stem/instrumental.wav": "9294d7a194ff138a68c07265d7656d4c6bf37b136e087023d9dd4e2a83cbb86f",
+    "Tim Taler - Stalker.stem/mixture.wav": "79b81437555c84afe51a07a6eefc66cbc035443669d291781d2cd07709efd7d5",
+    "Tim Taler - Stalker.stem/vocals.wav": "27ce0c88b2210597315ef7e045c2c9f587a0b7cdde28be1f8c6c61e2c4755666",
+    "Tim Taler - Stalker.stem/instrumental.wav": "bce4c5c4d595b4f5f277b1680253d725894752c0070c6f8e3fb89d36b9d902d0",
+    "Dreamers Of The Ghetto - Heavy Love.stem/mixture.wav": "8c6af3d5adf8d5361395774331c47dbceefa5603d7768bc173d885a694ca4596",
+    "Dreamers Of The Ghetto - Heavy Love.stem/vocals.wav": "6ddaf7c3d104166ce062a4985a9b64b3eb17626600ffb71a95a647443d990d08",
+    "Dreamers Of The Ghetto - Heavy Love.stem/instrumental.wav": "fbd9400240757c35f9e888d77a2a5bf78573b9139ee622f1c50a049c1d7c04ff",
+    "Phre The Eon - Everybody_s Falling Apart.stem/mixture.wav": "ce8bb1c6f8faaff27cd94e29a78c6c7632ac3561d371a65e6a9a99ed3bed0f54",
+    "Phre The Eon - Everybody_s Falling Apart.stem/vocals.wav": "c9832c6ab2b583ecc9977c3ec81e54cba952c20b47a27205bba8aa9cbcfdd97d",
+    "Phre The Eon - Everybody_s Falling Apart.stem/instrumental.wav": "175df1cde7c61a073ab8a49e50523cf8f2bc68722de051113aabefa99b64c2da",
+    "The Districts - Vermont.stem/mixture.wav": "f3de31b3ea4aa022b9a494641b166e3e8440b2f2680ce9cd62f8580e4a2badbc",
+    "The Districts - Vermont.stem/vocals.wav": "f39fb0a09c889f5ce5c87f6c3dd7c009cba5d603d08de8cb06cdae434d654aa5",
+    "The Districts - Vermont.stem/instrumental.wav": "95649ef7fb51213c84e7b5583d148935122050e85b3f642a9e983f3e7897fa4e",
+    "Snowmine - Curfews.stem/mixture.wav": "9f38e7e7363e0341bc3181af3b917c6664033667a76172c36d73df9306b2ef5c",
+    "Snowmine - Curfews.stem/vocals.wav": "eda63d09151c376c65d82475ee7c36d185945cedc603120bc0157e7066dc298c",
+    "Snowmine - Curfews.stem/instrumental.wav": "6ad9a5b461f074f34918ade5768d2e3005770ce41abf5889aebf858cd0f83722",
+    "Music Delta - Reggae.stem/mixture.wav": "ad116c447777a3d9e95e8c9fa6cb942c81bdd13329f9de8f6197104d10687d35",
+    "Music Delta - Reggae.stem/vocals.wav": "67eb3ce60c9a30c21ddee956e4701ab44c888c05eae3eb7e4ea35e275e77f5bd",
+    "Music Delta - Reggae.stem/instrumental.wav": "e10800ce46098298c24c79ec9d13436ede5665e7d46538a8ec178d63079a9cd3",
+    "Fergessen - Nos Palpitants.stem/mixture.wav": "623f49cc9ad3ab7a8179b1f9457edcb25b5ba52a401cadf45fbea0f3e81b8c1e",
+    "Fergessen - Nos Palpitants.stem/vocals.wav": "d2d3485d9a99496167dfba50025991c58375f9acc74b1138cfbc8e1cd31cea02",
+    "Fergessen - Nos Palpitants.stem/instrumental.wav": "ff9e9b271ed76e1db4b7ae3e3d909badbb457bfd5ff8690720630f702f51e123",
+    "Faces On Film - Waiting For Ga.stem/mixture.wav": "62b310eb9af4f74ca316b64a1d3e56c7e2146914c2ad97d964c77c32c8ea9688",
+    "Faces On Film - Waiting For Ga.stem/vocals.wav": "73486a5bd5a1e49d537a6407ce57d73f64797e4f4540074063f9f1915883e013",
+    "Faces On Film - Waiting For Ga.stem/instrumental.wav": "beb7f7b6d5017709c00be68b991d44506a5ca8044f31db3c9e0b2e7a14931573",
+    "The Wrong_Uns - Rothko.stem/mixture.wav": "b8898c8053aa3e337758cfb569f94408608a5c869d71285b91f0f49fe86b9bf2",
+    "The Wrong_Uns - Rothko.stem/vocals.wav": "dce6cf49e9037eb50c140778c665580bcc26f4806ab47bd7add0ce5ed23fed29",
+    "The Wrong_Uns - Rothko.stem/instrumental.wav": "75f521c623c954d5374ec20963719a83ce6d9e8c0932a980e8f8bd0f79670143",
+    "Young Griffo - Blood To Bone.stem/mixture.wav": "d3e91437a8fea913cf29bcffb571df88d99b934aac32fbdf438ad409e55bf206",
+    "Young Griffo - Blood To Bone.stem/vocals.wav": "27c794d1746bb55a506295726ee5fb6392c0d0b659624d062cd36ae22a506b9f",
+    "Young Griffo - Blood To Bone.stem/instrumental.wav": "b8deb3f0794a61afa2d0cd3b097e4c6e4253157b17462f5ba71f8dd9360e15a7",
+    "Aimee Norwich - Child.stem/mixture.wav": "5e4f5aa56450337ce230f1f35d5019cd49208a926708feaaf76e9059818b3564",
+    "Aimee Norwich - Child.stem/vocals.wav": "63f3c7d76f4b5270baaba3d3fee73890e67af2003f101256b714acd74294c106",
+    "Aimee Norwich - Child.stem/instrumental.wav": "b94a4623a7255ea67255a613c43d2854cc3071a76e784684e6855a432e3a8081",
+    "Music Delta - 80s Rock.stem/mixture.wav": "bb05ac96f71a35be41aaf30a2f3528d10cf5d0f901efabebb95610c23403da88",
+    "Music Delta - 80s Rock.stem/vocals.wav": "9952bf1bc6f00b6412cd51bcfd91512a415de7c476dfc2769f7daab6fe133e6e",
+    "Music Delta - 80s Rock.stem/instrumental.wav": "73f399ca87fe677a98f81c2cc5b641d119af2a00c7295f528130cf4b0f721a2e",
+    "Skelpolu - Human Mistakes.stem/mixture.wav": "3f6a2a4fd0de3b56dea7459a375fb0b5e6136bb6ced42cb23ef4bea1422dbd8d",
+    "Skelpolu - Human Mistakes.stem/vocals.wav": "1124bca3b22d929b9665186d81a2c316941affda77bc6454e0a9cce84759a956",
+    "Skelpolu - Human Mistakes.stem/instrumental.wav": "b2ce77f6e5c967f9503bd5b6d962d249fa0dcd4f8ae64fd70fdb70436c3717b4",
+    "Atlantis Bound - It Was My Fault For Waiting.stem/mixture.wav": "47ed3cc3863fc79c627f13d673a1bda730114618e81b8827414e55cdd29ae81d",
+    "Atlantis Bound - It Was My Fault For Waiting.stem/vocals.wav": "173ca7e13aaa6dcce50f0e7716b26d12555b189c2371c2c261641f2d27f9b2c3",
+    "Atlantis Bound - It Was My Fault For Waiting.stem/instrumental.wav": "49a54e94460f891a7fdadeaa3dede542e6b9b028129953c851009beb5ae4433e",
+    "Patrick Talbot - A Reason To Leave.stem/mixture.wav": "c83b264f5defc801724fbd7b3621026cf83af64b2b6db7e337a963f2710529c2",
+    "Patrick Talbot - A Reason To Leave.stem/vocals.wav": "5799825c0518c8122897f10686708c6a2dac8aa1065dc30abba919231623489f",
+    "Patrick Talbot - A Reason To Leave.stem/instrumental.wav": "1e0c46e732615e4cce0f2473ce1dd8d00de0c90915a57b2ac85d585420fb25f8",
+    "The Scarlet Brand - Les Fleurs Du Mal.stem/mixture.wav": "b1a562fbb8aa196322a0c7b6e7541a7c6ca9e2b87d7111a0ffaedd0d665cf146",
+    "The Scarlet Brand - Les Fleurs Du Mal.stem/vocals.wav": "1bf0af22dda317475780d56a8fa92f53d41b475fb4d7544cdf150bf70a78fed3",
+    "The Scarlet Brand - Les Fleurs Du Mal.stem/instrumental.wav": "912749f49783c56bc631f7c6b3b01a58a3eb50e351923b209ad9512f51b720fb",
+    "AvaLuna - Waterduct.stem/mixture.wav": "3b2dd8036822cf26a74f410e6d17c9310956f61967819e04d0e5045ab3de5611",
+    "AvaLuna - Waterduct.stem/vocals.wav": "3998d7270a14df9a7de750069d9285f67127f6008321895d8da6aca126a9621e",
+    "AvaLuna - Waterduct.stem/instrumental.wav": "027d8e28bb00812dd6be6bfb5a4ba1eff7f12cc79ec739b1eaefe0fbc5529aab",
+    "Celestial Shore - Die For Us.stem/mixture.wav": "e08a6af9373b33d5bd866f4ed1d1fae0e00d73c6e94c0e5111b686bafd7f40f1",
+    "Celestial Shore - Die For Us.stem/vocals.wav": "789e3188a826a89d4eb5fde4dbe8c466aac21a989f87c46a67d3c787e9bcb63e",
+    "Celestial Shore - Die For Us.stem/instrumental.wav": "663ec191270052f318592b6240041a2775dedc24bec38a6bc4b9afbc153b2461",
+    "Fergessen - Back From The Start.stem/mixture.wav": "185cd0d58f6bd79833cbf85e7626e9f4ab29e7a855de71efe1dd7af4637642d9",
+    "Fergessen - Back From The Start.stem/vocals.wav": "b2313cb705fac873fa7badf06c20051ba40717d2552ab784fb5fbff06abfbffc",
+    "Fergessen - Back From The Start.stem/instrumental.wav": "40eb3a64fb3f0592a684688c69dfe2992e67df827629a20eec92c9d6531cb722",
+    "Flags - 54.stem/mixture.wav": "0dbb657144b4c5b53963268e21f11693a342cef3f7269ddc0f62421a223ab5b7",
+    "Flags - 54.stem/vocals.wav": "cd73ecbdf06f120e162304ff3b26282ea4a0480171192289c248be0e822ed2a5",
+    "Flags - 54.stem/instrumental.wav": "998a1e1ff9cbcfe24e9f8af9b4e9c945e6daadb3cb9ebf0ef2a564a5b2913cc5",
+    "Hezekiah Jones - Borrowed Heart.stem/mixture.wav": "cf0a534dbd3f6f360ed742b21466b8a802706eacf702717f3fba6fa0f083482b",
+    "Hezekiah Jones - Borrowed Heart.stem/vocals.wav": "2cbb76882102e1ca38f72be05db891906cd3c7dfbdf40b06828f6358ce204bcf",
+    "Hezekiah Jones - Borrowed Heart.stem/instrumental.wav": "476436735b08ac1c1881c959d5a2d1120321cf24cc5f8750f471980f89f6966e",
+    "Triviul - Dorothy.stem/mixture.wav": "1f2578f91c179179b4146c12ffe5a7516dffe8210d4c062181f06e7f0560398c",
+    "Triviul - Dorothy.stem/vocals.wav": "ea45ee72cb1f4d2cedbb8edccec7401b6849c16d7c6483d8ef51dd19531d40a4",
+    "Triviul - Dorothy.stem/instrumental.wav": "2d45f347e2d0ae55825c943df4100fb742712aa5d112b4d0da287ea9a0eb9cf6",
+    "Actions - South Of The Water.stem/mixture.wav": "903658220828bd08a4b73ec1d0a0f7d2665e6b9ac439e2124c269fc74ca52e5c",
+    "Actions - South Of The Water.stem/vocals.wav": "5384d6a76da4c050968adc277024b7869dc1c54db15c4e825a3a5479ebd7fc8d",
+    "Actions - South Of The Water.stem/instrumental.wav": "7c89947a110d7eb9443c4d8ad5156c3446fcf0fad0d0eda855c504df765932b1",
+    "BigTroubles - Phantom.stem/mixture.wav": "f07417beefbc02fc2d44f34c8e3c173d74a4f7bc24ca18d232474f2986386f25",
+    "BigTroubles - Phantom.stem/vocals.wav": "27f49a89cf57482c785d1986162a63226e66d84e503a511ed7d4eca8670f47ce",
+    "BigTroubles - Phantom.stem/instrumental.wav": "9ce802a68431a8b4e55d9455500daea7424e0f4b0eae230abe26d8ddff2bb362",
+    "Strand Of Oaks - Spacestation.stem/mixture.wav": "3b50f7d32ab5569ec1de66a88d105d3cb9e35a9c9dbc2175e81a5bca692b779a",
+    "Strand Of Oaks - Spacestation.stem/vocals.wav": "adda94ec926c3ad97d5e49c4a471418cc35cd6ec429f1f3c06e20f85a00fc479",
+    "Strand Of Oaks - Spacestation.stem/instrumental.wav": "7bea8be47ebe17f178fc08259eaf6721c64b0e59dfa1f28535ad934510e598f5",
+    "James May - On The Line.stem/mixture.wav": "6bc6b4e522e7ff5cf1b89be5fa9b75f72fbf2d7c2d4621470b731305f6a65eb0",
+    "James May - On The Line.stem/vocals.wav": "c42f40e3bf7d7031ccb46e8124ffaeba3aa16077541591b945717e672899d9fe",
+    "James May - On The Line.stem/instrumental.wav": "9f29e01ecd49790fff9df1d97f4d4273034d981561dd95b0f1c77f47a6991587",
+    "James May - If You Say.stem/mixture.wav": "cbee23785030146891a90c70c771d94b4cc3851d371dcd8aeee47049f2da47e7",
+    "James May - If You Say.stem/vocals.wav": "e0b8bb0cda2fcdb6ad99f3fbeff665e6baf1c6ba453398e85e82e2b03f01dbc8",
+    "James May - If You Say.stem/instrumental.wav": "cadff10ec1d96c96497bf75b9aa6f7ae5a93897fb87d51f9e5dc07564f6a5eeb",
+    "Traffic Experiment - Once More (With Feeling).stem/mixture.wav": "72dc36c6aca463c0ec39e1e63095ea7691ea4f497a79ab9fa918f0539f83d49d",
+    "Traffic Experiment - Once More (With Feeling).stem/vocals.wav": "0fa6c24df9e1180877da5de93b636f8e139972f87d6e67f443e48ed2e2252033",
+    "Traffic Experiment - Once More (With Feeling).stem/instrumental.wav": "eda3911bda1372d10c7149311d102c5b89e2e048b538bec1b06cf0480c34d6ea",
+    "ANiMAL - Easy Tiger.stem/mixture.wav": "142895247024893a8d8bbec4ebe287540b163a96c19087359cc56bc354b5629e",
+    "ANiMAL - Easy Tiger.stem/vocals.wav": "ced429173ad09eca3ee0c45e0fcac5b92d2a00ac5b753829cf1afc52db2da200",
+    "ANiMAL - Easy Tiger.stem/instrumental.wav": "a4a0857c62a88cb1fc729822ac8cf1b4d07f875f6414e87d711a03cbb3abda67",
+    "Music Delta - Rock.stem/mixture.wav": "576ef754523fbccb917658d7a704f9e4868c43f6117d3ddc278c1dd2b7b8ebfe",
+    "Music Delta - Rock.stem/vocals.wav": "875fd5152443316a345f30fc39352f2cce04359cb073a7134b16c30e0e5afb0b",
+    "Music Delta - Rock.stem/instrumental.wav": "eec66d4da278ae15c7cda3f967e9eb6f98280f36cd11b7f15d3f91ec003f02a5",
+    "Lushlife - Toynbee Suite.stem/mixture.wav": "67283e3c81a3e7eab46d5b2767d38f388604aebc930933beb3a617b7d28f5eb6",
+    "Lushlife - Toynbee Suite.stem/vocals.wav": "6880cb5c926cabf0c7b5f420824d5656cf28e57f3b410ee008925a4e5d860dfd",
+    "Lushlife - Toynbee Suite.stem/instrumental.wav": "9cf0597fdfa2f9cf719bfdcb8193aad1e134f95697496a250ec3844717e40bf0",
+    "Actions - Devil_s Words.stem/mixture.wav": "b5a15ea4c312e4bae14d661b6ced4db203ee0215a04fafb28adbb884080d3a68",
+    "Actions - Devil_s Words.stem/vocals.wav": "fa4f8e99c77555901ee18dfcb95bf17287312e3254893869f3f1d544151bbdfb",
+    "Actions - Devil_s Words.stem/instrumental.wav": "b2ef7de977bae2c33e03a3198948deb95f95cdf07f5abd8f2eb2f31f4ffd5507",
+    "Patrick Talbot - Set Me Free.stem/mixture.wav": "73e59cf4ee692ce6278b95e9f4c8c391aae8359fa712b4dde27eaece0be6035c",
+    "Patrick Talbot - Set Me Free.stem/vocals.wav": "1bd6389d5aa4ba6188f8f77581d4a5465eba6dceb0d0859b242e02adc16058ff",
+    "Patrick Talbot - Set Me Free.stem/instrumental.wav": "f24a54eb94b380950d5a377e9999401c72ffeabd2a7153332a001503cbec06c0",
+    "Bill Chudziak - Children Of No-one.stem/mixture.wav": "e4f425828482c6cdd1aa6e62083e4ba4ef7b6ebbee701d168fc626354f02a12d",
+    "Bill Chudziak - Children Of No-one.stem/vocals.wav": "9e1f5f2ef53afa75392dcbf6f21a29a251f92f438ba5b00bc220599230efb347",
+    "Bill Chudziak - Children Of No-one.stem/instrumental.wav": "0e47a7593592bc29c3746e891e7e8013b9e6531743c2ac8dcffb33ca29fa7745",
+    "Spike Mullings - Mike_s Sulking.stem/mixture.wav": "e82457db8f0cde3e79dc9ff05220f90cad531be32ec82b34c24e579aa208f6eb",
+    "Spike Mullings - Mike_s Sulking.stem/vocals.wav": "5d06ac79b2112d0cc51518eaddb39a3bd5a2ce16cc5d22aaf4292dd87e600c5d",
+    "Spike Mullings - Mike_s Sulking.stem/instrumental.wav": "5142c08f77389465f8390a2eb64a56ca19690705f7d105b14de4492dcc9d2c12",
+    "Remember December - C U Next Time.stem/mixture.wav": "edc051d1736445215050277353e50083e00b1b666394d4410cfc6857349a0ce9",
+    "Remember December - C U Next Time.stem/vocals.wav": "8351d32c019bc76ce3ee9e9e95f7fe16c5a81919b170ba8dd4a542117565dcd1",
+    "Remember December - C U Next Time.stem/instrumental.wav": "5f8b43516803d402fdb5e487c5e10abd3d3fd4dda3a6d7e285c2520014892707",
+    "ANiMAL - Rockshow.stem/mixture.wav": "b23616c770e8e1fb4d0844eed552e94b5902b68ec15bc3084cc5fdbd62060e02",
+    "ANiMAL - Rockshow.stem/vocals.wav": "37a086ee3f55da11c0f4fa64e37b10942534f55e0858d73812be274023a87f95",
+    "ANiMAL - Rockshow.stem/instrumental.wav": "a9440802e72328e1edf5af25b3a05ed36fb896eeb67d9caeafa87c408f97e874",
+    "Music Delta - Beatles.stem/mixture.wav": "9f6359e0f9928c15480b5c8657c3ccba62cfc0836e37bce19dfe854b3775f8fe",
+    "Music Delta - Beatles.stem/vocals.wav": "7078c0a74cff0af28f7c232e9fc880d53acf4c7ba0a6e4a6466284d3688fb62c",
+    "Music Delta - Beatles.stem/instrumental.wav": "8c73ab80742a777d92a5bdbb251863473a83b4d10fd99236a5cf3f682fea2a52",
+    "Music Delta - Britpop.stem/mixture.wav": "f019bcbc8a99c328f9e2a643581c3be7de189588e85740c85b64c869ce7df9be",
+    "Music Delta - Britpop.stem/vocals.wav": "9a9e705fddaee0d1122a5ced27fc776ab10345036a75bbe8b92fd3756328fb35",
+    "Music Delta - Britpop.stem/instrumental.wav": "48fec426f3346a3fe0a6304a450c458973985ba3dd94ab601b2f44bc5d080226",
+    "Port St Willow - Stay Even.stem/mixture.wav": "8a846b973d15b086683dd1ee1e2877d0909c91d0bf5103ea488a0d88954c07c7",
+    "Port St Willow - Stay Even.stem/vocals.wav": "0ecd652532183a929d6b58410283d3243c3f9d138508077077a3245f27c819c6",
+    "Port St Willow - Stay Even.stem/instrumental.wav": "95fbaf706f472c63b838ab8a36082d4f7333f699786295ab0fa9a8106c4a13ab"
+  },
+  "baseline_sha256": "c2bddec2b084a4c022b269aa19c8460c6273dda91bf1cfe1256065edf3a8427f",
+  "validation_clips": [
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 52451
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 1598755
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 2352683
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 3452033
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 5400526
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 5481549
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 7094488
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 7931089
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 9264178
+    },
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 9980970
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 194502
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 1649743
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 2281128
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 3899848
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 4525879
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 5571115
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 6737353
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 8247973
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 9525132
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 10600083
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 1471823
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 3206172
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 4869226
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 6593010
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 8064229
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 10540643
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 11927232
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 13238999
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 16719660
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 18559046
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 69403
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 1191932
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 1946894
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 3259988
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 3725625
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 4898486
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 5447322
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 6645666
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 7125732
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 8292005
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 12382
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 15253
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 28119
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 48018
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 57249
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 72810
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 76683
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 100414
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 114586
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 116570
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 663361
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 4630013
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 6203237
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 8627195
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 13037127
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 14275848
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 18624071
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 21600866
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 23865030
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 25546964
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 60738
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 1590401
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 1718456
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 2600692
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 3983562
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 4392637
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 5381338
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 6552539
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 6794450
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 7733327
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 1085435
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 2180673
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 3176693
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 3745627
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 4950434
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 6649318
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 8095989
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 8785468
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 10454717
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 12235402
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 604201
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 1796165
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 2373698
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 3611290
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 4337884
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 5772960
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 6525792
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 6917225
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 8209639
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 8875468
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 521470
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 1972585
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 2560475
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 3787392
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 4457438
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 5634770
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 7379332
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 8063117
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 8707214
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 10346702
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 299105
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 2029205
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 2633536
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 3586467
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 4412662
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 5898403
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 6720845
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 7237640
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 8815638
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 10192516
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 59642
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 880591
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 1442742
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 2480609
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 3001136
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 3470373
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 4726465
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 5348359
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 5700103
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 6308897
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 88039
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 213974
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 232072
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 427694
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 471307
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 643438
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 701573
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 856418
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 1032690
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "start_sample": 1078487
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 105788
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 204795
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 273755
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 438723
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 503694
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 702903
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 723919
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 900078
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 964745
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "start_sample": 1145428
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 553614
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 1546617
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 3286348
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 4758680
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 6748339
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 7922228
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 9015249
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 9783968
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 11968618
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "start_sample": 12488062
+    }
+  ],
+  "listening": [
+    {
+      "track": "James May - On The Line.stem",
+      "start_sample": 7808100,
+      "samples": 882000
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "start_sample": 2627257,
+      "samples": 882000
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "start_sample": 13728203,
+      "samples": 882000
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "start_sample": 2044674,
+      "samples": 882000
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "start_sample": 0,
+      "samples": 568493
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "start_sample": 13414294,
+      "samples": 882000
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "start_sample": 1947102,
+      "samples": 882000
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "start_sample": 11897386,
+      "samples": 882000
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "start_sample": 6969993,
+      "samples": 882000
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "start_sample": 2609342,
+      "samples": 882000
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "start_sample": 2453213,
+      "samples": 882000
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "start_sample": 1604100,
+      "samples": 882000
+    }
+  ],
+  "source": {
+    "src/experiments/exp08_subband/__init__.py": "1dec4f3ce5feb3743b78dfefb94dc280175d73b08f15056d9711c73edb215bb3",
+    "src/experiments/exp08_subband/checkpointing.py": "a2a10ddfe77d3784bf29e2d472fceb9af17b7a42ff3c2f64b76acd02e50e5df0",
+    "src/experiments/exp08_subband/data.py": "fdf0b8637149a601553b5a84b4027b8c2c286bf789dbb79705dd44e5c6831605",
+    "src/experiments/exp08_subband/evaluate.py": "694e3deb74bd20b8b3c1085e5ddef5ef1856317f2f2d1b78dcfc016364f4636f",
+    "src/experiments/exp08_subband/inference.py": "4bdbf8d976272a40d9497c978f2219bb1bc49b5d46711e598a3e286e0fe436a1",
+    "src/experiments/exp08_subband/loss.py": "c89e99b0ecf38d0ba17a82c5418a16bdcf6ee2e9b7dd7853ac73f7c310e357a2",
+    "src/experiments/exp08_subband/model.py": "73a212b958ba9462399d6c510ce9b100697f3c1dac56ab59cd7194ca9e7a4e50",
+    "src/experiments/exp08_subband/preflight.py": "672278763fc4702f6ae99fa34acc57d0083baab42ebb70ee227fbf80bed62aad",
+    "src/experiments/exp08_subband/train.py": "02c9e6c63f7f65e5e2605128fc1bec3c8dfd07a6ba07a30bc814b7ca1fbedff4",
+    "config.py": "f5c411039524ed613f635a45e2379acee468286d65d43ebe67b0652cbf3c3d18",
+    "src/audio/stft.py": "2d9b617b1420a1e8481a7f6e5c7823145b1f3cb25defe25223864e42516eed45",
+    "src/audio/separation.py": "7234d6913a8e4e09a160e9a2870dc23e07d5ed6cd6096b741aeed4c499855566",
+    "src/data/splits.py": "ff79a7a799e314e754f5fc1bf2e77fcfd20c8be35047872d39e02f8b356f3ae4",
+    "src/data/dataset_v2.py": "0a5d7d433a1264658b9125812a4ebd304f3296f7769db93e6a1dbdb9d0065c1e",
+    "src/training/experiment_selection.py": "69853bec85e3d6b8689df93692de7a5a15de2eb068e149e39cab0ef756731a87",
+    "src/evaluation/metrics.py": "b5330f9d32566b0a45327300aa2a09454eac0f928fcbff27f3f1a4dceb043b8b",
+    "src/evaluation/compare_experiments.py": "025f6ca7117c99a5c933c1efb31bcb97299512121308eeeb4172dfda757c64d8",
+    "src/inference/separate_track.py": "b94bbdfabbcaf8386744cac8afeac572bb69a64a991ee0c9633d3958f58da4ac",
+    "src/models/unet.py": "04eb765e1d8f8d7598f630fd28c1bdd8118b410c2572df36e5bf5b5192fc0776",
+    "src/models/unet_v2.py": "dda274e8e4145201b565ce01c123c7ffc83e9ff24747d22b07b69df071cb1641",
+    "src/experiments/exp07_phase_aware_residual/chunking.py": "dc8bdced74bbaad327d8f09bdbfb5b72ba11e0805c6ef4e884630364962ba8ff"
+  }
+}

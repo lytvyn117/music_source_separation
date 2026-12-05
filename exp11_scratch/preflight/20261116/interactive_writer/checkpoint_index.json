@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "step": 0,
+    "identity": "pasha-disposable-io-preflight",
+    "bytes": 1641,
+    "sha256": "02869052a49ccc035a769b7679211758f98962457f9caa0c33c61eaf0ad10779",
+    "file": "checkpoints/step_000000/state.pt"
+  },
+  "qualification_status": "validation_pending",
+  "best_overall": null,
+  "best_qualified": null
+}

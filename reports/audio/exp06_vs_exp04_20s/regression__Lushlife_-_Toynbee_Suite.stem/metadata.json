@@ -1,0 +1,33 @@
+{
+  "track_name": "Lushlife - Toynbee Suite.stem",
+  "category": "regression",
+  "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp06_vs_exp04_20s\\regression__Lushlife_-_Toynbee_Suite.stem",
+  "start_seconds": 180.0,
+  "duration_seconds": 20.0,
+  "vocal_rms": 0.05706694830142553,
+  "instrumental_rms": 0.15938117614369665,
+  "overlap_selection_score": 0.09536979259289984,
+  "full_track_exp06_minus_exp04": {
+    "vocals_median_sdr_db": -0.13559765290002312,
+    "inst_median_sdr_db": -0.6515989517027521,
+    "vocals_median_si_sdr_db": -0.026704073922774407,
+    "vocal_to_inst_bleed_coeff": 0.03563988299283993,
+    "vocal_to_inst_bleed_energy_pct": 2.5756441261896867
+  },
+  "exp06_sigmoid_diagnostics": {
+    "mask_sum_energy_weighted_mean": 1.0097502885352767,
+    "mask_overlap_excess_energy_weighted": 0.009759770107405998,
+    "sum_output_gain_db": 0.0862851465738715,
+    "mixture_reconstruction_sdr_db": 30.272241508685514,
+    "mixture_reconstruction_nrmse_pct": 3.064699691069078
+  },
+  "files": [
+    "mixture.wav",
+    "ground_truth_vocals.wav",
+    "ground_truth_instrumental.wav",
+    "exp04_vocals.wav",
+    "exp04_instrumental.wav",
+    "exp06_vocals.wav",
+    "exp06_instrumental.wav"
+  ]
+}

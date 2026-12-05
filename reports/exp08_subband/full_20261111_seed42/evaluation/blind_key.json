@@ -1,0 +1,86 @@
+[
+  {
+    "clip": "clip01",
+    "track": "James May - On The Line.stem",
+    "start_sample": 7808100,
+    "samples": 882000,
+    "A": "Exp04"
+  },
+  {
+    "clip": "clip02",
+    "track": "James May - If You Say.stem",
+    "start_sample": 2627257,
+    "samples": 882000,
+    "A": "Exp08"
+  },
+  {
+    "clip": "clip03",
+    "track": "Traffic Experiment - Once More (With Feeling).stem",
+    "start_sample": 13728203,
+    "samples": 882000,
+    "A": "Exp08"
+  },
+  {
+    "clip": "clip04",
+    "track": "ANiMAL - Easy Tiger.stem",
+    "start_sample": 2044674,
+    "samples": 882000,
+    "A": "Exp04"
+  },
+  {
+    "clip": "clip05",
+    "track": "Music Delta - Rock.stem",
+    "start_sample": 0,
+    "samples": 568493,
+    "A": "Exp04"
+  },
+  {
+    "clip": "clip06",
+    "track": "Lushlife - Toynbee Suite.stem",
+    "start_sample": 13414294,
+    "samples": 882000,
+    "A": "Exp08"
+  },
+  {
+    "clip": "clip07",
+    "track": "Actions - Devil_s Words.stem",
+    "start_sample": 1947102,
+    "samples": 882000,
+    "A": "Exp04"
+  },
+  {
+    "clip": "clip08",
+    "track": "Patrick Talbot - Set Me Free.stem",
+    "start_sample": 11897386,
+    "samples": 882000,
+    "A": "Exp08"
+  },
+  {
+    "clip": "clip09",
+    "track": "Bill Chudziak - Children Of No-one.stem",
+    "start_sample": 6969993,
+    "samples": 882000,
+    "A": "Exp04"
+  },
+  {
+    "clip": "clip10",
+    "track": "Spike Mullings - Mike_s Sulking.stem",
+    "start_sample": 2609342,
+    "samples": 882000,
+    "A": "Exp04"
+  },
+  {
+    "clip": "clip11",
+    "track": "Remember December - C U Next Time.stem",
+    "start_sample": 2453213,
+    "samples": 882000,
+    "A": "Exp08"
+  },
+  {
+    "clip": "clip12",
+    "track": "ANiMAL - Rockshow.stem",
+    "start_sample": 1604100,
+    "samples": 882000,
+    "A": "Exp08"
+  }
+]

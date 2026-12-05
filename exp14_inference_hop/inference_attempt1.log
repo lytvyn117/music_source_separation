@@ -1,0 +1,12 @@
+run: SHA-256 verified, both states finite and strict-loadable, 16 songs / 7 artists, 11070 MiB free GPU, 131.13 GiB free disk
+Starting RAW 2s
+Traceback (most recent call last):
+  File "C:\Users\pasha\music_source_separation\exp14_inference_hop\evaluate_hops.py", line 282, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\pasha\music_source_separation\exp14_inference_hop\evaluate_hops.py", line 276, in main
+    arm = evaluate_arm(model, name, hop, development, archived[name], device)
+  File "C:\Users\pasha\music_source_separation\exp14_inference_hop\evaluate_hops.py", line 242, in evaluate_arm
+    for field, value in old.items():
+                        ^^^^^^^^^
+AttributeError: 'str' object has no attribute 'items'

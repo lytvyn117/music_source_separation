@@ -1,0 +1,2025 @@
+{
+  "seconds": 182.1167025002651,
+  "musdb_original_fit_count": 85,
+  "moises_strict_count": 60,
+  "original_fit_order": [
+    "Johnny Lokke - Whisper To A Scream.stem",
+    "Leaf - Summerghost.stem",
+    "Traffic Experiment - Sirens.stem",
+    "Skelpolu - Together Alone.stem",
+    "Hop Along - Sister Cities.stem",
+    "Fergessen - The Wind.stem",
+    "Clara Berry And Wooldog - Waltz For My Victims.stem",
+    "Giselle - Moss.stem",
+    "Wall Of Death - Femme.stem",
+    "Steven Clark - Bounty.stem",
+    "Leaf - Wicked.stem",
+    "Swinging Steaks - Lost My Way.stem",
+    "Drumtracks - Ghost Bitch.stem",
+    "The So So Glos - Emergency.stem",
+    "Grants - PunchDrunk.stem",
+    "ANiMAL - Clinic A.stem",
+    "Leaf - Come Around.stem",
+    "Music Delta - Disco.stem",
+    "Music Delta - Punk.stem",
+    "Secret Mountains - High Horse.stem",
+    "Johnny Lokke - Promises & Lies.stem",
+    "Young Griffo - Facade.stem",
+    "Meaxic - Take A Step.stem",
+    "The Long Wait - Back Home To Blue.stem",
+    "Auctioneer - Our Future Faces.stem",
+    "Hollow Ground - Left Blind.stem",
+    "Creepoid - OldTree.stem",
+    "James May - All Souls Moon.stem",
+    "James May - Dont Let Go.stem",
+    "Chris Durban - Celebrate.stem",
+    "Music Delta - Rockabilly.stem",
+    "Music Delta - Grunge.stem",
+    "Music Delta - Gospel.stem",
+    "Angela Thomas Wade - Milk Cow Blues.stem",
+    "Helado Negro - Mitad Del Mundo.stem",
+    "Young Griffo - Pennies.stem",
+    "Jokers, Jacks & Kings - Sea Of Leaves.stem",
+    "Actions - One Minute Smile.stem",
+    "Matthew Entwistle - Dont You Ever.stem",
+    "Black Bloc - If You Want Success.stem",
+    "Invisible Familiars - Disturbing Wildlife.stem",
+    "Music Delta - Country2.stem",
+    "North To Alaska - All The Same.stem",
+    "Cnoc An Tursa - Bannockburn.stem",
+    "Music Delta - Hendrix.stem",
+    "Dark Ride - Burning Bridges.stem",
+    "Alexander Ross - Goodbye Bolero.stem",
+    "Alexander Ross - Velvet Curtain.stem",
+    "Night Panther - Fire.stem",
+    "Sweet Lights - You Let Me Down.stem",
+    "Clara Berry And Wooldog - Air Traffic.stem",
+    "St Vitus - Word Gets Around.stem",
+    "Jay Menon - Through My Eyes.stem",
+    "Titanium - Haunted Age.stem",
+    "Clara Berry And Wooldog - Stella.stem",
+    "A Classic Education - NightOwl.stem",
+    "Voelund - Comfort Lives In Belief.stem",
+    "Music Delta - Country1.stem",
+    "Triviul - Angelsaint.stem",
+    "Meaxic - You Listen.stem",
+    "Tim Taler - Stalker.stem",
+    "Dreamers Of The Ghetto - Heavy Love.stem",
+    "Phre The Eon - Everybody_s Falling Apart.stem",
+    "The Districts - Vermont.stem",
+    "Snowmine - Curfews.stem",
+    "Music Delta - Reggae.stem",
+    "Fergessen - Nos Palpitants.stem",
+    "Faces On Film - Waiting For Ga.stem",
+    "The Wrong_Uns - Rothko.stem",
+    "Young Griffo - Blood To Bone.stem",
+    "Aimee Norwich - Child.stem",
+    "Music Delta - 80s Rock.stem",
+    "Skelpolu - Human Mistakes.stem",
+    "Atlantis Bound - It Was My Fault For Waiting.stem",
+    "Patrick Talbot - A Reason To Leave.stem",
+    "The Scarlet Brand - Les Fleurs Du Mal.stem",
+    "AvaLuna - Waterduct.stem",
+    "Celestial Shore - Die For Us.stem",
+    "Fergessen - Back From The Start.stem",
+    "Flags - 54.stem",
+    "Hezekiah Jones - Borrowed Heart.stem",
+    "Triviul - Dorothy.stem",
+    "Actions - South Of The Water.stem",
+    "BigTroubles - Phantom.stem",
+    "Strand Of Oaks - Spacestation.stem"
+  ],
+  "legacy_validation_metadata_only": [
+    "James May - On The Line.stem",
+    "James May - If You Say.stem",
+    "Traffic Experiment - Once More (With Feeling).stem",
+    "ANiMAL - Easy Tiger.stem",
+    "Music Delta - Rock.stem",
+    "Lushlife - Toynbee Suite.stem",
+    "Actions - Devil_s Words.stem",
+    "Patrick Talbot - Set Me Free.stem",
+    "Bill Chudziak - Children Of No-one.stem",
+    "Spike Mullings - Mike_s Sulking.stem",
+    "Remember December - C U Next Time.stem",
+    "ANiMAL - Rockshow.stem",
+    "Music Delta - Beatles.stem",
+    "Music Delta - Britpop.stem",
+    "Port St Willow - Stay Even.stem"
+  ],
+  "official_test_metadata_only": [
+    "AM Contra - Heart Peripheral.stem.mp4",
+    "Al James - Schoolboy Facination.stem.mp4",
+    "Angels In Amplifiers - I_m Alright.stem.mp4",
+    "Arise - Run Run Run.stem.mp4",
+    "BKS - Bulldozer.stem.mp4",
+    "BKS - Too Much.stem.mp4",
+    "Ben Carrigan - We_ll Talk About It All Tonight.stem.mp4",
+    "Bobby Nobody - Stitch Up.stem.mp4",
+    "Buitraker - Revo X.stem.mp4",
+    "Carlos Gonzalez - A Place For Us.stem.mp4",
+    "Cristina Vane - So Easy.stem.mp4",
+    "Detsky Sad - Walkie Talkie.stem.mp4",
+    "Enda Reilly - Cur An Long Ag Seol.stem.mp4",
+    "Forkupines - Semantics.stem.mp4",
+    "Georgia Wonder - Siren.stem.mp4",
+    "Girls Under Glass - We Feel Alright.stem.mp4",
+    "Hollow Ground - Ill Fate.stem.mp4",
+    "James Elder & Mark M Thompson - The English Actor.stem.mp4",
+    "Juliet_s Rescue - Heartbeats.stem.mp4",
+    "Little Chicago_s Finest - My Own.stem.mp4",
+    "Louis Cressy Band - Good Time.stem.mp4",
+    "Lyndsey Ollard - Catching Up.stem.mp4",
+    "M.E.R.C. Music - Knockout.stem.mp4",
+    "Moosmusic - Big Dummy Shake.stem.mp4",
+    "Motor Tapes - Shore.stem.mp4",
+    "Mu - Too Bright.stem.mp4",
+    "Nerve 9 - Pray For The Rain.stem.mp4",
+    "PR - Happy Daze.stem.mp4",
+    "PR - Oh No.stem.mp4",
+    "Punkdisco - Oral Hygiene.stem.mp4",
+    "Raft Monk - Tiring.stem.mp4",
+    "Sambasevam Shanmugam - Kaathaadi.stem.mp4",
+    "Secretariat - Borderline.stem.mp4",
+    "Secretariat - Over The Top.stem.mp4",
+    "Side Effects Project - Sing With Me.stem.mp4",
+    "Signe Jakobsen - What Have You Done To Me.stem.mp4",
+    "Skelpolu - Resurrection.stem.mp4",
+    "Speak Softly - Broken Man.stem.mp4",
+    "Speak Softly - Like Horses.stem.mp4",
+    "The Doppler Shift - Atrophy.stem.mp4",
+    "The Easton Ellises (Baumi) - SDRNR.stem.mp4",
+    "The Easton Ellises - Falcon 69.stem.mp4",
+    "The Long Wait - Dark Horses.stem.mp4",
+    "The Mountaineering Club - Mallory.stem.mp4",
+    "The Sunshine Garcia Band - For I Am The Moon.stem.mp4",
+    "Timboz - Pony.stem.mp4",
+    "Tom McKenzie - Directions.stem.mp4",
+    "Triviul feat. The Fiend - Widow.stem.mp4",
+    "We Fell From The Sky - Not You.stem.mp4",
+    "Zeno - Signs.stem.mp4"
+  ],
+  "moises_reserved_groups": [
+    "andybennett",
+    "drawinghands",
+    "evolvinghabits",
+    "horizon",
+    "houndedsoul",
+    "prorata",
+    "strugzy",
+    "sunnysideup"
+  ],
+  "moises_all_artist_exact_overlap": [],
+  "moises_artist_similar_names": [],
+  "metadata_title_matches": [
+    {
+      "musdb": "Night Panther - Fire.stem",
+      "moises": "dda2c057-6d73-43fa-a130-d7d6562c09ca",
+      "moises_artist": "Modified Freq",
+      "moises_title": "Fire",
+      "strict_train": false
+    }
+  ],
+  "decoded_candidate_pairs": [],
+  "flag_counts": {
+    "legacy_validation_artist": 17,
+    "official_musdb_test_artist": 6,
+    "published_target_erratum": 2
+  },
+  "rows": {
+    "Johnny Lokke - Whisper To A Scream.stem": {
+      "artist": "Johnny Lokke",
+      "title": "Whisper To A Scream",
+      "artist_key": "johnnylokke",
+      "flags": [],
+      "frames": 11259524,
+      "peaks_v_i_mix": [
+        0.526273787021637,
+        0.9411534070968628,
+        0.9964054226875305
+      ],
+      "rms_v_i": [
+        0.05668236059713338,
+        0.14290024698309664
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "91a95b100cedecb8e6157e29047cb244addb90071d42403bbb4c48b3a804bd34",
+        "40a78add767ba562d033eabc20a874035bd7232b80e49482e07ac968293005ef"
+      ]
+    },
+    "Leaf - Summerghost.stem": {
+      "artist": "Leaf",
+      "title": "Summerghost",
+      "artist_key": "leaf",
+      "flags": [],
+      "frames": 10222380,
+      "peaks_v_i_mix": [
+        0.45643821358680725,
+        0.8404221534729004,
+        0.9929360151290894
+      ],
+      "rms_v_i": [
+        0.05055654966452445,
+        0.09183620631402686
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "c01d1e3bc004e93bbaa7e8afb0e03326772ffb429a16c261c7205bf4d0ce7017",
+        "ef8f421760fdbc9b8e609be1b094f758cb7521ee6edbc72d89000817b5dd5983"
+      ]
+    },
+    "Traffic Experiment - Sirens.stem": {
+      "artist": "Traffic Experiment",
+      "title": "Sirens",
+      "artist_key": "trafficexperiment",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 18577552,
+      "peaks_v_i_mix": [
+        0.6201305389404297,
+        0.9933457374572754,
+        0.9933457374572754
+      ],
+      "rms_v_i": [
+        0.04937572603739289,
+        0.11476338179613273
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "091097c154fb300a6ffdda2c6edd59cb64d3f5a92bf157bdbfbe000eb8a9d697",
+        "0c118c1a47c8223b3c920b33da1c330911f6f83174288271916841ce050b3f67"
+      ]
+    },
+    "Skelpolu - Together Alone.stem": {
+      "artist": "Skelpolu",
+      "title": "Together Alone",
+      "artist_key": "skelpolu",
+      "flags": [
+        "official_musdb_test_artist"
+      ],
+      "frames": 14367780,
+      "peaks_v_i_mix": [
+        0.6245815753936768,
+        0.9680836796760559,
+        1.0034501552581787
+      ],
+      "rms_v_i": [
+        0.05348996325145764,
+        0.11181586506898247
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "294ef660c413f9b7ca0dba36cec418e6342924caffbe18518fe01e3c95b4050f",
+        "ddf809a3e9395b1fa63d3e41bec353cdb8f737373c81453e0af6d43afdb805ea"
+      ]
+    },
+    "Hop Along - Sister Cities.stem": {
+      "artist": "Hop Along",
+      "title": "Sister Cities",
+      "artist_key": "hopalong",
+      "flags": [
+        "published_target_erratum"
+      ],
+      "frames": 12490088,
+      "peaks_v_i_mix": [
+        0.6454993486404419,
+        0.8431305885314941,
+        0.9994046688079834
+      ],
+      "rms_v_i": [
+        0.06181578957380565,
+        0.13933703750731732
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "4497e5b5575d7c3399ad5e348a2e9a7399a287c5ad69d0332f9cb3f700b2ebb1",
+        "f039544d687e8ac9221c6c35f43742a27d7f1db1a79804b83fd0eab59785f41d"
+      ]
+    },
+    "Fergessen - The Wind.stem": {
+      "artist": "Fergessen",
+      "title": "The Wind",
+      "artist_key": "fergessen",
+      "flags": [],
+      "frames": 8458380,
+      "peaks_v_i_mix": [
+        0.604093611240387,
+        0.7924627065658569,
+        0.9805183410644531
+      ],
+      "rms_v_i": [
+        0.07809848884821782,
+        0.10206608921439385
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "e3646623a51af1d5b1e76fc908aceed119582c7810aac5a0d653892121ff173b",
+        "8d05002d6ebf296c9d66b0922c15d52b75cd23a1e4358ed117529dd67bb48227"
+      ]
+    },
+    "Clara Berry And Wooldog - Waltz For My Victims.stem": {
+      "artist": "Clara Berry And Wooldog",
+      "title": "Waltz For My Victims",
+      "artist_key": "claraberryandwooldog",
+      "flags": [],
+      "frames": 7727668,
+      "peaks_v_i_mix": [
+        0.27602049708366394,
+        1.002802848815918,
+        1.0029020309448242
+      ],
+      "rms_v_i": [
+        0.031138558497493612,
+        0.08733097112416117
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "b599a97bcc652bd5160df86b95c560f117535fee38e37f2b9cd3021955e7b1a4",
+        "ecf38f9b5232261feb9f269334b94b8eb05cbfbca28496bf51efe1ccb01336a6"
+      ]
+    },
+    "Giselle - Moss.stem": {
+      "artist": "Giselle",
+      "title": "Moss",
+      "artist_key": "giselle",
+      "flags": [],
+      "frames": 8894469,
+      "peaks_v_i_mix": [
+        0.5369763970375061,
+        0.9440615177154541,
+        1.0006365776062012
+      ],
+      "rms_v_i": [
+        0.059201382374482595,
+        0.09697144458008712
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "599ec719ff4cb9df2131ea871f06ee4ff3912c426a2899199de7202977e21b1a",
+        "f7b0df2cbde9d9a11da94ee14e51d13e7bd22b93166c403693be9034bf37302d"
+      ]
+    },
+    "Wall Of Death - Femme.stem": {
+      "artist": "Wall Of Death",
+      "title": "Femme",
+      "artist_key": "wallofdeath",
+      "flags": [],
+      "frames": 10536196,
+      "peaks_v_i_mix": [
+        0.4251887798309326,
+        0.987016499042511,
+        0.9869993925094604
+      ],
+      "rms_v_i": [
+        0.041888394723745934,
+        0.14644710958963847
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "170ae3d6524599df1436013be242c198a5854bae8b776d6fadf50f3a6991022e",
+        "77a6f49e112e746914da5432184a0eb778511e3a9d0e7cfc55bc7ebf977f0487"
+      ]
+    },
+    "Steven Clark - Bounty.stem": {
+      "artist": "Steven Clark",
+      "title": "Bounty",
+      "artist_key": "stevenclark",
+      "flags": [],
+      "frames": 12756442,
+      "peaks_v_i_mix": [
+        0.40640923380851746,
+        0.8642627000808716,
+        0.9913729429244995
+      ],
+      "rms_v_i": [
+        0.057618489168122414,
+        0.10657069552667818
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "d606f28af7e6570e74fa6d7d16517b5b4fd6cb373d3ceb364003721603834e8c",
+        "6838a059faa29fe701f4e36c19a7b977014eec7d0759bea0739df028dd62761d"
+      ]
+    },
+    "Leaf - Wicked.stem": {
+      "artist": "Leaf",
+      "title": "Wicked",
+      "artist_key": "leaf",
+      "flags": [],
+      "frames": 8406416,
+      "peaks_v_i_mix": [
+        0.7328556776046753,
+        0.8573018312454224,
+        0.9868723154067993
+      ],
+      "rms_v_i": [
+        0.042537727937351555,
+        0.08777355883776533
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "5dbfcb1e3e8c97f5ac5c811a6ffc90e2c7772ad7d9e920b0bdcfb2d1e01dc142",
+        "bbdc9bc8bcc2647c65190dd2efee8f7851ea64f9160d12d65a65fe54bfd1f0ee"
+      ]
+    },
+    "Swinging Steaks - Lost My Way.stem": {
+      "artist": "Swinging Steaks",
+      "title": "Lost My Way",
+      "artist_key": "swingingsteaks",
+      "flags": [],
+      "frames": 13668689,
+      "peaks_v_i_mix": [
+        0.456861287355423,
+        0.9926995038986206,
+        0.9955987930297852
+      ],
+      "rms_v_i": [
+        0.0513291699544563,
+        0.12322711571044427
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "526017033be89bb796b6f876263915ff93767b75e4b607307854c5cac0111a7e",
+        "bdf6fb1a1233856ab545d182f0b50d4a8aad84d9d393e3ae0100b1b086d7ae91"
+      ]
+    },
+    "Drumtracks - Ghost Bitch.stem": {
+      "artist": "Drumtracks",
+      "title": "Ghost Bitch",
+      "artist_key": "drumtracks",
+      "flags": [],
+      "frames": 15739025,
+      "peaks_v_i_mix": [
+        0.7064611315727234,
+        0.8993173241615295,
+        0.9986910820007324
+      ],
+      "rms_v_i": [
+        0.06722186408532134,
+        0.07772983010536835
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "35b9b05392729f18923937fb3eb4a9a3d31a53444dd73f17203928fca8ed5b0a",
+        "2b41ce880c549001334cc63487e3534f2d9374ab3fea64d5143f87da0713f6a9"
+      ]
+    },
+    "The So So Glos - Emergency.stem": {
+      "artist": "The So So Glos",
+      "title": "Emergency",
+      "artist_key": "thesosoglos",
+      "flags": [],
+      "frames": 7355880,
+      "peaks_v_i_mix": [
+        0.5870989561080933,
+        0.9105263948440552,
+        0.9937379956245422
+      ],
+      "rms_v_i": [
+        0.059497507956104825,
+        0.12104010327537786
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "8f74465e13ff1c8bc26b2412d965d41c0dc02c8222f3db80b9823dab7824fab1",
+        "1cc3e523bade9a6dbcf27ad1f4c4af348ccd49a27cc52636efbb997ad2e70ee8"
+      ]
+    },
+    "Grants - PunchDrunk.stem": {
+      "artist": "Grants",
+      "title": "PunchDrunk",
+      "artist_key": "grants",
+      "flags": [],
+      "frames": 9014128,
+      "peaks_v_i_mix": [
+        0.6964156627655029,
+        0.9108041524887085,
+        1.0027979612350464
+      ],
+      "rms_v_i": [
+        0.055004938870345625,
+        0.11454341059437269
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "07a921fbad77f1dafbf16bbff042c3755185e450d5d7e1feb842653fe40c635b",
+        "2c33920454d5abe50784d901fcfa89b5b98598067c10bb23116ef3882f91f14b"
+      ]
+    },
+    "ANiMAL - Clinic A.stem": {
+      "artist": "ANiMAL",
+      "title": "Clinic A",
+      "artist_key": "animal",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 10489141,
+      "peaks_v_i_mix": [
+        0.3865094780921936,
+        0.9911158084869385,
+        0.9911158084869385
+      ],
+      "rms_v_i": [
+        0.04982717135286894,
+        0.1324015716657982
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "c8b85127455887c76fcd464deb8a0c6d44f600dcbfaae828c95a4aee3fb7e874",
+        "d11457be2d5fb1aaea12c365461ebd6d956c5e54048898c6fe6154692698bd9b"
+      ]
+    },
+    "Leaf - Come Around.stem": {
+      "artist": "Leaf",
+      "title": "Come Around",
+      "artist_key": "leaf",
+      "flags": [],
+      "frames": 11659185,
+      "peaks_v_i_mix": [
+        0.7098342180252075,
+        1.0035860538482666,
+        0.9957318902015686
+      ],
+      "rms_v_i": [
+        0.06666067976846923,
+        0.1455014588377151
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "f38f3d229bd8385548ae51ff5dcdc3b89175c79b6e51dbc0bdb9d2a68ee5e1a5",
+        "69c78e2edd8ff2c00f754047ea9bd12df2a7103766243f91f393e95b44ce143a"
+      ]
+    },
+    "Music Delta - Disco.stem": {
+      "artist": "Music Delta",
+      "title": "Disco",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 5493978,
+      "peaks_v_i_mix": [
+        0.4275479316711426,
+        0.8113225698471069,
+        1.0026392936706543
+      ],
+      "rms_v_i": [
+        0.06696127288174823,
+        0.09955062768733071
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "8895944183fe6bd75cf58c4b168a1e45aca386b960b3179dc4e6d7fc98b00b02",
+        "3b55b9877be8d751e08d7d2481e753e8ee31175c5e892bc83f6616e796e3f32b"
+      ]
+    },
+    "Music Delta - Punk.stem": {
+      "artist": "Music Delta",
+      "title": "Punk",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 1259619,
+      "peaks_v_i_mix": [
+        0.4743288457393646,
+        0.7569122314453125,
+        0.9302762746810913
+      ],
+      "rms_v_i": [
+        0.09619534372524821,
+        0.15381690726310637
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "0faadd64dbca40de8b6592bd03c255ea208e4e2b54914b8d20138d0670117869",
+        "13ec9769704ad550469a4dcd5d462f52e3a7b4bb9fcb7bfb74ae639b0879b9d8"
+      ]
+    },
+    "Secret Mountains - High Horse.stem": {
+      "artist": "Secret Mountains",
+      "title": "High Horse",
+      "artist_key": "secretmountains",
+      "flags": [],
+      "frames": 15668759,
+      "peaks_v_i_mix": [
+        0.5826401710510254,
+        0.9455205798149109,
+        0.9959747195243835
+      ],
+      "rms_v_i": [
+        0.051926002330875916,
+        0.11493180011628187
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "5f28b45135b10af43d2a8efc8db46a5da7fd8ef76fa5b03a0e99250b02d5e199",
+        "20e3ac9acdd24dbb231e56813b328442c39d9897a6c9b6a7b1cd1dcb5df1e48a"
+      ]
+    },
+    "Johnny Lokke - Promises & Lies.stem": {
+      "artist": "Johnny Lokke",
+      "title": "Promises & Lies",
+      "artist_key": "johnnylokke",
+      "flags": [],
+      "frames": 12603780,
+      "peaks_v_i_mix": [
+        0.6744751334190369,
+        0.8820900917053223,
+        0.9932502508163452
+      ],
+      "rms_v_i": [
+        0.06664392556315885,
+        0.14258372201522995
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "1cbc45a8107bdf611262ddbfe3cfc18f5f7d20b977d8474fd60b0dbe0a8607bc",
+        "ca283d09c9f89bf17020886c65f9c754ccaf87df05ad3c56be983a0d7c056153"
+      ]
+    },
+    "Young Griffo - Facade.stem": {
+      "artist": "Young Griffo",
+      "title": "Facade",
+      "artist_key": "younggriffo",
+      "flags": [],
+      "frames": 7402353,
+      "peaks_v_i_mix": [
+        0.574843168258667,
+        0.868602991104126,
+        0.991463303565979
+      ],
+      "rms_v_i": [
+        0.06620151646855271,
+        0.10773016285313018
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "e2614684bff0f03d28dcffbc109d119645c6cc26b6d57185876f0cf17b5c46cd",
+        "a39b82893fa8e57f82a9746aa1669ce8bccfae32d482aceb202d980c4512013f"
+      ]
+    },
+    "Meaxic - Take A Step.stem": {
+      "artist": "Meaxic",
+      "title": "Take A Step",
+      "artist_key": "meaxic",
+      "flags": [],
+      "frames": 12458867,
+      "peaks_v_i_mix": [
+        0.5897518992424011,
+        0.9061620235443115,
+        0.9881646633148193
+      ],
+      "rms_v_i": [
+        0.05977769123586419,
+        0.12696778884249074
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "969506f0ff2cdf42d81d30ce0e6c8416d11fbea17294d4c94523effcb726d799",
+        "27f6b85986ada3f5ddd8d013e805dbc3e077780157a5cb0a6b162c7f7f28773b"
+      ]
+    },
+    "The Long Wait - Back Home To Blue.stem": {
+      "artist": "The Long Wait",
+      "title": "Back Home To Blue",
+      "artist_key": "thelongwait",
+      "flags": [
+        "official_musdb_test_artist"
+      ],
+      "frames": 11485757,
+      "peaks_v_i_mix": [
+        0.46745556592941284,
+        0.8568829298019409,
+        0.9979201555252075
+      ],
+      "rms_v_i": [
+        0.051427514387903134,
+        0.10950462202013897
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "8b5300df279b9e0aed6a393625699de2cfbd5f29a6a99e99f278fe559ee4fb12",
+        "237e82a7e8556efda8f1285b8d521f92e9cc151c5d8a9ce99377b0afff0d3108"
+      ]
+    },
+    "Auctioneer - Our Future Faces.stem": {
+      "artist": "Auctioneer",
+      "title": "Our Future Faces",
+      "artist_key": "auctioneer",
+      "flags": [],
+      "frames": 9158807,
+      "peaks_v_i_mix": [
+        0.6642639636993408,
+        0.8003901839256287,
+        0.9929853677749634
+      ],
+      "rms_v_i": [
+        0.06637805387865744,
+        0.12263294170206096
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "e80b8f4eb10e524a5a0c9ee0c7c3cbc9037ce359b55dd5935ae782eb0855a402",
+        "00694320318dc9ad2c782e1f40ceced3fab3538bf93a1dfc66aff342a5edbcdd"
+      ]
+    },
+    "Hollow Ground - Left Blind.stem": {
+      "artist": "Hollow Ground",
+      "title": "Left Blind",
+      "artist_key": "hollowground",
+      "flags": [
+        "official_musdb_test_artist"
+      ],
+      "frames": 7015869,
+      "peaks_v_i_mix": [
+        0.5776286125183105,
+        0.9864487648010254,
+        0.999126672744751
+      ],
+      "rms_v_i": [
+        0.050334889395969584,
+        0.1375768186061826
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "5e3d78a9f6ab1c4e6379511ea8013c562844897be05e8689921be2c278b30c3e",
+        "61949c77aaa2bd508cfaed700214e6b6ae4a61de7c899ca0ce6155643f318cf3"
+      ]
+    },
+    "Creepoid - OldTree.stem": {
+      "artist": "Creepoid",
+      "title": "OldTree",
+      "artist_key": "creepoid",
+      "flags": [],
+      "frames": 13318551,
+      "peaks_v_i_mix": [
+        0.4840139150619507,
+        0.9457718729972839,
+        1.0084739923477173
+      ],
+      "rms_v_i": [
+        0.04560700064789876,
+        0.11087555122499763
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "4ca11348f771ed00652c77145e825d128ba0f09ed93936f32abcb2c76bfec9a1",
+        "50d488243440dfa6e4d5dab01193b4320de4759c20ee43aed4eb7dd3d3cd0c0e"
+      ]
+    },
+    "James May - All Souls Moon.stem": {
+      "artist": "James May",
+      "title": "All Souls Moon",
+      "artist_key": "jamesmay",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 9739260,
+      "peaks_v_i_mix": [
+        0.5153123736381531,
+        0.9493189454078674,
+        0.9958683252334595
+      ],
+      "rms_v_i": [
+        0.036616520906000705,
+        0.06084247044414531
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "7c77033025ebdb320337c90997056f1989d2a8ce0af3014ee82ac40a2f329eb5",
+        "944a83ada8a3771d811282579ab8eb74982520430292f0cf532461c73eb6841b"
+      ]
+    },
+    "James May - Dont Let Go.stem": {
+      "artist": "James May",
+      "title": "Dont Let Go",
+      "artist_key": "jamesmay",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 10669686,
+      "peaks_v_i_mix": [
+        0.4323139488697052,
+        0.9428674578666687,
+        1.0078091621398926
+      ],
+      "rms_v_i": [
+        0.04302679223415352,
+        0.09302737682401979
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "6ec19f3f8321d6da8d5a80018f37447ce8a45369f5f966ab99b9f9222c73684a",
+        "483308fa67cda911f23dcbc809ca9e98b98a391e7646055c16a8b6a3650e59bc"
+      ]
+    },
+    "Chris Durban - Celebrate.stem": {
+      "artist": "Chris Durban",
+      "title": "Celebrate",
+      "artist_key": "chrisdurban",
+      "flags": [
+        "published_target_erratum"
+      ],
+      "frames": 13299941,
+      "peaks_v_i_mix": [
+        0.5705469250679016,
+        0.808825671672821,
+        0.9961004257202148
+      ],
+      "rms_v_i": [
+        0.048947902584631775,
+        0.11891911920629354
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "c07761540050f76c6e03a0ba649e602972cb464a2c1a01602f3fa02dc45b900b",
+        "6102c62dc44bea6aca351fc72eb9d0d046e86ced6cc59edb787c6815fd8320ec"
+      ]
+    },
+    "Music Delta - Rockabilly.stem": {
+      "artist": "Music Delta",
+      "title": "Rockabilly",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 1135531,
+      "peaks_v_i_mix": [
+        0.49118947982788086,
+        0.9054381847381592,
+        1.001661777496338
+      ],
+      "rms_v_i": [
+        0.09468666263989663,
+        0.1271522933877449
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "d541cb32c206640d60d1a3126f87dace13501dd532969d722480b23c61d8f058",
+        "c9bbd75677870a1890077e51068fb349299807ac9835d93a9ccd03eb728f06fb"
+      ]
+    },
+    "Music Delta - Grunge.stem": {
+      "artist": "Music Delta",
+      "title": "Grunge",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 1836941,
+      "peaks_v_i_mix": [
+        0.3660827577114105,
+        0.7960353493690491,
+        0.996076226234436
+      ],
+      "rms_v_i": [
+        0.06379036929951863,
+        0.11715308909807225
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "0fe78c1103706814c439cecc496181e80f539a4940368a5b51558ada8637f13a",
+        "05f70dc50dda3528ea6965cb26396fc4190a6ff0ba1bcb5dd24401d75ae88c49"
+      ]
+    },
+    "Music Delta - Gospel.stem": {
+      "artist": "Music Delta",
+      "title": "Gospel",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 3331182,
+      "peaks_v_i_mix": [
+        0.464063823223114,
+        0.7788989543914795,
+        0.9948484897613525
+      ],
+      "rms_v_i": [
+        0.12005220785783721,
+        0.1112642789085065
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "82e4d97162dc7db38e1e3d13de975dbf4715a4322540b0e0ca164740bdd8e0a5",
+        "f52741ab8e0687a136d98cd52c58c5b4ea2d0ae3b3f146a4f04f58fb1b9e4bef"
+      ]
+    },
+    "Angela Thomas Wade - Milk Cow Blues.stem": {
+      "artist": "Angela Thomas Wade",
+      "title": "Milk Cow Blues",
+      "artist_key": "angelathomaswade",
+      "flags": [],
+      "frames": 9300205,
+      "peaks_v_i_mix": [
+        0.2894863188266754,
+        0.927749514579773,
+        0.9817385673522949
+      ],
+      "rms_v_i": [
+        0.050601625148633984,
+        0.09365442367641273
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "d44d8cccef8b611f79d4d3fe92988578487ca86bafd6797b1327e6c117c3febe",
+        "a29e6712827d715b147aba9937553fc192ea44e912f445a3d9fd797cf19adf29"
+      ]
+    },
+    "Helado Negro - Mitad Del Mundo.stem": {
+      "artist": "Helado Negro",
+      "title": "Mitad Del Mundo",
+      "artist_key": "heladonegro",
+      "flags": [],
+      "frames": 8010791,
+      "peaks_v_i_mix": [
+        0.7302192449569702,
+        0.47761544585227966,
+        0.992811918258667
+      ],
+      "rms_v_i": [
+        0.09356686929106472,
+        0.07076747712138447
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "1b323480d28337a1f4c0369619885e37cc0de2c5251795d626c2dd954fc8de4b",
+        "42b8c7bd46f1a2453d37718ac99afd25d7951eaf4f64d2ec14dde4dee858516c"
+      ]
+    },
+    "Young Griffo - Pennies.stem": {
+      "artist": "Young Griffo",
+      "title": "Pennies",
+      "artist_key": "younggriffo",
+      "flags": [],
+      "frames": 12250747,
+      "peaks_v_i_mix": [
+        0.4237026572227478,
+        0.8739247918128967,
+        0.9998902082443237
+      ],
+      "rms_v_i": [
+        0.06365263732605377,
+        0.12325551243663772
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "300bfcf033f4406cb71529646511b4c4d2dedbaf6d1286d2a53bdb9b3240dd8b",
+        "ed5c56edccd2b7e3ee0c7e59b5ce20afff5a582a6eaae9b1fb4020d846985eb2"
+      ]
+    },
+    "Jokers, Jacks & Kings - Sea Of Leaves.stem": {
+      "artist": "Jokers, Jacks & Kings",
+      "title": "Sea Of Leaves",
+      "artist_key": "jokersjackskings",
+      "flags": [],
+      "frames": 8443033,
+      "peaks_v_i_mix": [
+        0.4555588662624359,
+        0.8960462808609009,
+        1.0039891004562378
+      ],
+      "rms_v_i": [
+        0.06641497452892428,
+        0.10938475204893934
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "c9e2f93b3222e3b2192dab948b3b39c86de651a907a04a2f0a45601258a9bd5c",
+        "6d2b1c681690082300264bba73564932b7ef2282616d254d511b99779861b42f"
+      ]
+    },
+    "Actions - One Minute Smile.stem": {
+      "artist": "Actions",
+      "title": "One Minute Smile",
+      "artist_key": "actions",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 7204705,
+      "peaks_v_i_mix": [
+        0.5331503748893738,
+        0.8250311613082886,
+        1.0068345069885254
+      ],
+      "rms_v_i": [
+        0.09471362368903223,
+        0.12076937675571685
+      ],
+      "mix_overs": 4,
+      "decoded_sha256": [
+        "9fc2c8910655afdfa0fb33f8413e716d102b98e8d1fcd42c08f32ce4da2cfbf3",
+        "77404fcf9108b0d21de13583daa80edb1d859ecfb6832bc57d157ed3bd4fb44a"
+      ]
+    },
+    "Matthew Entwistle - Dont You Ever.stem": {
+      "artist": "Matthew Entwistle",
+      "title": "Dont You Ever",
+      "artist_key": "matthewentwistle",
+      "flags": [],
+      "frames": 5019321,
+      "peaks_v_i_mix": [
+        0.8004093766212463,
+        0.8465031385421753,
+        0.9971818923950195
+      ],
+      "rms_v_i": [
+        0.06400200872615408,
+        0.07655647339735869
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "feb9a69a0786f4ab413474f947b263db98119f1db9049ea4320abbb91aa7d187",
+        "681c584d9043bb671296e8a7791ed15ed9593c670f45818476ee161cee685f70"
+      ]
+    },
+    "Black Bloc - If You Want Success.stem": {
+      "artist": "Black Bloc",
+      "title": "If You Want Success",
+      "artist_key": "blackbloc",
+      "flags": [],
+      "frames": 17575261,
+      "peaks_v_i_mix": [
+        0.45032817125320435,
+        0.9560932517051697,
+        0.9855812191963196
+      ],
+      "rms_v_i": [
+        0.037320724643322534,
+        0.10751021774469752
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "5aca4e8168ce4ed0a39258df9f43ef4d548421da64af0142516b0d0ef935d9f1",
+        "5db7c25488f37b1d94f39fdbd23c8e243efa1a5a797c749dcad3c984b522b61a"
+      ]
+    },
+    "Invisible Familiars - Disturbing Wildlife.stem": {
+      "artist": "Invisible Familiars",
+      "title": "Disturbing Wildlife",
+      "artist_key": "invisiblefamiliars",
+      "flags": [],
+      "frames": 9635585,
+      "peaks_v_i_mix": [
+        0.5146598815917969,
+        0.9408118724822998,
+        0.9929122924804688
+      ],
+      "rms_v_i": [
+        0.04609835490760539,
+        0.10959903038852806
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "c7f1bc348be0daf3b39b521c92fb275d234e0bf1b47cab43ddff96f5febdacc8",
+        "21d20d6d04ef763dbd454836aaed3bf1c40325ac2d24a731e59ab97f2475246f"
+      ]
+    },
+    "Music Delta - Country2.stem": {
+      "artist": "Music Delta",
+      "title": "Country2",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 760946,
+      "peaks_v_i_mix": [
+        0.4900565445423126,
+        0.911750316619873,
+        0.9990085363388062
+      ],
+      "rms_v_i": [
+        0.09002991203856944,
+        0.11708306315470993
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "a0ab86b2c0763cc1fcde26389468f8c41ba01f7bf4691964656c8558822a89df",
+        "68bcce522ae457bfcbafce1eeb4374ba83c10dc5ddf9902fc731c3029a0ce048"
+      ]
+    },
+    "North To Alaska - All The Same.stem": {
+      "artist": "North To Alaska",
+      "title": "All The Same",
+      "artist_key": "northtoalaska",
+      "flags": [],
+      "frames": 10934286,
+      "peaks_v_i_mix": [
+        0.5999194383621216,
+        0.7297086715698242,
+        1.0052690505981445
+      ],
+      "rms_v_i": [
+        0.04712499388763039,
+        0.0796441422411328
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "58d87f2a48f671e80239375af4fa056b675cf3b9b4a8437bbf7fa164a2b4983f",
+        "b4dc5ebf28da183b1695c9ce16b7f5249eb420a953b9cdb7f0008e671732bfeb"
+      ]
+    },
+    "Cnoc An Tursa - Bannockburn.stem": {
+      "artist": "Cnoc An Tursa",
+      "title": "Bannockburn",
+      "artist_key": "cnocantursa",
+      "flags": [],
+      "frames": 12987494,
+      "peaks_v_i_mix": [
+        0.5380648374557495,
+        0.9619120359420776,
+        1.002111554145813
+      ],
+      "rms_v_i": [
+        0.045732960911810686,
+        0.13628307258948572
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "ad85b91d9e4c692686ce421d7eb5a7842e207cf4191cf938df52284992d85475",
+        "5a7ca54be3cc21d998f03f24677112cfd48861d77a449d0cc358c7b68d2fd5d1"
+      ]
+    },
+    "Music Delta - Hendrix.stem": {
+      "artist": "Music Delta",
+      "title": "Hendrix",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 866300,
+      "peaks_v_i_mix": [
+        0.4885391592979431,
+        0.9308162927627563,
+        0.9961057305335999
+      ],
+      "rms_v_i": [
+        0.09091114505180121,
+        0.1459927017627792
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "f81f242d0b8855856afca563381292dc2b3412d80cabd56f945381cbe297a160",
+        "ff92dff7fe633eba96c14bb01134745080a1dd1632a47adadd9c258b557bb7e6"
+      ]
+    },
+    "Dark Ride - Burning Bridges.stem": {
+      "artist": "Dark Ride",
+      "title": "Burning Bridges",
+      "artist_key": "darkride",
+      "flags": [],
+      "frames": 10259777,
+      "peaks_v_i_mix": [
+        0.38038650155067444,
+        0.8682224750518799,
+        0.9920116662979126
+      ],
+      "rms_v_i": [
+        0.05748143450929446,
+        0.15142729446388817
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "3ab458ea695d817c91449f08029de76dcda01c65b55ffb2145e34f4484b77591",
+        "cec5d07ff77d6719675a8789cb6ff3e9baac2ecfef8effc23c1de0520f9407f7"
+      ]
+    },
+    "Alexander Ross - Goodbye Bolero.stem": {
+      "artist": "Alexander Ross",
+      "title": "Goodbye Bolero",
+      "artist_key": "alexanderross",
+      "flags": [],
+      "frames": 18461010,
+      "peaks_v_i_mix": [
+        0.42381158471107483,
+        0.9669162631034851,
+        0.9669162631034851
+      ],
+      "rms_v_i": [
+        0.0415382356168957,
+        0.0864560502533397
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "70833bb1c19b1e1b4efbb04ed1ff26550627068ade912a4d4d802f1a8c90d0e4",
+        "5a91e0a216b07606ab3542c6d06f3f5dbb01df46ac990350027f0e6564b02175"
+      ]
+    },
+    "Alexander Ross - Velvet Curtain.stem": {
+      "artist": "Alexander Ross",
+      "title": "Velvet Curtain",
+      "artist_key": "alexanderross",
+      "flags": [],
+      "frames": 22680101,
+      "peaks_v_i_mix": [
+        0.4286891222000122,
+        0.8764142990112305,
+        0.9967542886734009
+      ],
+      "rms_v_i": [
+        0.03432868857276682,
+        0.06195564917605098
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "072b38e39cf9bbc092ceaf878aa8679ae08bd88f8eb8166ec582ca43c66f7cd7",
+        "dcc627e80f644f295ae0d9c3f8ba49a222ba9542853e03cdc209ad653b2f0565"
+      ]
+    },
+    "Night Panther - Fire.stem": {
+      "artist": "Night Panther",
+      "title": "Fire",
+      "artist_key": "nightpanther",
+      "flags": [],
+      "frames": 9384304,
+      "peaks_v_i_mix": [
+        0.5957025289535522,
+        0.9411298036575317,
+        1.0014125108718872
+      ],
+      "rms_v_i": [
+        0.07732817479292345,
+        0.084600693020882
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "92c344758dc7834e1361e7dfca4ff1f2c79325d133282dfcfdb6efc1b8050696",
+        "579b31db2129385fe94aad566cb884c635e8145c26faf8825346d23131c31837"
+      ]
+    },
+    "Sweet Lights - You Let Me Down.stem": {
+      "artist": "Sweet Lights",
+      "title": "You Let Me Down",
+      "artist_key": "sweetlights",
+      "flags": [],
+      "frames": 17277586,
+      "peaks_v_i_mix": [
+        0.4971795380115509,
+        0.8265994191169739,
+        0.9885552525520325
+      ],
+      "rms_v_i": [
+        0.06412281921047218,
+        0.08591674780343152
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "e28e11fe286c4cc98272bd23d6bbcf1659c8c1d24ad97e5ead6cfe9bea824a4f",
+        "383215d7a93f58818a8e1f7abf7eedf4e76ee0dd77bd382493234380dcba3d2b"
+      ]
+    },
+    "Clara Berry And Wooldog - Air Traffic.stem": {
+      "artist": "Clara Berry And Wooldog",
+      "title": "Air Traffic",
+      "artist_key": "claraberryandwooldog",
+      "flags": [],
+      "frames": 7640145,
+      "peaks_v_i_mix": [
+        0.26096925139427185,
+        0.9990608096122742,
+        0.9927899837493896
+      ],
+      "rms_v_i": [
+        0.04173880819054177,
+        0.0796407324330394
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "c63d3f9a76102aedda6f60ce438420130bd47846ceabfdd45484db3b89272dd7",
+        "ed0917a5f4b4b89da91c09544c89bf81e66820ccbe2fbc3290c23aefd4194d9b"
+      ]
+    },
+    "St Vitus - Word Gets Around.stem": {
+      "artist": "St Vitus",
+      "title": "Word Gets Around",
+      "artist_key": "stvitus",
+      "flags": [],
+      "frames": 10893141,
+      "peaks_v_i_mix": [
+        0.7166479229927063,
+        0.8862659931182861,
+        0.9334132075309753
+      ],
+      "rms_v_i": [
+        0.05854396305789966,
+        0.07445636311288317
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "ea0d4320b6543e0a635c78b9ed8d28ed1eaeb16effbeeb98deb64c738ba6a875",
+        "7f353b3ad8b8d5db1736d11231a760819bc28b0400b0d9ce08e73b7a7f89d7fc"
+      ]
+    },
+    "Jay Menon - Through My Eyes.stem": {
+      "artist": "Jay Menon",
+      "title": "Through My Eyes",
+      "artist_key": "jaymenon",
+      "flags": [],
+      "frames": 11164224,
+      "peaks_v_i_mix": [
+        0.4745257496833801,
+        0.8249660134315491,
+        1.0017516613006592
+      ],
+      "rms_v_i": [
+        0.04813563258656478,
+        0.06088334480832462
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "ecb3d53c30aa2377152ee4e38aaefdfe815c9d6fef207fbc493a8f8bfac15095",
+        "b5cc3cb0e5c97d862c5f38ad45a4c7c8c9b216ff3214bb4a79db92a8006e4068"
+      ]
+    },
+    "Titanium - Haunted Age.stem": {
+      "artist": "Titanium",
+      "title": "Haunted Age",
+      "artist_key": "titanium",
+      "flags": [],
+      "frames": 10940725,
+      "peaks_v_i_mix": [
+        0.4494861960411072,
+        0.9288883209228516,
+        0.987358570098877
+      ],
+      "rms_v_i": [
+        0.036461454775518105,
+        0.10458935390087325
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "7d5c0c8177a8a9706ee843381fb51fc98ad401c1480989b059f9a42a329c36df",
+        "6affc49b197e301a0ad7de1b51cb963bd1237add87928e0a463413e6e915e921"
+      ]
+    },
+    "Clara Berry And Wooldog - Stella.stem": {
+      "artist": "Clara Berry And Wooldog",
+      "title": "Stella",
+      "artist_key": "claraberryandwooldog",
+      "flags": [],
+      "frames": 8623402,
+      "peaks_v_i_mix": [
+        0.46785810589790344,
+        0.7963249683380127,
+        0.9964208602905273
+      ],
+      "rms_v_i": [
+        0.048384625705869495,
+        0.09364986730390044
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "c7dbbbd6855940245afcd53f8247a4d0fcc253192fd6611bfc58acb6b1ee7636",
+        "e1b12f18282a54e27d3a0776c39ab89b4cd6a61be3d613d988ce226c240642fc"
+      ]
+    },
+    "A Classic Education - NightOwl.stem": {
+      "artist": "A Classic Education",
+      "title": "NightOwl",
+      "artist_key": "aclassiceducation",
+      "flags": [],
+      "frames": 7551684,
+      "peaks_v_i_mix": [
+        0.6173034906387329,
+        0.9910835027694702,
+        0.9912599921226501
+      ],
+      "rms_v_i": [
+        0.044537462792368046,
+        0.15742128456673687
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "5a6f5ed98acebc5c9e218576c124a74e52fe85aa0cf1dfc5d84eb724372a3436",
+        "6d40fe24af1062a4124d7235da75e674d3fb16750822dbb1e11637466a75d680"
+      ]
+    },
+    "Voelund - Comfort Lives In Belief.stem": {
+      "artist": "Voelund",
+      "title": "Comfort Lives In Belief",
+      "artist_key": "voelund",
+      "flags": [],
+      "frames": 9256370,
+      "peaks_v_i_mix": [
+        0.7333617806434631,
+        0.8239598870277405,
+        1.0001883506774902
+      ],
+      "rms_v_i": [
+        0.06617075153124954,
+        0.09788639907685044
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "67a2555394ba122e0da8051712c752d629294afbb51f3b31a47b0da524fdbd12",
+        "4aaffd477e0077fa37b2edcc3fdbdf32ddcc63afbd38426ea192a1a69edd57b3"
+      ]
+    },
+    "Music Delta - Country1.stem": {
+      "artist": "Music Delta",
+      "title": "Country1",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 1523346,
+      "peaks_v_i_mix": [
+        0.4384344220161438,
+        0.6978577971458435,
+        0.9944753646850586
+      ],
+      "rms_v_i": [
+        0.07744871229590936,
+        0.10673926814211712
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "d2d421f90d3884367a4f31b151d3bca0b2223801a16c1b7b1f0748fb32fc8ebf",
+        "6317683d0e01863fc21792a636ad344b0d0a9cc845c0ab72b008b2635f72c445"
+      ]
+    },
+    "Triviul - Angelsaint.stem": {
+      "artist": "Triviul",
+      "title": "Angelsaint",
+      "artist_key": "triviul",
+      "flags": [
+        "official_musdb_test_artist"
+      ],
+      "frames": 10438426,
+      "peaks_v_i_mix": [
+        0.5844938158988953,
+        0.9344772100448608,
+        0.9995002150535583
+      ],
+      "rms_v_i": [
+        0.07698894881884798,
+        0.11255821286102836
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "a0f973b4079737dec64af32e7504fd3fe18776826c5787ca964fda609cbf5cc4",
+        "1a0c259b86668108acb9d537447960ce93062e8e191efd8d7dcbeaac9646a642"
+      ]
+    },
+    "Meaxic - You Listen.stem": {
+      "artist": "Meaxic",
+      "title": "You Listen",
+      "artist_key": "meaxic",
+      "flags": [],
+      "frames": 18191857,
+      "peaks_v_i_mix": [
+        0.5915725231170654,
+        0.9829328060150146,
+        0.9829328060150146
+      ],
+      "rms_v_i": [
+        0.04847141946167992,
+        0.09290794087630687
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "e063b271b899037d24a8d57ad53105be9be3c8ebb404bdd377f39e8ec07bd0c5",
+        "67a859d23996e3ba62d397466bc3ff29fb7fdf759d86849c4bb2d0d268a346a6"
+      ]
+    },
+    "Tim Taler - Stalker.stem": {
+      "artist": "Tim Taler",
+      "title": "Stalker",
+      "artist_key": "timtaler",
+      "flags": [],
+      "frames": 10478954,
+      "peaks_v_i_mix": [
+        0.43104636669158936,
+        0.8776416778564453,
+        0.9986357092857361
+      ],
+      "rms_v_i": [
+        0.048745655915888295,
+        0.07339910861698933
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "3663ed336bb145b94a57ec561c565da69029c7bc90bd99234dc009ff073071b3",
+        "c2583a4ff232c50f825dbda40d23caba312353ebd522804a446166dd582f290a"
+      ]
+    },
+    "Dreamers Of The Ghetto - Heavy Love.stem": {
+      "artist": "Dreamers Of The Ghetto",
+      "title": "Heavy Love",
+      "artist_key": "dreamersoftheghetto",
+      "flags": [],
+      "frames": 13000063,
+      "peaks_v_i_mix": [
+        0.7344154715538025,
+        1.0219227075576782,
+        0.9959663152694702
+      ],
+      "rms_v_i": [
+        0.06510251939334505,
+        0.09709178047032925
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "8730d6fd8792c2a1d0b810214dda15835fd0f0046b4abdc2126533382b9bb594",
+        "211073a1fabb70e776634ed76d68e18798bcb5b072976e4ca5ae7e17f1b1649f"
+      ]
+    },
+    "Phre The Eon - Everybody_s Falling Apart.stem": {
+      "artist": "Phre The Eon",
+      "title": "Everybody_s Falling Apart",
+      "artist_key": "phretheeon",
+      "flags": [],
+      "frames": 9888097,
+      "peaks_v_i_mix": [
+        0.637567937374115,
+        0.9923258423805237,
+        0.9923258423805237
+      ],
+      "rms_v_i": [
+        0.03879451646240373,
+        0.12798094066855006
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "ec78c312d1a655a6c22176496f7ca5e878dd8570a21d307176c8b1acae43bdd4",
+        "6f43b2d5ae4056e57e870acc2926746c0c2626f85a6a6e5b883514056167277f"
+      ]
+    },
+    "The Districts - Vermont.stem": {
+      "artist": "The Districts",
+      "title": "Vermont",
+      "artist_key": "thedistricts",
+      "flags": [],
+      "frames": 10052727,
+      "peaks_v_i_mix": [
+        0.735529899597168,
+        0.8420873880386353,
+        0.9960865378379822
+      ],
+      "rms_v_i": [
+        0.07640312133794959,
+        0.10939719262332885
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "a6e9cb08a519c3e27ca7c70733780a2d2586409625203d56bff9520ddf0765a1",
+        "9760e05b60e2f5d98a8f3e9c5895f0928b1b73b7b3dd0c9a625ef6cb538f4e65"
+      ]
+    },
+    "Snowmine - Curfews.stem": {
+      "artist": "Snowmine",
+      "title": "Curfews",
+      "artist_key": "snowmine",
+      "flags": [],
+      "frames": 12127279,
+      "peaks_v_i_mix": [
+        0.48684990406036377,
+        0.9832726120948792,
+        0.9998949766159058
+      ],
+      "rms_v_i": [
+        0.050609773828954,
+        0.13029527753949044
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "6c2563b8494e63245fb2a685bfd2eda67ecc762b9ace8414e23d385e3e2dc904",
+        "f5723c9deb38d8e6c9a6b927b7ce5b7c5d73a40579ad4b9582ca77d2fa4a1384"
+      ]
+    },
+    "Music Delta - Reggae.stem": {
+      "artist": "Music Delta",
+      "title": "Reggae",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 761295,
+      "peaks_v_i_mix": [
+        0.47960811853408813,
+        0.906144380569458,
+        0.9979937076568604
+      ],
+      "rms_v_i": [
+        0.09876665296603561,
+        0.14566238105268625
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "da4127c21b0387084c2439ddbe7aec25e1806b9978a568ad5041659481305575",
+        "6d6cbe393fd45464ac28f84a3f23a72ea6bbcdf045ea24873200f7b330dc6b2c"
+      ]
+    },
+    "Fergessen - Nos Palpitants.stem": {
+      "artist": "Fergessen",
+      "title": "Nos Palpitants",
+      "artist_key": "fergessen",
+      "flags": [],
+      "frames": 8741103,
+      "peaks_v_i_mix": [
+        0.35820290446281433,
+        0.7788852453231812,
+        0.9988937377929688
+      ],
+      "rms_v_i": [
+        0.06908760526540543,
+        0.07054965537109346
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "43973092940c60f7346e4f8238c89e29354a9f8c78b490264bce6ff70f796e9f",
+        "17a0017dc92095b02ae70756fd801626767e9424ed6481027d675b9b8a9535e4"
+      ]
+    },
+    "Faces On Film - Waiting For Ga.stem": {
+      "artist": "Faces On Film",
+      "title": "Waiting For Ga",
+      "artist_key": "facesonfilm",
+      "flags": [],
+      "frames": 11352776,
+      "peaks_v_i_mix": [
+        0.5724470019340515,
+        0.842836320400238,
+        0.9962166547775269
+      ],
+      "rms_v_i": [
+        0.06479701130807526,
+        0.12073491876709896
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "5ac8cb5a0ee988bf364f42c1c5ca792e084a2b469c6e56221177f19fc2ca387b",
+        "4bd324719173d6887a43dd5cb8ef261f726f9d2a7d9e7d7e95c2b08ee206e3db"
+      ]
+    },
+    "The Wrong_Uns - Rothko.stem": {
+      "artist": "The Wrong_Uns",
+      "title": "Rothko",
+      "artist_key": "thewronguns",
+      "flags": [],
+      "frames": 8914330,
+      "peaks_v_i_mix": [
+        0.524477481842041,
+        0.9935259222984314,
+        0.9970529079437256
+      ],
+      "rms_v_i": [
+        0.06256225206482813,
+        0.10181920441066948
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "b31a651c8a7fdd2dda6b9e3ebd26251c59815eb10c75d23531bad68777b93fb0",
+        "a7d63c2fc386717ed39c8dd15f9ee4d6330affbd6bc00a8467818f4e5007a45f"
+      ]
+    },
+    "Young Griffo - Blood To Bone.stem": {
+      "artist": "Young Griffo",
+      "title": "Blood To Bone",
+      "artist_key": "younggriffo",
+      "flags": [],
+      "frames": 11218334,
+      "peaks_v_i_mix": [
+        0.3975648283958435,
+        1.0009504556655884,
+        1.0009504556655884
+      ],
+      "rms_v_i": [
+        0.03920031517783059,
+        0.12000158314504789
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "f7c8edacb9ddc8f80fe404c442d1fcf8c9424630d51d11f75e7b51369f74367a",
+        "c6857b970db7d98722710c1860f0f28df0908665f0ca64dee58cce957bdefb5f"
+      ]
+    },
+    "Aimee Norwich - Child.stem": {
+      "artist": "Aimee Norwich",
+      "title": "Child",
+      "artist_key": "aimeenorwich",
+      "flags": [],
+      "frames": 8337973,
+      "peaks_v_i_mix": [
+        0.27414146065711975,
+        0.9465667009353638,
+        0.9945877194404602
+      ],
+      "rms_v_i": [
+        0.03495309025924989,
+        0.14813245129415217
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "c3a9d1c60c60ef3edeb5ac2966bae8ce81e61a8bd11f74fcf54ea0402bdfc161",
+        "b6b488e7c59c9efb74ffa20e370e4bcb07446e0fd68c2127a3a3578e75e16576"
+      ]
+    },
+    "Music Delta - 80s Rock.stem": {
+      "artist": "Music Delta",
+      "title": "80s Rock",
+      "artist_key": "musicdelta",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 1619351,
+      "peaks_v_i_mix": [
+        0.3897918462753296,
+        0.8569293022155762,
+        0.9976733922958374
+      ],
+      "rms_v_i": [
+        0.09501899681355863,
+        0.12635035068232028
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "cf400671c7894db438bd4558b2f4810c3a23c85cbecf170988458e2d412ed149",
+        "580b3c1c65671d6e0d47ac7adf80fea73e13fbe3dc898869216d2bfe3a604ff9"
+      ]
+    },
+    "Skelpolu - Human Mistakes.stem": {
+      "artist": "Skelpolu",
+      "title": "Human Mistakes",
+      "artist_key": "skelpolu",
+      "flags": [
+        "official_musdb_test_artist"
+      ],
+      "frames": 14309831,
+      "peaks_v_i_mix": [
+        0.27835798263549805,
+        0.8339123725891113,
+        1.0003161430358887
+      ],
+      "rms_v_i": [
+        0.046368255721375796,
+        0.16002748454791108
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "55ff2cb50a7bef50d20961f66f5c6b486cde1d24e1cff7a69f202766beeaa67d",
+        "175cc0a810868d0f5607ccdf87118dba55ea8a2505daf30fdea37b6f22341b8c"
+      ]
+    },
+    "Atlantis Bound - It Was My Fault For Waiting.stem": {
+      "artist": "Atlantis Bound",
+      "title": "It Was My Fault For Waiting",
+      "artist_key": "atlantisbound",
+      "flags": [],
+      "frames": 11820425,
+      "peaks_v_i_mix": [
+        0.4930933117866516,
+        0.8380396366119385,
+        0.9982876181602478
+      ],
+      "rms_v_i": [
+        0.0536893588851282,
+        0.0943996780361911
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "4ccac12afce547d0f1743efb3e5f16d91a386f9f0d0d20f749af49a7b59a2ec7",
+        "b0d743dab1b04642dbe515dceb6a3ba1a2affb5228b870614a7b1b4e588201b1"
+      ]
+    },
+    "Patrick Talbot - A Reason To Leave.stem": {
+      "artist": "Patrick Talbot",
+      "title": "A Reason To Leave",
+      "artist_key": "patricktalbot",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 11445969,
+      "peaks_v_i_mix": [
+        0.6817944049835205,
+        0.9381260871887207,
+        0.9986078143119812
+      ],
+      "rms_v_i": [
+        0.046793436086047455,
+        0.07605624015487394
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "cf80be66be876142cc9b42f096c9b6a3cabe00ff6c981fe4e49d9753ae8d0d24",
+        "c374356d0451c54b4149e739bc0bf465ab39d83f093e0db02e70f0dd49bcec11"
+      ]
+    },
+    "The Scarlet Brand - Les Fleurs Du Mal.stem": {
+      "artist": "The Scarlet Brand",
+      "title": "Les Fleurs Du Mal",
+      "artist_key": "thescarletbrand",
+      "flags": [],
+      "frames": 13381598,
+      "peaks_v_i_mix": [
+        0.5102670788764954,
+        0.8830456733703613,
+        1.0009921789169312
+      ],
+      "rms_v_i": [
+        0.046010950749529336,
+        0.09102076207490721
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "94b1977eaf2bece72eaab8673ab91bb9fbf52786f2727a0de2c5691db8f47254",
+        "a377102aaa808c4c3c92483e0a41ba68217ed03aae84f2403d5d9fe7850fe95d"
+      ]
+    },
+    "AvaLuna - Waterduct.stem": {
+      "artist": "AvaLuna",
+      "title": "Waterduct",
+      "artist_key": "avaluna",
+      "flags": [],
+      "frames": 11426531,
+      "peaks_v_i_mix": [
+        0.46127578616142273,
+        0.9894675612449646,
+        0.991922914981842
+      ],
+      "rms_v_i": [
+        0.039425532098227405,
+        0.07486039902997707
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "f45f0e0f774a7258c3a38dfdf0ed97167273cb14e9c6d8b2409be27fd8b5640b",
+        "95fe1b01e5ed1c738e9d0c4c124642c86df51b6f901b3d0d6846d3e18674916b"
+      ]
+    },
+    "Celestial Shore - Die For Us.stem": {
+      "artist": "Celestial Shore",
+      "title": "Die For Us",
+      "artist_key": "celestialshore",
+      "flags": [],
+      "frames": 12280703,
+      "peaks_v_i_mix": [
+        0.7912850975990295,
+        0.8437432646751404,
+        0.9981275200843811
+      ],
+      "rms_v_i": [
+        0.06122912940857219,
+        0.12897998485523637
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "30e0fa77c1d283699a6784dfaab03bc388a05168476984182e0aaf30b4c7d42c",
+        "a360f89a320f0737d8b30486049d08c6488032e143ce4ff47aab019916502171"
+      ]
+    },
+    "Fergessen - Back From The Start.stem": {
+      "artist": "Fergessen",
+      "title": "Back From The Start",
+      "artist_key": "fergessen",
+      "flags": [],
+      "frames": 7432869,
+      "peaks_v_i_mix": [
+        0.507669985294342,
+        1.0066351890563965,
+        1.0040431022644043
+      ],
+      "rms_v_i": [
+        0.0559950425191136,
+        0.08785794272426564
+      ],
+      "mix_overs": 2,
+      "decoded_sha256": [
+        "310d2c807b6bc6d074b3dad4e3f9d186db57732d42ec006f49fa4c30b53a9832",
+        "a9e94976ad7b430faad120aec61c07449342538ab14b3e9f31c70b15b579a1b1"
+      ]
+    },
+    "Flags - 54.stem": {
+      "artist": "Flags",
+      "title": "54",
+      "artist_key": "flags",
+      "flags": [],
+      "frames": 13897850,
+      "peaks_v_i_mix": [
+        0.42048394680023193,
+        1.0046836137771606,
+        1.0046836137771606
+      ],
+      "rms_v_i": [
+        0.03648687336553295,
+        0.1068435354653127
+      ],
+      "mix_overs": 2,
+      "decoded_sha256": [
+        "bac2945a451dd317ab7b5eb27378aa9c4aee3b304c4838aa335e2f69057ca053",
+        "8e2663719a87c6b53ef9852a71e00e984cb5b051c488cd3c32f75243cd1c17de"
+      ]
+    },
+    "Hezekiah Jones - Borrowed Heart.stem": {
+      "artist": "Hezekiah Jones",
+      "title": "Borrowed Heart",
+      "artist_key": "hezekiahjones",
+      "flags": [],
+      "frames": 10644800,
+      "peaks_v_i_mix": [
+        0.5776988863945007,
+        0.8294481635093689,
+        0.9935447573661804
+      ],
+      "rms_v_i": [
+        0.05203680715156762,
+        0.09723367274273043
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "05bd0682e840e2fbf34624753325cae7889393953ad2390b5d668e93855c614e",
+        "68f442185e618443e4ff931b5d09d23c86ab2aa4fe94990ab90ce1ae6dffbbb8"
+      ]
+    },
+    "Triviul - Dorothy.stem": {
+      "artist": "Triviul",
+      "title": "Dorothy",
+      "artist_key": "triviul",
+      "flags": [
+        "official_musdb_test_artist"
+      ],
+      "frames": 8262488,
+      "peaks_v_i_mix": [
+        0.4594848155975342,
+        0.9676297903060913,
+        0.9936190247535706
+      ],
+      "rms_v_i": [
+        0.06416846094466902,
+        0.07525870717878928
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "bf704fcc730e132913a832706b353e12540ae51692c420d242f0ac17728ce680",
+        "211c87b5b25ea6e3642fc207dfa99abe3e978aea6c3413cb97f71385d3fac571"
+      ]
+    },
+    "Actions - South Of The Water.stem": {
+      "artist": "Actions",
+      "title": "South Of The Water",
+      "artist_key": "actions",
+      "flags": [
+        "legacy_validation_artist"
+      ],
+      "frames": 7788192,
+      "peaks_v_i_mix": [
+        0.47045502066612244,
+        0.945092499256134,
+        0.9930968284606934
+      ],
+      "rms_v_i": [
+        0.07979863667443671,
+        0.13442132015053102
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "e7194a98739601c9b369c8f32b9dad5433cbd3817e8b0b073a9720a78ccdca40",
+        "0f209ab867cf2bb489743c0591f9fc270188d6dca894d77bdf93a97b6b2469f7"
+      ]
+    },
+    "BigTroubles - Phantom.stem": {
+      "artist": "BigTroubles",
+      "title": "Phantom",
+      "artist_key": "bigtroubles",
+      "flags": [],
+      "frames": 6471058,
+      "peaks_v_i_mix": [
+        0.5911653637886047,
+        0.9431975483894348,
+        1.001304268836975
+      ],
+      "rms_v_i": [
+        0.05520035401631004,
+        0.17405733703001497
+      ],
+      "mix_overs": 1,
+      "decoded_sha256": [
+        "932e0969778bf7fd19f3082357c85f76ee502fe085bf7aeeb0ba2414be05d0ff",
+        "b7dddb37267dc3c4be404e61169188c3d09ed57dcd14f9f44e93666bb4c9d8d4"
+      ]
+    },
+    "Strand Of Oaks - Spacestation.stem": {
+      "artist": "Strand Of Oaks",
+      "title": "Spacestation",
+      "artist_key": "strandofoaks",
+      "flags": [],
+      "frames": 10745494,
+      "peaks_v_i_mix": [
+        0.4527149796485901,
+        0.7748848795890808,
+        0.9899481534957886
+      ],
+      "rms_v_i": [
+        0.049884737030827596,
+        0.0853266859604907
+      ],
+      "mix_overs": 0,
+      "decoded_sha256": [
+        "5de3af8dc200bdd6c7713183500d996b92f1d335dd432a6510d88e1fb22f794c",
+        "96f6e7db892c5c330a9812d3bf653c961ae84286173fb9531b7ede2c3ff6589e"
+      ]
+    }
+  }
+}

@@ -1,0 +1,365 @@
+{
+  "timestamp_utc": "2026-11-16T18:12:10.373853+00:00",
+  "checkpoint": {
+    "step": 24000,
+    "identity": "6a808d7c04d8cfd66027048ab62ef0b847c47e503bcc0444ef3e02ae79a565d7",
+    "bytes": 187323289,
+    "sha256": "bcad32866b37f98a19e1add45ae28c59f2740f88870fb0e6cad9a5fa021f1bef",
+    "file": "checkpoints/step_024000/state.pt",
+    "weights": "raw",
+    "vocal_sdr_db": 7.088375763547548,
+    "path": "C:\\Users\\pasha\\music_source_separation\\exp10_scratch\\runs\\exp10_seed909\\best_overall.pt",
+    "weight_tensor_sha256": {
+      "raw": "91174de2ea346d53a0c44eee787d9d7eed7b7e2351662de75564680e74737c15",
+      "ema": "72b7c89269a529286a31ec8926da2a909ed6bb522d4b14fcdbe95c70b2d22e61"
+    },
+    "qualification_status": "no_candidate_qualified"
+  },
+  "metadata_sha256": {
+    "dev_eval_20261114/frozen_panel.json": "7038edbfd89da55cbb0223343696e40b14c648ce683b94bc3ac490c1d65a4e7a",
+    "split_external_final.json": "65203d5aec22506ab71d8ecd847d834dcec293c7516fecda6296fbcc68bdb4d4"
+  },
+  "exp10_files_sha256": {
+    "config.json": "beccfd3902fd328c1cb3085565ec811be52685ac4351592d21e0608194d9778b",
+    "roster.json": "ec972e27252bcae2941392f6a3c1144333aee66e4066e87704c6f5f26bbf1fa5",
+    "train_exp10.py": "1e4a10494e8e3953323e3f737533298c62737f7b4d01e0db6bbceea70a200704",
+    "checkpoint.py": "7b37d126fd451b7ecfb7bfa57d571eaae05d074588c4bb6e91e2ff3f8f3f36a6",
+    "selection.py": "ffaa65ac7fdfd66654614ef54eb90251540ed34c798e4f8fda6e9a8fbe4fa41d",
+    "validation.py": "465ba1c007998a89be6aa0b123e074744c3a145fd184475cf6765b7e802259de",
+    "data.py": "5bc57ef5db5ca10f9d39c56f59fb8cd86bab9caa11007f7a2fc9b60f6c0dfa9f",
+    "exp09_core/audit.py": "4a477501dc2abb0ec8e49f0e2748b2142c8085be9070e718b8cbd0a8051f5723",
+    "exp09_core/chunking.py": "dc8bdced74bbaad327d8f09bdbfb5b72ba11e0805c6ef4e884630364962ba8ff",
+    "exp09_core/loader.py": "3a56540b97f6f5272fef680bc1a262ed30b6deccc439a940cd5a637b61770186",
+    "exp09_core/loss_candidates.py": "d61e1d8131ada6ac38679ed761c4bdb536e333c609a1f926ec1c6d0468b78e7f",
+    "exp09_core/metrics.py": "b5330f9d32566b0a45327300aa2a09454eac0f928fcbff27f3f1a4dceb043b8b",
+    "exp09_core/scratch_model.py": "497d7d63553e42b4ca37d64b9f932863b916d25732c5cd119a9f48dcd72b2724",
+    "exp09_core/scratch_train.py": "54f864259d7f2de4ed795461a63df2b5a58259b36d5623306bd3600aae9d94da",
+    "exp09_core/shard_plan.py": "d497e96a1e7f4de7885948f3fc72d5754914cbd948978ce67881363ccf5e550b"
+  },
+  "exp14_design_sha256": "7a02a60eb069f0a3b68fee6b01560a3a44f6c0ba1dcfe06d4c4b7cdecf6e703d",
+  "runner_sha256": "f5f043705b1bed602ea28a5c4c6d06ff88779bdcdb9707aa358428fef0953dbe",
+  "cache": {
+    "01c8ba69-8eee-485b-bab0-41a76f9e8892": {
+      "sha256": "c256353306e56c122fddbcf0007c2bf92f698a24dac903304adb175db2c95f13",
+      "bytes": 175636608
+    },
+    "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f": {
+      "sha256": "7975b83dcac35f6aad2aa10f0f1ec330fd56fe32828d6507e451458c6d42b192",
+      "bytes": 39854352
+    },
+    "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d": {
+      "sha256": "19a434006d8e2840b97606088c22e7d6f633f5a4404e5a3c0bf3c614a493ae4f",
+      "bytes": 113589136
+    },
+    "1ee489e8-55ad-4d4a-8277-24051b85c02d": {
+      "sha256": "e52ffb9be62d1b1348b06d5ce0a94dbff8fb306797e94dfa0c318d81b6a90ead",
+      "bytes": 135828112
+    },
+    "334ed0e5-1761-4ee9-9d39-a555eb9b64a0": {
+      "sha256": "fbf9d1d0c552187f95df90b1722f0b630b1df241a8f299d82036c5de0f4e93c3",
+      "bytes": 64754960
+    },
+    "378742ba-5ba8-44c2-9cfd-8a609decca57": {
+      "sha256": "1206ad14d770df687058398f732b2a696e0ec8bda21d080cd2e5886b2418c890",
+      "bytes": 64851184
+    },
+    "4999a0bf-a753-4e0e-85b1-690259dabf96": {
+      "sha256": "7f1f4fe329af662863d555a7ec98fb8b4d34ff10c85670c69a7b12df15e8d28a",
+      "bytes": 150637520
+    },
+    "793b98a0-c776-4943-87eb-b7e07e50f531": {
+      "sha256": "d888a4a59b813ab274849187c715eeee955a15cbc344d4355242e9424b64f0d9",
+      "bytes": 136886528
+    },
+    "810d7318-4c9e-4160-b147-bbdb65d41861": {
+      "sha256": "c2c474a8889dd3b1361331126d8e00fc2456d3011530413046e9971576ed7e13",
+      "bytes": 205354064
+    },
+    "8a6c9c1f-4865-404f-a805-1949de36a33c": {
+      "sha256": "9ea161186cb03c9eb946832c4d90d6a3e2213d487cc9a8930ffe4060f78942f2",
+      "bytes": 75499328
+    },
+    "9653a690-c28c-4e8f-962e-ff7ed18b8ee9": {
+      "sha256": "b41e3b912108a4e781e49f7f0d52b3f001cfd8a52f7131f1c4c9e5ab107bc353",
+      "bytes": 192628928
+    },
+    "b207da3d-4baf-485a-98e1-657602479b3a": {
+      "sha256": "95012ead02d27b5b1ed27050dc2eddc5302025d0b1ecc6f9f23de981ca2687a0",
+      "bytes": 205354064
+    },
+    "e1108928-9776-434c-bc57-c32dfdb7839c": {
+      "sha256": "d606456114b6453c6e16f88ff8223d0748e89b486312d2fd6c9888ada50a3eb5",
+      "bytes": 176400128
+    },
+    "e9336d31-c0df-4c91-be2b-7c4420c9cd34": {
+      "sha256": "49abec91e2955482d5f8285b11a62057b227821d98121c3e62c285e68f55d878",
+      "bytes": 130939328
+    },
+    "f0c565c5-fc73-4da1-b979-0fac0167f671": {
+      "sha256": "29f9afad2777dbc0fd2381dadeae8f01fd1bf5ebf41ff73dfc4c218662e44dd5",
+      "bytes": 42512528
+    },
+    "f4d79498-4ba0-4813-9b9e-986374242573": {
+      "sha256": "03a912612bb87f9ba804ebc40c487168db66ad634c29d34c5416fd75e35aca03",
+      "bytes": 162288128
+    }
+  },
+  "development": [
+    {
+      "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+      "title": "Get It Together",
+      "artist": "Horizon",
+      "artist_key": "horizon",
+      "frames": 10977280,
+      "reference_hashes": {
+        "mix": "9fafdc7bb51630b1eb29fc568f91d41900edc9053f630fd3734b74a144636773",
+        "vocals": "14aad09b77eb76f59c418a49ea80835429ca0d15cec42f0e19b2d64db91cba92",
+        "instrumental": "f928c64d3ae426cb702193152c6332b59bf5376f2f58bf295d8dc98a61b21ef0"
+      }
+    },
+    {
+      "uuid": "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+      "title": "Jack In The Box",
+      "artist": "Sunny SIde Up",
+      "artist_key": "sunnysideup",
+      "frames": 2490889,
+      "reference_hashes": {
+        "mix": "4f526d2d8d317858bb3db9d60fa8ccced4f09e997e6bfb9463fe24b72dd14d69",
+        "vocals": "d55afc769b2540093be396ca9acebabd4dd4386e824a95019ba93a1601226345",
+        "instrumental": "73c991d66d027b78df72aeaf786c72446ed75398614b75b94c12bed607c2a19e"
+      }
+    },
+    {
+      "uuid": "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+      "title": "Here We Go Loopty Loo",
+      "artist": "Sunny SIde Up",
+      "artist_key": "sunnysideup",
+      "frames": 7099313,
+      "reference_hashes": {
+        "mix": "b5ffc5cb53f29ce002ca56247abee5c40701d92ad551393aecf62beabb3d40c9",
+        "vocals": "d7036a9b007813735f164cc728db2cbba1551e143e2d46eb2ea767dc2ad3cb68",
+        "instrumental": "98891aa1d47c818b7e6810c448d2d6bf8c867aaf64f897b88eb7dd6615970aae"
+      }
+    },
+    {
+      "uuid": "1ee489e8-55ad-4d4a-8277-24051b85c02d",
+      "title": "Be OK",
+      "artist": "Strugzy ft. Mr Peabody",
+      "artist_key": "strugzy",
+      "frames": 8489249,
+      "reference_hashes": {
+        "mix": "1f1a60776a6874c4701e543d45d57ccf9ace555848903ff4690e138fd96b1cbe",
+        "vocals": "d58449f950c77ee5d847c4789378be4d50eb61bd7373656478a58b5f556bae7a",
+        "instrumental": "dfeb1d67e5d92eda4e3d7f87c8927d29ed74b29d621965969bbce3b812f6a37e"
+      }
+    },
+    {
+      "uuid": "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+      "title": "Little Tommy Tucker",
+      "artist": "Sunny SIde Up",
+      "artist_key": "sunnysideup",
+      "frames": 4047177,
+      "reference_hashes": {
+        "mix": "d93be251e119d8296a9ea9ca3300fa5accd9719abe9c1eefd7ad1fd5ce6bfe3a",
+        "vocals": "c6661d3fb1cdc1a57c95d0fe52409761bfd7a5654b28d6d2b493ecc8496c17bc",
+        "instrumental": "fdd5fad74e2764d080f257a09fe819a9f7f5c92d83437d0cdc92d167660bf525"
+      }
+    },
+    {
+      "uuid": "378742ba-5ba8-44c2-9cfd-8a609decca57",
+      "title": "Two Little Dickie Birds",
+      "artist": "Sunny SIde Up",
+      "artist_key": "sunnysideup",
+      "frames": 4053191,
+      "reference_hashes": {
+        "mix": "4b7ad4a1496ce9dbd6d851f1de1d4b1ed2ebf4e0a5701a7712ec935c2571103c",
+        "vocals": "c875d402ff74da03179a5f494841cf0deb4b1e06160d6dbdf1957bf1882d5cef",
+        "instrumental": "db72a1f24278044dd217c9781f4dc261ca06aba5a5d586a090fece44a41a0df0"
+      }
+    },
+    {
+      "uuid": "4999a0bf-a753-4e0e-85b1-690259dabf96",
+      "title": "Reach Out",
+      "artist": "Strugzy",
+      "artist_key": "strugzy",
+      "frames": 9414837,
+      "reference_hashes": {
+        "mix": "c8446bd853a6b4027b3e9baff72c6dce6a33395e01d797d44b770e37542fa9b2",
+        "vocals": "f47cb6190c083b8a4af396193d100b7f61adeba32ed64db0f0e682e4a8aad83d",
+        "instrumental": "ab4778b507b29016da4d7f8265bc99b7f36039af8babda4468220d58f944d088"
+      }
+    },
+    {
+      "uuid": "793b98a0-c776-4943-87eb-b7e07e50f531",
+      "title": "Mountains Of Madness",
+      "artist": "Evolving Habits",
+      "artist_key": "evolvinghabits",
+      "frames": 8555400,
+      "reference_hashes": {
+        "mix": "7fc2bd9b3b8ce0e4ef043503a1e31614ad6be20b1f0eddde3b774450bd953ca5",
+        "vocals": "68313699e7d292b4a6c6d2a28bce9c724ec85c98ab7e312c7f4853007da2c664",
+        "instrumental": "299ffed0bebac9e1ccd8a23699931a3b8c9db1966e321000f9fabfe0d07fc239"
+      }
+    },
+    {
+      "uuid": "810d7318-4c9e-4160-b147-bbdb65d41861",
+      "title": "Too Late",
+      "artist": "Horizon",
+      "artist_key": "horizon",
+      "frames": 12834621,
+      "reference_hashes": {
+        "mix": "f196d43c263937c2a1700e2c1b7afe7a7e1c5aa576a2c5cd1aebb9d19a505fdc",
+        "vocals": "3f5352795c8798f3ffacb2ce0a17b922b5e1c2cc05eb744d1a103f09b8989ad2",
+        "instrumental": "11533414edeb9484056090ba44c91e55e181546f97194a143790867e4a6740eb"
+      }
+    },
+    {
+      "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+      "title": "The Man In The Moon",
+      "artist": "Sunny SIde Up",
+      "artist_key": "sunnysideup",
+      "frames": 4718700,
+      "reference_hashes": {
+        "mix": "3855cf1571c15169df9ae8cccbe24c18a34f5c54004180ff0942f4713bcb8997",
+        "vocals": "01cd8b8bf3d0c23169cb86830440cc695c74c25cd5bd741d27f889aeec7d60cd",
+        "instrumental": "772a7b2c5cd8fecc962a6d33f7c59e0d1ae3b4432186edc8d1332f8d93bfdf21"
+      }
+    },
+    {
+      "uuid": "9653a690-c28c-4e8f-962e-ff7ed18b8ee9",
+      "title": "Fight The Feeling",
+      "artist": "ProRata",
+      "artist_key": "prorata",
+      "frames": 12039300,
+      "reference_hashes": {
+        "mix": "2b79ca2aef11af4e8b57b0195f998e3d50063fe9063535b8fa0b71f436751416",
+        "vocals": "41b3f85adfdf33661031ba6f4164bd385a6ac170325555c44f2976413a999d60",
+        "instrumental": "01035298a743a439bcb25c3164d66f9720c1ed855028fa03948e8167bdc25381"
+      }
+    },
+    {
+      "uuid": "b207da3d-4baf-485a-98e1-657602479b3a",
+      "title": "Up In The Air",
+      "artist": "Horizon",
+      "artist_key": "horizon",
+      "frames": 12834621,
+      "reference_hashes": {
+        "mix": "8d0502227310ed3320ade9b5583c0e2bda2b3e90a1d5f25c02ce781e41aade6f",
+        "vocals": "e782b08a326f374db4e4a23bee4f3fa7742957922f78cea8a57691e34d9d3538",
+        "instrumental": "d500edaf7257478c44674b2c0c519f24eb7884b97d2a76458bf3a8110835b221"
+      }
+    },
+    {
+      "uuid": "e1108928-9776-434c-bc57-c32dfdb7839c",
+      "title": "Dear You",
+      "artist": "HoundedSoul",
+      "artist_key": "houndedsoul",
+      "frames": 11025000,
+      "reference_hashes": {
+        "mix": "96740e4c582ff3c5d89bffa40b949273cf38bcdbfc4f7d6d00729a75107f8a6f",
+        "vocals": "ea55c80348f91ffca670975c7abafcc639e1a705f3c4d83c346bd2d463959466",
+        "instrumental": "95eba59148b49859e976e2ef7ac3d587ec25aae082f56997aae81b497731deba"
+      }
+    },
+    {
+      "uuid": "e9336d31-c0df-4c91-be2b-7c4420c9cd34",
+      "title": "Old Mother Hubbard",
+      "artist": "Sunny SIde Up",
+      "artist_key": "sunnysideup",
+      "frames": 8183700,
+      "reference_hashes": {
+        "mix": "a5af2a7b5da9924d369952d5447f4ea1f4ff7a70119bea87d1fac2ba5ebf446b",
+        "vocals": "85c1f588ceabb14faa6e475e807d1eae35615b0c52246fd4d17d0e768c362ba1",
+        "instrumental": "1ce9f8cf176479d199a0de395467e5afee164f5cdd35d75746cd09ef15a21002"
+      }
+    },
+    {
+      "uuid": "f0c565c5-fc73-4da1-b979-0fac0167f671",
+      "title": "Diddle Dumpling My Son John",
+      "artist": "Sunny SIde Up",
+      "artist_key": "sunnysideup",
+      "frames": 2657025,
+      "reference_hashes": {
+        "mix": "db13c96619f8a28aa76eef7ab8ab99c0ae37a4b77cab41fa2f6ba087a44dd23f",
+        "vocals": "9ffdf0f41c434605487d17cdd27c3e57e3e6222ecc5ce74e9aece64abde75800",
+        "instrumental": "84c6ed61d889c8a69c711f049349acc49302af075ac18a06f412accc38e1c959"
+      }
+    },
+    {
+      "uuid": "f4d79498-4ba0-4813-9b9e-986374242573",
+      "title": "Baby Let Me Hold You Tonight",
+      "artist": "Andy Bennett",
+      "artist_key": "andybennett",
+      "frames": 10143000,
+      "reference_hashes": {
+        "mix": "11210ee9ce27b7264cba7bbb9144d499747a698fcaffcaeb5d7f6ea4587cc231",
+        "vocals": "3811596efd172d6e2f3f3e8104da842b40c4ce40ad940a0243c75ec09b67ee23",
+        "instrumental": "0b3aa36743af11ca956961df7c777858649eb7e9bc6b738e284640abc62eb55b"
+      }
+    }
+  ],
+  "artist_groups": 7,
+  "final_holdout_access": "External and sealed. Only admitted development UUIDs are readable by this runner.",
+  "validation": {
+    "precision": "FP32",
+    "interval": 1000,
+    "segment_frames": 176400,
+    "hop_frames": 88200,
+    "window": "positive Hann",
+    "activity_dbfs": -45,
+    "side_activity_dbfs": -50,
+    "sample_rate": 44100,
+    "songs": 16,
+    "artists": 7
+  },
+  "arm_order_weights_hop_seconds": [
+    [
+      "raw",
+      2
+    ],
+    [
+      "raw",
+      1
+    ],
+    [
+      "ema",
+      1
+    ],
+    [
+      "ema",
+      2
+    ]
+  ],
+  "runtime": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "python": "3.13.5",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "cudnn": 90701,
+    "gpu": "NVIDIA GeForce RTX 3080 Ti",
+    "compute_capability": [
+      8,
+      6
+    ],
+    "driver": [
+      "591.86"
+    ],
+    "device_index": 0,
+    "numpy": "2.5.4",
+    "soundfile": "0.14.0",
+    "libsndfile": "1.2.2",
+    "threads": 4,
+    "cublas_workspace": ":4096:8",
+    "deterministic": true,
+    "attention_backends": [
+      "EFFICIENT_ATTENTION",
+      "MATH"
+    ]
+  },
+  "gpu_memory_preflight_bytes": {
+    "free": 11607736320,
+    "total": 12884377600
+  },
+  "disk_free_bytes": 140798427136,
+  "synthetic_overlap_add": "pass"
+}

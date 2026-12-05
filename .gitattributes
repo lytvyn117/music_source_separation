@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+exp22_capacity_bleed_fix/runs/exp22_seed909/best_ema.pt filter=lfs diff=lfs merge=lfs -text
+exp22_capacity_bleed_fix/runs/exp22_seed909/steps.jsonl filter=lfs diff=lfs merge=lfs -text

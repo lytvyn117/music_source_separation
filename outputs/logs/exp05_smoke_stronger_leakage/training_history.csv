@@ -1,0 +1,2 @@
+epoch,lr,train_composite,train_leakage,train_total,train_linear_l1,train_log_l1,train_wav_l1,val_baseline_l1,val_composite_loss,val_base_composite_loss,val_leakage_loss,val_total_loss,val_log_l1,val_wav_l1,peak_vram_mb,epoch_sec
+2,7e-06,0.601956,0.006006,0.619975,0.212913,0.09221,0.033547,0.253103,0.706424,0.691906,0.004839,0.706424,0.102996,0.037261,5461.2,6.33

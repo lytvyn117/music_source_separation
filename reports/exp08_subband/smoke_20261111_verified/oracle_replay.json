@@ -1,0 +1,234 @@
+{
+  "paired_delta": {
+    "vocal_sdr": 9.630656023718034,
+    "instrumental_sdr": 10.105008361635592,
+    "bleed": -0.12059836877182376
+  },
+  "rows": [
+    {
+      "track": "Meaxic - You Listen.stem",
+      "start_sample": 1390719,
+      "exp04": {
+        "vocal_sdr": 6.052993131649047,
+        "instrumental_sdr": 24.1915675711071,
+        "bleed": 0.2241653098953885
+      },
+      "bounded": {
+        "vocal_sdr": 13.406351333073003,
+        "instrumental_sdr": 33.31242909647657,
+        "bleed": 0.0966808612569093
+      }
+    },
+    {
+      "track": "Night Panther - Fire.stem",
+      "start_sample": 1281482,
+      "exp04": {
+        "vocal_sdr": 10.806307636989342,
+        "instrumental_sdr": 7.687946372272311,
+        "bleed": 0.06264324622239491
+      },
+      "bounded": {
+        "vocal_sdr": 19.29571056765328,
+        "instrumental_sdr": 17.680494475601648,
+        "bleed": 0.02138275742666892
+      }
+    },
+    {
+      "track": "James May - Dont Let Go.stem",
+      "start_sample": 9892268,
+      "exp04": {
+        "vocal_sdr": 6.002693346421682,
+        "instrumental_sdr": 16.240575129480362,
+        "bleed": 0.2064145460075634
+      },
+      "bounded": {
+        "vocal_sdr": 16.172335844179035,
+        "instrumental_sdr": 28.147268560948547,
+        "bleed": 0.05871280638412803
+      }
+    },
+    {
+      "track": "Clara Berry And Wooldog - Stella.stem",
+      "start_sample": 311579,
+      "exp04": {
+        "vocal_sdr": null,
+        "instrumental_sdr": 37.257878868233014,
+        "bleed": 0.22549240580541288
+      },
+      "bounded": {
+        "vocal_sdr": null,
+        "instrumental_sdr": 43.45939330535268,
+        "bleed": 0.07067187055891411
+      }
+    },
+    {
+      "track": "Music Delta - Rockabilly.stem",
+      "start_sample": 640411,
+      "exp04": {
+        "vocal_sdr": 11.078917649872329,
+        "instrumental_sdr": 12.501104629837613,
+        "bleed": 0.10825036828363228
+      },
+      "bounded": {
+        "vocal_sdr": 20.494301932258914,
+        "instrumental_sdr": 21.26742280134026,
+        "bleed": 0.028403455694090623
+      }
+    },
+    {
+      "track": "Helado Negro - Mitad Del Mundo.stem",
+      "start_sample": 4251147,
+      "exp04": {
+        "vocal_sdr": 15.150898621588329,
+        "instrumental_sdr": 10.934996288409788,
+        "bleed": 0.05806004433466083
+      },
+      "bounded": {
+        "vocal_sdr": 26.50708814634303,
+        "instrumental_sdr": 21.977676397204974,
+        "bleed": 0.007593679934794701
+      }
+    },
+    {
+      "track": "Matthew Entwistle - Dont You Ever.stem",
+      "start_sample": 1168268,
+      "exp04": {
+        "vocal_sdr": 7.8798852126756795,
+        "instrumental_sdr": 11.676167873240093,
+        "bleed": 0.23553394424131693
+      },
+      "bounded": {
+        "vocal_sdr": 17.510541236393713,
+        "instrumental_sdr": 21.238236059184807,
+        "bleed": 0.03849786394783754
+      }
+    },
+    {
+      "track": "Music Delta - Country2.stem",
+      "start_sample": 203104,
+      "exp04": {
+        "vocal_sdr": 15.09174487930179,
+        "instrumental_sdr": 15.859946588623984,
+        "bleed": 0.04599338243803931
+      },
+      "bounded": {
+        "vocal_sdr": 24.562892141187046,
+        "instrumental_sdr": 26.140650306515326,
+        "bleed": 0.010252766076129264
+      }
+    },
+    {
+      "track": "Skelpolu - Human Mistakes.stem",
+      "start_sample": 12685944,
+      "exp04": {
+        "vocal_sdr": 4.091577619715824,
+        "instrumental_sdr": 12.046717599917702,
+        "bleed": 0.30082849120156946
+      },
+      "bounded": {
+        "vocal_sdr": 14.281490248014038,
+        "instrumental_sdr": 23.11103884889964,
+        "bleed": 0.1011848744719894
+      }
+    },
+    {
+      "track": "Hezekiah Jones - Borrowed Heart.stem",
+      "start_sample": 1802268,
+      "exp04": {
+        "vocal_sdr": 8.241650774634968,
+        "instrumental_sdr": 9.328500859809893,
+        "bleed": 0.15470957999779905
+      },
+      "bounded": {
+        "vocal_sdr": 16.104024641614007,
+        "instrumental_sdr": 18.495525720084657,
+        "bleed": 0.051482627374940484
+      }
+    },
+    {
+      "track": "Sweet Lights - You Let Me Down.stem",
+      "start_sample": 10965316,
+      "exp04": {
+        "vocal_sdr": 5.738490465303392,
+        "instrumental_sdr": 6.259841408342865,
+        "bleed": 0.21631221766142694
+      },
+      "bounded": {
+        "vocal_sdr": 15.404530762267715,
+        "instrumental_sdr": 15.342728458694339,
+        "bleed": 0.06987930967728594
+      }
+    },
+    {
+      "track": "Faces On Film - Waiting For Ga.stem",
+      "start_sample": 2321406,
+      "exp04": {
+        "vocal_sdr": 4.261205216680966,
+        "instrumental_sdr": 8.306385372147208,
+        "bleed": 0.35066311418950447
+      },
+      "bounded": {
+        "vocal_sdr": 12.626496700741603,
+        "instrumental_sdr": 18.637520664806864,
+        "bleed": 0.08856597874435561
+      }
+    },
+    {
+      "track": "Actions - One Minute Smile.stem",
+      "start_sample": 4527402,
+      "exp04": {
+        "vocal_sdr": 8.845166216129549,
+        "instrumental_sdr": 9.718711484662911,
+        "bleed": 0.14017796576501876
+      },
+      "bounded": {
+        "vocal_sdr": 19.410027621643017,
+        "instrumental_sdr": 20.058619109303294,
+        "bleed": 0.026465676859850427
+      }
+    },
+    {
+      "track": "Invisible Familiars - Disturbing Wildlife.stem",
+      "start_sample": 3258608,
+      "exp04": {
+        "vocal_sdr": 14.19160522000067,
+        "instrumental_sdr": 19.80377041797556,
+        "bleed": 0.04844663220393629
+      },
+      "bounded": {
+        "vocal_sdr": 23.56938374659908,
+        "instrumental_sdr": 29.127484150951588,
+        "bleed": 0.014259744314288744
+      }
+    },
+    {
+      "track": "Atlantis Bound - It Was My Fault For Waiting.stem",
+      "start_sample": 9513267,
+      "exp04": {
+        "vocal_sdr": 10.244549890412618,
+        "instrumental_sdr": 13.334191847754633,
+        "bleed": 0.1135863088558525
+      },
+      "bounded": {
+        "vocal_sdr": 20.81833265862644,
+        "instrumental_sdr": 24.257885494423665,
+        "bleed": 0.0192910852665996
+      }
+    },
+    {
+      "track": "Meaxic - Take A Step.stem",
+      "start_sample": 9511530,
+      "exp04": {
+        "vocal_sdr": 5.694965742371528,
+        "instrumental_sdr": 9.949301042136632,
+        "bleed": 0.19911327444308324
+      },
+      "bounded": {
+        "vocal_sdr": 16.5403945873977,
+        "instrumental_sdr": 20.16676966207848,
+        "bleed": 0.0430696707215969
+      }
+    }
+  ],
+  "passed": true
+}

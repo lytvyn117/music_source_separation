@@ -1,0 +1,808 @@
+{
+  "platform": "Windows-11-10.0.26100-SP0",
+  "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+  "python": "3.13.5",
+  "numpy": "2.5.4",
+  "soundfile": "0.14.0",
+  "libsndfile": "1.2.2",
+  "budget_bytes": 4294967296,
+  "peak_reserved_payload_bytes": 864903256,
+  "raw_wav_bytes": 1552112784,
+  "compressed_wav_bytes": 1013107971,
+  "strict_failures": [
+    {
+      "uuid": "1f98fe4d-26c7-460f-9f68-33964bc4d8d3",
+      "artist": "Modified Freq",
+      "title": "Demise Of Bruno",
+      "genre": "rock",
+      "strict_error": "Unsupported format or length in moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/drums/de388cd2-653e-4430-abc2-55d2cabbf73d.wav: 44100 Hz, 2 ch, 8847360 frames, PCM_24; first 8820000"
+    }
+  ],
+  "verified": [
+    {
+      "uuid": "7dd515b0-e218-425d-b8bf-a75056237d6a",
+      "artist": "Firefly",
+      "title": "Gloria's Swan Song",
+      "genre": "musical_theatre",
+      "frames": 6438600,
+      "duration_seconds": 146.0,
+      "tracks": [
+        {
+          "wav": "moisesdb/moisesdb_v0.1/7dd515b0-e218-425d-b8bf-a75056237d6a/piano/e3798f98-4d6b-4bbd-b9bf-6ae317875a6f.wav",
+          "stem": "piano",
+          "frames": 6438600,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.43651700019836426,
+          "samples": 12877200,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 36180,
+          "last_active_frame": 6438570
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/7dd515b0-e218-425d-b8bf-a75056237d6a/vocals/08d531b2-ebd6-4584-b045-1e3052ebffc9.wav",
+          "stem": "vocals",
+          "frames": 6438600,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.3055001497268677,
+          "samples": 12877200,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 271027,
+          "last_active_frame": 6256927
+        }
+      ],
+      "length_policy": "strict",
+      "frame_length_spread": 0,
+      "timing": {
+        "stage_seconds": 1.4852191000245512,
+        "zip_to_temporary_wav_seconds": 0.3187868003733456
+      },
+      "cache_bytes": 103017728,
+      "peak_reserved_bytes": 347745346,
+      "reconstruction_max_abs": 0.0,
+      "reconstruction_windows": [
+        [
+          0,
+          4096
+        ],
+        [
+          3217252,
+          4096
+        ],
+        [
+          6112778,
+          4096
+        ]
+      ],
+      "signals": {
+        "vocals": {
+          "peak": 0.3055001497268677,
+          "samples": 12877200,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 271027,
+          "last_active_frame": 6256927
+        },
+        "instrumental": {
+          "peak": 0.43651700019836426,
+          "samples": 12877200,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 36180,
+          "last_active_frame": 6438570
+        },
+        "mixture": {
+          "peak": 0.7377719879150391,
+          "samples": 12877200,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 36180,
+          "last_active_frame": 6438570
+        }
+      }
+    },
+    {
+      "uuid": "78ef22ce-472f-4f82-8656-16df73b9465f",
+      "artist": "Centenary",
+      "title": "Know Without Knowing",
+      "genre": "rock",
+      "frames": 8027781,
+      "duration_seconds": 182.03585034013605,
+      "tracks": [
+        {
+          "wav": "moisesdb/moisesdb_v0.1/78ef22ce-472f-4f82-8656-16df73b9465f/drums/beb29dc2-bb25-45c5-bf77-7e4c10e64b6f.wav",
+          "stem": "drums",
+          "frames": 8027781,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.526323676109314,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 323165,
+          "last_active_frame": 7851798
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/78ef22ce-472f-4f82-8656-16df73b9465f/drums/5f5bffd4-751c-45d8-b661-7b13a8fdb657.wav",
+          "stem": "drums",
+          "frames": 8027781,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.468170166015625,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 98,
+          "last_active_frame": 8025172
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/78ef22ce-472f-4f82-8656-16df73b9465f/drums/e7f60bfc-f986-4097-851f-132bcff5a9ba.wav",
+          "stem": "drums",
+          "frames": 8027781,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.342041015625,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 95,
+          "last_active_frame": 8026797
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/78ef22ce-472f-4f82-8656-16df73b9465f/vocals/b7c34503-aedd-4098-87f3-38eed8e80e0f.wav",
+          "stem": "vocals",
+          "frames": 8027781,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.3671875,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 782734,
+          "last_active_frame": 7749905
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/78ef22ce-472f-4f82-8656-16df73b9465f/wind/173981af-a135-4fa7-ad72-1d78c7c36f11.wav",
+          "stem": "wind",
+          "frames": 8027781,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.334991455078125,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 323490,
+          "last_active_frame": 7882333
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/78ef22ce-472f-4f82-8656-16df73b9465f/guitar/0c73c482-9cbb-417e-bdbc-f083782dc35a.wav",
+          "stem": "guitar",
+          "frames": 8027781,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.334991455078125,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 8818,
+          "last_active_frame": 7886336
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/78ef22ce-472f-4f82-8656-16df73b9465f/bass/19ef1d12-693b-4285-afa1-71baf630a2ab.wav",
+          "stem": "bass",
+          "frames": 8027781,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.334991455078125,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 322720,
+          "last_active_frame": 7870278
+        }
+      ],
+      "length_policy": "strict",
+      "frame_length_spread": 0,
+      "timing": {
+        "stage_seconds": 4.272667500190437,
+        "zip_to_temporary_wav_seconds": 1.3461499991826713
+      },
+      "cache_bytes": 128444624,
+      "peak_reserved_bytes": 536591536,
+      "reconstruction_max_abs": 0.0,
+      "reconstruction_windows": [
+        [
+          0,
+          4096
+        ],
+        [
+          4011842,
+          4096
+        ],
+        [
+          7622500,
+          4096
+        ]
+      ],
+      "signals": {
+        "vocals": {
+          "peak": 0.3671875,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 782734,
+          "last_active_frame": 7749905
+        },
+        "instrumental": {
+          "peak": 0.9909853935241699,
+          "samples": 16055562,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 95,
+          "last_active_frame": 8026797
+        },
+        "mixture": {
+          "peak": 1.041369915008545,
+          "samples": 16055562,
+          "samples_over_full_scale": 2,
+          "samples_at_or_over_full_scale": 2,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 95,
+          "last_active_frame": 8026797
+        }
+      }
+    },
+    {
+      "uuid": "a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd",
+      "artist": "Rivum",
+      "title": "Hating On Me",
+      "genre": "rap",
+      "frames": 9807410,
+      "duration_seconds": 222.3902494331066,
+      "tracks": [
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/piano/e4ef2dcf-45d9-4f35-b248-ff143c1b962a.wav",
+          "stem": "piano",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.12075603008270264,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 848783,
+          "last_active_frame": 9726637
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/bowed_strings/6897baaa-b548-4ee3-9035-43b3ba7c3b52.wav",
+          "stem": "bowed_strings",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.09423446655273438,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1746875,
+          "last_active_frame": 9729098
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/drums/07048947-83ef-4885-afcb-7a6f1f0abc3b.wav",
+          "stem": "drums",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.1625220775604248,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1745357,
+          "last_active_frame": 9672756
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/drums/cfb5079c-481c-4ccd-8004-cde142809656.wav",
+          "stem": "drums",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.4271697998046875,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 13552,
+          "last_active_frame": 9681537
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/drums/47c2bcb2-3f45-49c9-aeec-c0a8975f5ae0.wav",
+          "stem": "drums",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.17105889320373535,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1745389,
+          "last_active_frame": 9652937
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/drums/d32b0d65-2b78-4491-a96c-cc1eae8965ce.wav",
+          "stem": "drums",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.3461116552352905,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1743629,
+          "last_active_frame": 9682111
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/drums/2e61c6fa-1d11-4f29-b19c-65e7a3e34a7a.wav",
+          "stem": "drums",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.16157662868499756,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1744012,
+          "last_active_frame": 9675912
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/vocals/8c6aede4-fa86-4b7b-b670-caea96238bba.wav",
+          "stem": "vocals",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.2999851703643799,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1767845,
+          "last_active_frame": 9015393
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/vocals/082097eb-c142-419d-a3a6-f502c3872c1d.wav",
+          "stem": "vocals",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.1738119125366211,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1760306,
+          "last_active_frame": 9016410
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/other/94f18417-97c7-4699-83b6-6f78e683f28f.wav",
+          "stem": "other",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.16789937019348145,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 9678,
+          "last_active_frame": 9726512
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/guitar/1ae686be-b783-4150-a0a3-b0cb7b0ed9a9.wav",
+          "stem": "guitar",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.14604604244232178,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 41252,
+          "last_active_frame": 9010474
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/guitar/aebf409b-bdca-4af9-92e1-468cfb0eab35.wav",
+          "stem": "guitar",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.11014986038208008,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 61974,
+          "last_active_frame": 8904856
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd/bass/6de76146-f1b0-4f8e-bc85-7597c2532a24.wav",
+          "stem": "bass",
+          "frames": 9807410,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158794358,
+          "peak": 0.06103253364562988,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1746671,
+          "last_active_frame": 8903163
+        }
+      ],
+      "length_policy": "strict",
+      "frame_length_spread": 0,
+      "timing": {
+        "stage_seconds": 8.666091900318861,
+        "zip_to_temporary_wav_seconds": 3.079473300371319
+      },
+      "cache_bytes": 156918688,
+      "peak_reserved_bytes": 761151398,
+      "reconstruction_max_abs": 0.0,
+      "reconstruction_windows": [
+        [
+          0,
+          4096
+        ],
+        [
+          4901657,
+          4096
+        ],
+        [
+          9313148,
+          4096
+        ]
+      ],
+      "signals": {
+        "vocals": {
+          "peak": 0.3115379810333252,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 1760306,
+          "last_active_frame": 9025268
+        },
+        "instrumental": {
+          "peak": 0.545458197593689,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 9323,
+          "last_active_frame": 9731133
+        },
+        "mixture": {
+          "peak": 0.6398266553878784,
+          "samples": 19614820,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 9562,
+          "last_active_frame": 9731133
+        }
+      }
+    },
+    {
+      "uuid": "1f98fe4d-26c7-460f-9f68-33964bc4d8d3",
+      "artist": "Modified Freq",
+      "title": "Demise Of Bruno",
+      "genre": "rock",
+      "frames": 8820000,
+      "duration_seconds": 200.0,
+      "tracks": [
+        {
+          "wav": "moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/drums/5895d3be-fd9b-4fa1-bc99-2c1bc56ca807.wav",
+          "stem": "drums",
+          "frames": 8820000,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.560269832611084,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 30119,
+          "last_active_frame": 8758819
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/drums/722950e3-0c35-487e-bbf3-f23c7ff09f25.wav",
+          "stem": "drums",
+          "frames": 8820000,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.1731882095336914,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 607557,
+          "last_active_frame": 8819031
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/drums/de388cd2-653e-4430-abc2-55d2cabbf73d.wav",
+          "stem": "drums",
+          "frames": 8847360,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.09773814678192139,
+          "samples": 17694720,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 30119,
+          "last_active_frame": 8820047
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/vocals/b1cb99f6-c10a-488c-9ec5-b68b24f2807b.wav",
+          "stem": "vocals",
+          "frames": 8820000,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.2013012170791626,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 733114,
+          "last_active_frame": 8819595
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/vocals/e9d5da80-3ac0-46bb-a62f-ee423d74a7e7.wav",
+          "stem": "vocals",
+          "frames": 8820000,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.13812506198883057,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 725574,
+          "last_active_frame": 7236313
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/guitar/c1ee77ca-b7de-4d30-af6d-54bfee608396.wav",
+          "stem": "guitar",
+          "frames": 8820000,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.21845948696136475,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 148845,
+          "last_active_frame": 8766937
+        },
+        {
+          "wav": "moisesdb/moisesdb_v0.1/1f98fe4d-26c7-460f-9f68-33964bc4d8d3/bass/733d6965-2c61-4da2-bd67-1ef2c34347b2.wav",
+          "stem": "bass",
+          "frames": 8820000,
+          "rate": 44100,
+          "channels": 2,
+          "subtype": "PCM_24",
+          "bwf_start": 158760000,
+          "peak": 0.10457766056060791,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 691615,
+          "last_active_frame": 8723600
+        }
+      ],
+      "length_policy": "common_span",
+      "frame_length_spread": 27360,
+      "timing": {
+        "stage_seconds": 5.006702300161123,
+        "zip_to_temporary_wav_seconds": 1.6525036003440619
+      },
+      "cache_bytes": 141120128,
+      "peak_reserved_bytes": 864903256,
+      "reconstruction_max_abs": 0.0,
+      "reconstruction_windows": [
+        [
+          0,
+          4096
+        ],
+        [
+          4407952,
+          4096
+        ],
+        [
+          8375108,
+          4096
+        ]
+      ],
+      "signals": {
+        "vocals": {
+          "peak": 0.2013012170791626,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 725574,
+          "last_active_frame": 8819595
+        },
+        "instrumental": {
+          "peak": 0.614922046661377,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 30119,
+          "last_active_frame": 8819999
+        },
+        "mixture": {
+          "peak": 0.7051453590393066,
+          "samples": 17640000,
+          "samples_over_full_scale": 0,
+          "samples_at_or_over_full_scale": 0,
+          "pcm_rail_samples": 0,
+          "first_active_frame": 30119,
+          "last_active_frame": 8819999
+        }
+      }
+    }
+  ],
+  "stage_without_qc_repeat": [
+    {
+      "uuid": "7dd515b0-e218-425d-b8bf-a75056237d6a",
+      "frames": 6438600,
+      "cache_bytes": 103017728,
+      "timing": {
+        "stage_seconds": 0.9170050998218358,
+        "zip_to_temporary_wav_seconds": 0.3564564003609121
+      }
+    },
+    {
+      "uuid": "78ef22ce-472f-4f82-8656-16df73b9465f",
+      "frames": 8027781,
+      "cache_bytes": 128444624,
+      "timing": {
+        "stage_seconds": 2.229437400121242,
+        "zip_to_temporary_wav_seconds": 1.2412623008713126
+      }
+    },
+    {
+      "uuid": "a199697c-3cdc-47c7-a9c7-c1b07dd6c9dd",
+      "frames": 9807410,
+      "cache_bytes": 156918688,
+      "timing": {
+        "stage_seconds": 4.811654299963266,
+        "zip_to_temporary_wav_seconds": 2.951069699600339
+      }
+    },
+    {
+      "uuid": "1f98fe4d-26c7-460f-9f68-33964bc4d8d3",
+      "frames": 8820000,
+      "cache_bytes": 141120128,
+      "timing": {
+        "stage_seconds": 2.817439899779856,
+        "zip_to_temporary_wav_seconds": 1.56951260054484
+      }
+    }
+  ],
+  "warm_random_reads": [
+    {
+      "windows": 384,
+      "warmup_windows": 32,
+      "seconds_per_window_audio": 4,
+      "elapsed_seconds": 0.510831699706614,
+      "windows_per_second": 751.7152913974264,
+      "reference_MiB_per_second": 2023.3547577286686,
+      "latency_ms_p50": 1.2257001362740993,
+      "latency_ms_p95": 1.9815647276118387,
+      "checksum": -1.7841315269470215
+    },
+    {
+      "windows": 384,
+      "warmup_windows": 32,
+      "seconds_per_window_audio": 4,
+      "elapsed_seconds": 0.5138516998849809,
+      "windows_per_second": 747.2973235000554,
+      "reference_MiB_per_second": 2011.4631327119414,
+      "latency_ms_p50": 1.2072499375790358,
+      "latency_ms_p95": 2.139459992758929,
+      "checksum": 3.824863910675049
+    },
+    {
+      "windows": 384,
+      "warmup_windows": 32,
+      "seconds_per_window_audio": 4,
+      "elapsed_seconds": 0.5167371002025902,
+      "windows_per_second": 743.1245015104397,
+      "reference_MiB_per_second": 2000.2313547735835,
+      "latency_ms_p50": 1.2204998638480902,
+      "latency_ms_p95": 2.1662200801074505,
+      "checksum": 2.679063558578491
+    }
+  ]
+}

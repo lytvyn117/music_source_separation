@@ -1,0 +1,22 @@
+{"prelaunch": {"free_disk_gib": 253.8720703125, "gpu": "NVIDIA GeForce RTX 3080 Ti", "free_vram_gib": 10.810546875, "total_vram_gib": 11.99951171875}, "protected_checkpoints": 36, "configuration": {"epochs": 30, "samples_per_epoch": 2000, "batch_size": 4, "lr": 0.0003, "patience": 8, "max_hours": 3.0, "snapshot_every": 10, "min_free_disk_gib": 15.0, "max_reserved_gib": 10.5, "seed": 42}, "weights": {"complex": 1.0, "waveform_l1": 0.667601, "mr_stft": 0.070409, "leakage": 0.008311}}
+Initial/resumed weighted validation objective 0.0504794
+Epoch 01/30 step 100/500 loss 0.032436
+Epoch 01/30 step 200/500 loss 0.034553
+Epoch 01/30 step 300/500 loss 0.034584
+Training stopped: {'reason': 'safety_stop', 'message': 'PilotSafetyStop: active_amplification_change_db 3.3730 exceeds 3 dB', 'last_stage': {'epoch': 1, 'batch': 368, 'phase': 'training'}, 'elapsed_seconds': 114.57115529989824, 'latest_completed_epoch': 0, 'best_epoch': 0, 'peak_allocated_gib': 5.675886154174805, 'peak_reserved_gib': 6.228515625, 'protected_checkpoints_unchanged': True}
+Evaluation 01/15 James May - On The Line.stem: vocal SDR delta +0.000 dB
+Evaluation 02/15 James May - If You Say.stem: vocal SDR delta +0.000 dB
+Evaluation 03/15 Traffic Experiment - Once More (With Feeling).stem: vocal SDR delta +0.000 dB
+Evaluation 04/15 ANiMAL - Easy Tiger.stem: vocal SDR delta +0.000 dB
+Evaluation 05/15 Music Delta - Rock.stem: vocal SDR delta +0.000 dB
+Evaluation 06/15 Lushlife - Toynbee Suite.stem: vocal SDR delta +0.000 dB
+Evaluation 07/15 Actions - Devil_s Words.stem: vocal SDR delta +0.000 dB
+Evaluation 08/15 Patrick Talbot - Set Me Free.stem: vocal SDR delta +0.000 dB
+Evaluation 09/15 Bill Chudziak - Children Of No-one.stem: vocal SDR delta +0.000 dB
+Evaluation 10/15 Spike Mullings - Mike_s Sulking.stem: vocal SDR delta +0.000 dB
+Evaluation 11/15 Remember December - C U Next Time.stem: vocal SDR delta +0.000 dB
+Evaluation 12/15 ANiMAL - Rockshow.stem: vocal SDR delta +0.000 dB
+Evaluation 13/15 Music Delta - Beatles.stem: vocal SDR delta +0.000 dB
+Evaluation 14/15 Music Delta - Britpop.stem: vocal SDR delta +0.000 dB
+Evaluation 15/15 Port St Willow - Stay Even.stem: vocal SDR delta +0.000 dB
+Evaluation finished. Protected checkpoints unchanged: True

@@ -1,0 +1,317 @@
+{
+  "False": {
+    "deterministic_algorithms": false,
+    "restore": [
+      {
+        "restore_model": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        },
+        "restore_optimizer": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        }
+      },
+      {
+        "restore_model": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        },
+        "restore_optimizer": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        }
+      }
+    ],
+    "direct_vs_reload": {
+      "model": {
+        "different_tensors": 22,
+        "max_abs": 1.259148120880127e-06,
+        "by_tensor": {
+          "//refinement.stem.0.weight": 1.259148120880127e-06,
+          "//refinement.stem.0.bias": 2.2165477275848389e-07,
+          "//refinement.stem.1.weight": 1.1920928955078125e-07,
+          "//refinement.stem.1.bias": 2.1420419216156006e-08,
+          "//refinement.blocks.0.depthwise.weight": 3.725290298461914e-07,
+          "//refinement.blocks.0.depthwise.bias": 1.4901161193847656e-08,
+          "//refinement.blocks.0.pointwise.weight": 2.384185791015625e-07,
+          "//refinement.blocks.0.pointwise.bias": 9.685754776000977e-08,
+          "//refinement.blocks.0.norm.bias": 4.598405212163925e-08,
+          "//refinement.blocks.1.depthwise.weight": 8.940696716308594e-08,
+          "//refinement.blocks.1.depthwise.bias": 5.960464477539063e-08,
+          "//refinement.blocks.1.pointwise.weight": 3.725290298461914e-07,
+          "//refinement.blocks.1.pointwise.bias": 2.682209014892578e-07,
+          "//refinement.blocks.1.norm.bias": 6.170012056827545e-09,
+          "//refinement.blocks.2.depthwise.weight": 8.940696716308594e-08,
+          "//refinement.blocks.2.depthwise.bias": 2.9802322387695312e-08,
+          "//refinement.blocks.2.pointwise.weight": 1.7136335372924805e-07,
+          "//refinement.blocks.2.pointwise.bias": 1.7881393432617188e-07,
+          "//refinement.blocks.2.norm.bias": 2.10711732506752e-08,
+          "//refinement.blocks.3.depthwise.weight": 1.3783574104309082e-07,
+          "//refinement.blocks.3.pointwise.weight": 1.1175870895385742e-07,
+          "//refinement.blocks.3.norm.bias": 8.731149137020111e-09
+        }
+      },
+      "optimizer": {
+        "different_tensors": 52,
+        "max_abs": 4.768298822455108e-08,
+        "by_tensor": {
+          "//state/0/exp_avg": 4.768298822455108e-08,
+          "//state/0/exp_avg_sq": 7.662620538084752e-14,
+          "//state/1/exp_avg": 5.9606009017443284e-09,
+          "//state/1/exp_avg_sq": 9.55683557464504e-16,
+          "//state/2/exp_avg": 2.801243681460619e-10,
+          "//state/2/exp_avg_sq": 8.413408858487514e-17,
+          "//state/3/exp_avg": 2.3237589630298316e-10,
+          "//state/3/exp_avg_sq": 7.426784881525705e-17,
+          "//state/4/exp_avg": 1.4900933820172213e-09,
+          "//state/4/exp_avg_sq": 9.25942536620511e-17,
+          "//state/5/exp_avg": 2.9801867640344426e-09,
+          "//state/5/exp_avg_sq": 3.188570826644088e-16,
+          "//state/6/exp_avg": 1.1921201803488657e-08,
+          "//state/6/exp_avg_sq": 4.163770023213331e-15,
+          "//state/7/exp_avg": 1.8627588360686786e-10,
+          "//state/7/exp_avg_sq": 1.3220066724271493e-18,
+          "//state/8/exp_avg": 5.297806637827307e-11,
+          "//state/8/exp_avg_sq": 2.0166160408230382e-17,
+          "//state/9/exp_avg": 6.036771083017811e-11,
+          "//state/9/exp_avg_sq": 5.1228552649940085e-18,
+          "//state/10/exp_avg": 1.4901502254360821e-09,
+          "//state/10/exp_avg_sq": 7.660565974967892e-17,
+          "//state/11/exp_avg": 1.4900933820172213e-09,
+          "//state/11/exp_avg_sq": 1.0946714997135676e-16,
+          "//state/12/exp_avg": 5.9606009017443284e-09,
+          "//state/12/exp_avg_sq": 9.841032069107802e-16,
+          "//state/13/exp_avg": 7.450609018633259e-10,
+          "//state/13/exp_avg_sq": 1.7041879382282896e-17,
+          "//state/14/exp_avg": 1.1368683772161603e-11,
+          "//state/14/exp_avg_sq": 2.791820594150174e-18,
+          "//state/15/exp_avg": 1.750777300912887e-11,
+          "//state/15/exp_avg_sq": 1.782157321023048e-18,
+          "//state/16/exp_avg": 1.8624746189743746e-10,
+          "//state/16/exp_avg_sq": 1.3078188705606397e-18,
+          "//state/17/exp_avg": 1.8626167275215266e-10,
+          "//state/17/exp_avg_sq": 1.7520876513955203e-18,
+          "//state/18/exp_avg": 2.9801867640344426e-09,
+          "//state/18/exp_avg_sq": 2.6378977669751225e-16,
+          "//state/19/exp_avg": 3.725233455043053e-10,
+          "//state/19/exp_avg_sq": 6.4808608376794655e-18,
+          "//state/20/exp_avg": 5.002220859751105e-12,
+          "//state/20/exp_avg_sq": 8.131516293641283e-19,
+          "//state/21/exp_avg": 7.190692485892214e-12,
+          "//state/21/exp_avg_sq": 2.981555974335137e-19,
+          "//state/22/exp_avg": 2.9801867640344426e-09,
+          "//state/22/exp_avg_sq": 4.272095372771789e-16,
+          "//state/24/exp_avg": 9.313794180343393e-11,
+          "//state/24/exp_avg_sq": 4.432099896508127e-19,
+          "//state/26/exp_avg": 3.183231456205249e-12,
+          "//state/26/exp_avg_sq": 7.589415207398531e-19,
+          "//state/27/exp_avg": 4.604316927725449e-12,
+          "//state/27/exp_avg_sq": 2.1006417091906648e-19
+        }
+      },
+      "gradients": {
+        "different_tensors": 26,
+        "max_abs": 4.76837158203125e-07,
+        "by_tensor": {
+          "//stem.0.weight": 4.76837158203125e-07,
+          "//stem.0.bias": 5.960464477539063e-08,
+          "//stem.1.weight": 2.800334186758846e-09,
+          "//stem.1.bias": 2.3246684577316046e-09,
+          "//blocks.0.depthwise.weight": 1.4901161193847656e-08,
+          "//blocks.0.depthwise.bias": 2.9802322387695312e-08,
+          "//blocks.0.pointwise.weight": 1.1920928955078125e-07,
+          "//blocks.0.pointwise.bias": 1.862645149230957e-09,
+          "//blocks.0.norm.weight": 5.293259164318442e-10,
+          "//blocks.0.norm.bias": 6.039044819772243e-10,
+          "//blocks.1.depthwise.weight": 1.4901161193847656e-08,
+          "//blocks.1.depthwise.bias": 1.4901161193847656e-08,
+          "//blocks.1.pointwise.weight": 5.960464477539063e-08,
+          "//blocks.1.pointwise.bias": 7.450580596923828e-09,
+          "//blocks.1.norm.weight": 1.1459633242338896e-10,
+          "//blocks.1.norm.bias": 1.7507773009128869e-10,
+          "//blocks.2.depthwise.weight": 1.862645149230957e-09,
+          "//blocks.2.depthwise.bias": 1.862645149230957e-09,
+          "//blocks.2.pointwise.weight": 2.9802322387695312e-08,
+          "//blocks.2.pointwise.bias": 3.725290298461914e-09,
+          "//blocks.2.norm.weight": 5.047695594839752e-11,
+          "//blocks.2.norm.bias": 7.185008144006133e-11,
+          "//blocks.3.depthwise.weight": 2.9802322387695312e-08,
+          "//blocks.3.pointwise.weight": 9.313225746154785e-10,
+          "//blocks.3.norm.weight": 3.2741809263825417e-11,
+          "//blocks.3.norm.bias": 4.5702108764089644e-11
+        }
+      },
+      "objective_delta": 0.0
+    },
+    "reload_vs_reload": {
+      "model": {
+        "different_tensors": 16,
+        "max_abs": 5.662441253662109e-07,
+        "by_tensor": {
+          "//refinement.stem.0.weight": 5.662441253662109e-07,
+          "//refinement.stem.0.bias": 2.2165477275848389e-07,
+          "//refinement.stem.1.weight": 1.1920928955078125e-07,
+          "//refinement.stem.1.bias": 4.516914486885071e-08,
+          "//refinement.blocks.0.depthwise.weight": 7.450580596923828e-08,
+          "//refinement.blocks.0.pointwise.weight": 2.1606683731079102e-07,
+          "//refinement.blocks.0.norm.bias": 2.4330802261829376e-08,
+          "//refinement.blocks.1.depthwise.weight": 6.705522537231445e-08,
+          "//refinement.blocks.1.depthwise.bias": 1.4901161193847656e-08,
+          "//refinement.blocks.1.pointwise.weight": 3.725290298461914e-07,
+          "//refinement.blocks.1.pointwise.bias": 2.1979212760925293e-07,
+          "//refinement.blocks.1.norm.bias": 4.773028194904327e-09,
+          "//refinement.blocks.2.depthwise.bias": 2.9802322387695312e-08,
+          "//refinement.blocks.2.pointwise.weight": 1.341104507446289e-07,
+          "//refinement.blocks.2.norm.bias": 3.6452547647058964e-09,
+          "//refinement.blocks.3.norm.bias": 1.280568540096283e-09
+        }
+      },
+      "optimizer": {
+        "different_tensors": 42,
+        "max_abs": 4.768298822455108e-08,
+        "by_tensor": {
+          "//state/0/exp_avg": 4.768298822455108e-08,
+          "//state/0/exp_avg_sq": 7.662620538084752e-14,
+          "//state/1/exp_avg": 1.192074705613777e-08,
+          "//state/1/exp_avg_sq": 4.135363926294211e-15,
+          "//state/2/exp_avg": 2.0691004465334117e-10,
+          "//state/2/exp_avg_sq": 7.32920668600201e-17,
+          "//state/3/exp_avg": 1.673470251262188e-10,
+          "//state/3/exp_avg_sq": 5.3505377212159644e-17,
+          "//state/4/exp_avg": 1.4900933820172213e-09,
+          "//state/4/exp_avg_sq": 9.25942536620511e-17,
+          "//state/6/exp_avg": 2.980414137709886e-09,
+          "//state/6/exp_avg_sq": 4.058981883242607e-16,
+          "//state/8/exp_avg": 3.8198777474462986e-11,
+          "//state/8/exp_avg_sq": 1.0462550964485118e-17,
+          "//state/9/exp_avg": 5.468336894409731e-11,
+          "//state/9/exp_avg_sq": 3.550762114890027e-18,
+          "//state/10/exp_avg": 1.4901502254360821e-09,
+          "//state/10/exp_avg_sq": 7.660565974967892e-17,
+          "//state/11/exp_avg": 1.4900933820172213e-09,
+          "//state/11/exp_avg_sq": 1.0946714997135676e-16,
+          "//state/12/exp_avg": 7.450609018633259e-10,
+          "//state/12/exp_avg_sq": 1.948429888569067e-17,
+          "//state/13/exp_avg": 3.725233455043053e-10,
+          "//state/13/exp_avg_sq": 6.813533027713592e-18,
+          "//state/14/exp_avg": 1.1141310096718371e-11,
+          "//state/14/exp_avg_sq": 1.0842021724855044e-18,
+          "//state/15/exp_avg": 1.0743406164692715e-11,
+          "//state/15/exp_avg_sq": 6.572975670693371e-19,
+          "//state/17/exp_avg": 1.8626167275215266e-10,
+          "//state/17/exp_avg_sq": 1.7520876513955203e-18,
+          "//state/18/exp_avg": 3.725233455043053e-10,
+          "//state/18/exp_avg_sq": 3.7887783730684854e-18,
+          "//state/20/exp_avg": 6.821210263296962e-13,
+          "//state/20/exp_avg_sq": 9.486769009248164e-20,
+          "//state/21/exp_avg": 2.4158453015843406e-12,
+          "//state/21/exp_avg_sq": 6.776263578034403e-20,
+          "//state/24/exp_avg": 5.8264504332328215e-12,
+          "//state/24/exp_avg_sq": 1.0587911840678754e-21,
+          "//state/26/exp_avg": 3.410605131648481e-13,
+          "//state/26/exp_avg_sq": 2.0328790734103208e-20,
+          "//state/27/exp_avg": 5.471179065352771e-13,
+          "//state/27/exp_avg_sq": 3.3881317890172014e-20
+        }
+      },
+      "gradients": {
+        "different_tensors": 21,
+        "max_abs": 4.76837158203125e-07,
+        "by_tensor": {
+          "//stem.0.weight": 4.76837158203125e-07,
+          "//stem.0.bias": 1.1920928955078125e-07,
+          "//stem.1.weight": 2.0691004465334117e-09,
+          "//stem.1.bias": 1.673470251262188e-09,
+          "//blocks.0.depthwise.weight": 1.4901161193847656e-08,
+          "//blocks.0.pointwise.weight": 2.9802322387695312e-08,
+          "//blocks.0.norm.weight": 3.828972694464028e-10,
+          "//blocks.0.norm.bias": 5.466063157655299e-10,
+          "//blocks.1.depthwise.weight": 1.4901161193847656e-08,
+          "//blocks.1.depthwise.bias": 1.4901161193847656e-08,
+          "//blocks.1.pointwise.weight": 7.450580596923828e-09,
+          "//blocks.1.pointwise.bias": 3.725290298461914e-09,
+          "//blocks.1.norm.weight": 1.1141310096718371e-10,
+          "//blocks.1.norm.bias": 1.0754774848464876e-10,
+          "//blocks.2.depthwise.bias": 1.862645149230957e-09,
+          "//blocks.2.pointwise.weight": 3.725290298461914e-09,
+          "//blocks.2.norm.weight": 7.73070496506989e-12,
+          "//blocks.2.norm.bias": 2.3987922759260982e-11,
+          "//blocks.3.pointwise.weight": 5.820766091346741e-11,
+          "//blocks.3.norm.weight": 2.9558577807620168e-12,
+          "//blocks.3.norm.bias": 5.4569682106375694e-12
+        }
+      },
+      "objective_delta": 0.0
+    }
+  },
+  "True": {
+    "deterministic_algorithms": true,
+    "restore": [
+      {
+        "restore_model": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        },
+        "restore_optimizer": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        }
+      },
+      {
+        "restore_model": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        },
+        "restore_optimizer": {
+          "different_tensors": 0,
+          "max_abs": 0.0,
+          "by_tensor": {}
+        }
+      }
+    ],
+    "direct_vs_reload": {
+      "model": {
+        "different_tensors": 0,
+        "max_abs": 0.0,
+        "by_tensor": {}
+      },
+      "optimizer": {
+        "different_tensors": 0,
+        "max_abs": 0.0,
+        "by_tensor": {}
+      },
+      "gradients": {
+        "different_tensors": 0,
+        "max_abs": 0.0,
+        "by_tensor": {}
+      },
+      "objective_delta": 0.0
+    },
+    "reload_vs_reload": {
+      "model": {
+        "different_tensors": 0,
+        "max_abs": 0.0,
+        "by_tensor": {}
+      },
+      "optimizer": {
+        "different_tensors": 0,
+        "max_abs": 0.0,
+        "by_tensor": {}
+      },
+      "gradients": {
+        "different_tensors": 0,
+        "max_abs": 0.0,
+        "by_tensor": {}
+      },
+      "objective_delta": 0.0
+    }
+  }
+}

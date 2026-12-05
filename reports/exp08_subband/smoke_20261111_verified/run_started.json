@@ -1,0 +1,13 @@
+{
+  "config": {
+    "seed": 42,
+    "lr": 0.0003,
+    "microbatch": 2,
+    "accumulation": 4,
+    "samples_per_epoch": 2048,
+    "epochs": 60,
+    "bf16": true
+  },
+  "torch": "2.7.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti"
+}

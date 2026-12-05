@@ -1,0 +1,12 @@
+{
+  "latest": {
+    "step": 1,
+    "identity": "79f444a7bcb36fb8bcf95abb02acf9f36e46f73664cf7e14b644ac28c71f80d3",
+    "bytes": 187197657,
+    "sha256": "b77295189eeaaafa9a534460e45cb0369984fe3d6e9ce8c8a4aeb1ac16f14008",
+    "file": "checkpoints/step_000001/state.pt"
+  },
+  "qualification_status": "validation_pending",
+  "best_overall": null,
+  "best_qualified": null
+}

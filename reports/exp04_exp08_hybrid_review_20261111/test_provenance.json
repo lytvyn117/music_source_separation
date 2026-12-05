@@ -1,0 +1,59 @@
+{
+  "official_folder_count": 50,
+  "official_ids_exposed_by_archived_reports": 10,
+  "reports_with_official_ids": [
+    {
+      "report": "reports/tables/baseline_test_10tracks_summary.json",
+      "checkpoint": "C:\\Users\\pasha\\music_source_separation\\models\\checkpoints\\best_model.pt",
+      "official_track_ids": [
+        "AM Contra - Heart Peripheral.stem",
+        "Al James - Schoolboy Facination.stem",
+        "Angels In Amplifiers - I_m Alright.stem",
+        "Arise - Run Run Run.stem",
+        "BKS - Bulldozer.stem",
+        "BKS - Too Much.stem",
+        "Ben Carrigan - We_ll Talk About It All Tonight.stem",
+        "Bobby Nobody - Stitch Up.stem",
+        "Buitraker - Revo X.stem",
+        "Carlos Gonzalez - A Place For Us.stem"
+      ]
+    },
+    {
+      "report": "reports/tables/smoke_test_summary.json",
+      "checkpoint": "C:\\Users\\pasha\\music_source_separation\\models\\checkpoints\\best_model.pt",
+      "official_track_ids": [
+        "AM Contra - Heart Peripheral.stem",
+        "Al James - Schoolboy Facination.stem"
+      ]
+    }
+  ],
+  "exp04_initialization_lineage": [
+    {
+      "record": "outputs/logs/exp04_asymmetric_leakage/experiment_config.json",
+      "init_weights": "models\\experiments\\exp03_low_lr_finetune\\best.pt",
+      "selection_metric": "val_total_loss"
+    },
+    {
+      "record": "outputs/logs/exp03_low_lr_finetune/experiment_config.json",
+      "init_weights": "models\\experiments\\exp02_finetune_stage2\\best.pt",
+      "selection_metric": null
+    },
+    {
+      "record": "outputs/logs/exp02_finetune_stage2/experiment_config.json",
+      "init_weights": "models\\experiments\\exp01_finetune_composite_remix\\best.pt",
+      "selection_metric": null
+    },
+    {
+      "record": "outputs/logs/exp01_finetune_composite_remix/experiment_config.json",
+      "init_weights": "models\\checkpoints\\best_model.pt",
+      "selection_metric": null
+    }
+  ],
+  "documented_selected_exp04_split": "frozen 15-song development validation",
+  "exp08_initialization": "from scratch on the frozen 85-song training split",
+  "hybrid_selection": "one preregistered fixed blend on development validation",
+  "untouched_full_50": false,
+  "historical_selection_influence": "unresolved",
+  "official_audio_decoded_for_this_review": false,
+  "official_evaluation_run": false
+}

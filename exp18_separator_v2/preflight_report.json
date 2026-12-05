@@ -1,0 +1,43 @@
+{
+  "generated_utc": "2026-11-29T17:27:34.554719+00:00",
+  "development_cache_count": 16,
+  "song0_uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+  "song0_mixture_residual": 7.450580596923828e-09,
+  "smoke": {
+    "initial_model_sha256": "fe7f3f41588e15b3644cb109be20a33c9e3cbd6d77f136ee27be82f6dc7efe10",
+    "model_parameters": 15209508,
+    "staged_song_uuid": "8e2d0c5c-6764-4d74-a740-391d7931ffd7",
+    "first_shard_group": 2,
+    "step_times_s": [
+      1.5606599999591708,
+      0.850583599996753,
+      0.8916149999713525,
+      0.8961089999647811
+    ],
+    "mean_warm_step_s": 0.8794358666442955,
+    "losses": [
+      1.0487531144171953,
+      0.526539302431047,
+      0.007876270750784897,
+      0.5009626857936382
+    ],
+    "lrs": [
+      3.594e-06,
+      4.1879999999999995e-06,
+      4.781999999999999e-06,
+      5.375999999999999e-06
+    ],
+    "ema_decays": [
+      0.18181818181818182,
+      0.25,
+      0.3076923076923077,
+      0.35714285714285715
+    ],
+    "peak_allocated_gib": 2.6594982147216797,
+    "peak_reserved_gib": 3.736328125,
+    "resume_parity_sha256": "9ec5ab4b3e8d99e9ee93d2b756a61ce4d90038be6f6222acc55537967f64c6d0",
+    "resume_ema_parity_sha256": "f266f3477ec7c66687a3d415dc433c9353c177fb76357dbb52e3aad13bb8bbe6",
+    "estimated_6k_train_hours": 1.4657264444071592,
+    "estimated_6k_total_hours": 1.865726444407159
+  }
+}

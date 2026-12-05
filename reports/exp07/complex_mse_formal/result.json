@@ -1,0 +1,3212 @@
+{
+  "configuration": {
+    "epochs": 30,
+    "samples_per_epoch": 2000,
+    "batch_size": 4,
+    "lr": 0.0003,
+    "patience": 8,
+    "max_hours": 3.0,
+    "snapshot_every": 10,
+    "min_free_disk_gib": 15.0,
+    "max_reserved_gib": 10.5,
+    "seed": 42
+  },
+  "weights": {
+    "complex": 1.0,
+    "waveform_l1": 0.667601,
+    "mr_stft": 0.070409,
+    "leakage": 0.008311
+  },
+  "failures": [
+    "PreflightFailure: Resume mismatch: {'parameters_and_buffers_exact': False, 'optimizer_exact': False, 'scheduler_exact': True, 'rng_draws_exact': True, 'objective_exact': True, 'initial_immutable': True, 'saved_history_exact': True}"
+  ],
+  "memory": {
+    "calibration": {
+      "allocated_gib": 5.182385444641113,
+      "reserved_gib": 5.51171875
+    },
+    "learnability": {
+      "allocated_gib": 5.054411888122559,
+      "reserved_gib": 6.009765625
+    }
+  },
+  "environment": {
+    "free_disk_gib": 254.0232696533203,
+    "gpu": "NVIDIA GeForce RTX 3080 Ti"
+  },
+  "oracle": {
+    "passed": true,
+    "vocal_paired_median_gain_db": 23.938314889404474,
+    "vocal_wins": 15,
+    "instrumental_median_gain_db": 21.391286438632648,
+    "failures": []
+  },
+  "projected_targets": {
+    "complex_ratio": 0.21336714923381805,
+    "waveform_peak_error": 4.172325134277344e-07,
+    "waveform_nrmse_pct": 2.4753461807360956e-05
+  },
+  "initialization": {
+    "vocals": {
+      "max_abs": 1.1920928955078125e-07,
+      "nrmse_pct": 1.5202146636723154e-05
+    },
+    "instrumental": {
+      "max_abs": 1.7881393432617188e-07,
+      "nrmse_pct": 1.5187508867186196e-05
+    },
+    "complex_max_error_to_bound": 0.13197514414787292
+  },
+  "recalibration": {
+    "weights": {
+      "complex": 1.0,
+      "waveform_l1": 0.6676005839397118,
+      "mr_stft": 0.07040896039409637,
+      "leakage": 0.00831127998736429
+    },
+    "raw_gradient_norms": {
+      "complex": 0.019551844336092472,
+      "waveform_l1": 0.007321684854105115,
+      "mr_stft": 0.06942242942750454,
+      "leakage": 0.23524468392133713
+    },
+    "remeasured_weighted_gradient_norms": {
+      "complex": 0.019551844336092472,
+      "waveform_l1": 0.0048880260437726974,
+      "mr_stft": 0.00488906807731837,
+      "leakage": 0.0019553359015844762
+    },
+    "complex_share": 0.6249735605778145
+  },
+  "approved_weight_gradient_check": {
+    "weighted_gradient_norms": {
+      "complex": 0.019551844336092472,
+      "waveform_l1": 0.004888000665232539,
+      "mr_stft": 0.00488908018451184,
+      "leakage": 0.001955309824552387
+    },
+    "complex_share": 0.6249743466509399
+  },
+  "learnability": {
+    "passed": true,
+    "failures": [],
+    "initial": {
+      "loss": {
+        "complex": 0.03947578743100166,
+        "waveform_l1": 0.030584894120693207,
+        "mr_stft": 0.21588991582393646,
+        "leakage": 0.08704393357038498,
+        "total": 0.07581830769777298
+      },
+      "segments": [
+        {
+          "vocal_sdr_projected": 7.816293758683938,
+          "instrumental_sdr_projected": 12.634317306654841,
+          "vocal_sdr_original": 7.821289619104974,
+          "instrumental_sdr_original": 12.57365145951374,
+          "normalized_residual_rmse": 0.2087457776069641,
+          "remaining_normalized_ideal_rmse_fraction": 1.0,
+          "predicted_to_ideal_rms": 0.0,
+          "vocal_to_inst_bleed_coeff": 0.202298473146016,
+          "vocal_to_inst_bleed_energy_pct": 4.092467223720936,
+          "inst_to_vocal_bleed_coeff": 0.05426506536043789,
+          "inst_to_vocal_bleed_energy_pct": 0.2944697318572596
+        },
+        {
+          "vocal_sdr_projected": 10.246569073040352,
+          "instrumental_sdr_projected": 10.665219461724975,
+          "vocal_sdr_original": 10.244258767114275,
+          "instrumental_sdr_original": 10.65041133393021,
+          "normalized_residual_rmse": 0.2196715623140335,
+          "remaining_normalized_ideal_rmse_fraction": 1.0,
+          "predicted_to_ideal_rms": 0.0,
+          "vocal_to_inst_bleed_coeff": 0.10625961002922396,
+          "vocal_to_inst_bleed_energy_pct": 1.1291104723562753,
+          "inst_to_vocal_bleed_coeff": 0.07643917760538388,
+          "inst_to_vocal_bleed_energy_pct": 0.5842947872987421
+        },
+        {
+          "vocal_sdr_projected": 3.311469148872272,
+          "instrumental_sdr_projected": 6.161180769083358,
+          "vocal_sdr_original": 3.3089991550377174,
+          "instrumental_sdr_original": 6.153485768408053,
+          "normalized_residual_rmse": 0.4022596776485443,
+          "remaining_normalized_ideal_rmse_fraction": 0.9999999403953552,
+          "predicted_to_ideal_rms": 0.0,
+          "vocal_to_inst_bleed_coeff": 0.5334995143603317,
+          "vocal_to_inst_bleed_energy_pct": 28.462173182270977,
+          "inst_to_vocal_bleed_coeff": 0.12360685542765669,
+          "inst_to_vocal_bleed_energy_pct": 1.5278654708713622
+        },
+        {
+          "vocal_sdr_projected": 11.57968114665707,
+          "instrumental_sdr_projected": 5.08452370334026,
+          "vocal_sdr_original": 11.57202864792976,
+          "instrumental_sdr_original": 5.082614616874959,
+          "normalized_residual_rmse": 0.2493252456188202,
+          "remaining_normalized_ideal_rmse_fraction": 1.0000001192092896,
+          "predicted_to_ideal_rms": 0.0,
+          "vocal_to_inst_bleed_coeff": 0.09743063622160104,
+          "vocal_to_inst_bleed_energy_pct": 0.9492728874545957,
+          "inst_to_vocal_bleed_coeff": 0.30622222593362813,
+          "inst_to_vocal_bleed_energy_pct": 9.3772051655746
+        }
+      ],
+      "stability": {
+        "correction_magnitude_ratio": 0.0,
+        "correction_energy_ratio": 0.0,
+        "complex_max_abs": 7.62939453125e-06,
+        "complex_max_error_to_bound": 0.16229815781116486,
+        "complex_violations": 0,
+        "waveform_max_abs": 4.172325134277344e-07,
+        "waveform_nrmse_pct": 2.4540942384349225e-05,
+        "waveform_peak": 0.7333789467811584,
+        "clipped_samples": 0,
+        "clipped_sample_pct": 0.0,
+        "mixture_output_gain_db": -1.0354389132771757e-06,
+        "nonfinite_count": 0,
+        "spectral_amplification_vs_v0_max": 1.0,
+        "spectral_amplification_vs_v0_p95": 1.0,
+        "spectral_amplification_vs_v0_p99": 1.0,
+        "spectral_amplification_vs_mixture_max": 0.9993748664855957,
+        "spectral_amplification_vs_mixture_p95": 0.935702383518219,
+        "spectral_amplification_vs_mixture_p99": 0.9799326658248901,
+        "spectral_amplification_active_bin_count": 1948250,
+        "vocal_output_gain_db": -1.256887674331665,
+        "instrumental_output_gain_db": -0.2622440755367279
+      }
+    },
+    "final": {
+      "loss": {
+        "complex": 0.028751317411661148,
+        "waveform_l1": 0.02546287141740322,
+        "mr_stft": 0.2016141712665558,
+        "leakage": 0.03669437766075134,
+        "total": 0.06025077775120735
+      },
+      "segments": [
+        {
+          "vocal_sdr_projected": 7.831378849901947,
+          "instrumental_sdr_projected": 12.649402392146289,
+          "vocal_sdr_original": 7.835090955581498,
+          "instrumental_sdr_original": 12.589791396798999,
+          "normalized_residual_rmse": 0.21120710670948029,
+          "remaining_normalized_ideal_rmse_fraction": 1.0117909908294678,
+          "predicted_to_ideal_rms": 0.22266250848770142,
+          "vocal_to_inst_bleed_coeff": 0.19150852749642844,
+          "vocal_to_inst_bleed_energy_pct": 3.6675516103850287,
+          "inst_to_vocal_bleed_coeff": 0.06054827937557605,
+          "inst_to_vocal_bleed_energy_pct": 0.36660941353428084
+        },
+        {
+          "vocal_sdr_projected": 12.019763175920065,
+          "instrumental_sdr_projected": 12.438413552931692,
+          "vocal_sdr_original": 12.015942708784692,
+          "instrumental_sdr_original": 12.413812303487141,
+          "normalized_residual_rmse": 0.19141554832458496,
+          "remaining_normalized_ideal_rmse_fraction": 0.8713715672492981,
+          "predicted_to_ideal_rms": 0.5510515570640564,
+          "vocal_to_inst_bleed_coeff": 0.05682373605126931,
+          "vocal_to_inst_bleed_energy_pct": 0.32289369788243233,
+          "inst_to_vocal_bleed_coeff": 0.07926220043574865,
+          "inst_to_vocal_bleed_energy_pct": 0.6282496417916793
+        },
+        {
+          "vocal_sdr_projected": 5.314544515042579,
+          "instrumental_sdr_projected": 8.164256130045288,
+          "vocal_sdr_original": 5.311893389836157,
+          "instrumental_sdr_original": 8.14742720340448,
+          "normalized_residual_rmse": 0.3322243094444275,
+          "remaining_normalized_ideal_rmse_fraction": 0.8258950710296631,
+          "predicted_to_ideal_rms": 0.551870584487915,
+          "vocal_to_inst_bleed_coeff": 0.3216296184910682,
+          "vocal_to_inst_bleed_energy_pct": 10.344561149071009,
+          "inst_to_vocal_bleed_coeff": 0.1424041261777426,
+          "inst_to_vocal_bleed_energy_pct": 2.027893515244643
+        },
+        {
+          "vocal_sdr_projected": 14.362804844345664,
+          "instrumental_sdr_projected": 7.867647391615325,
+          "vocal_sdr_original": 14.349910357066328,
+          "instrumental_sdr_original": 7.860682662353668,
+          "normalized_residual_rmse": 0.19593162834644318,
+          "remaining_normalized_ideal_rmse_fraction": 0.7858476042747498,
+          "predicted_to_ideal_rms": 0.6592018008232117,
+          "vocal_to_inst_bleed_coeff": 0.04623008505835345,
+          "vocal_to_inst_bleed_energy_pct": 0.21372207645025948,
+          "inst_to_vocal_bleed_coeff": 0.1625385427909061,
+          "inst_to_vocal_bleed_energy_pct": 2.641877789259121
+        }
+      ],
+      "stability": {
+        "correction_magnitude_ratio": 0.35633793473243713,
+        "correction_energy_ratio": 0.07124035805463791,
+        "complex_max_abs": 1.52587890625e-05,
+        "complex_max_error_to_bound": 0.18091152608394623,
+        "complex_violations": 0,
+        "waveform_max_abs": 4.172325134277344e-07,
+        "waveform_nrmse_pct": 2.457455161122635e-05,
+        "waveform_peak": 0.7311540246009827,
+        "clipped_samples": 0,
+        "clipped_sample_pct": 0.0,
+        "mixture_output_gain_db": -1.0354389132771757e-06,
+        "nonfinite_count": 0,
+        "spectral_amplification_vs_v0_max": 145.49710083007812,
+        "spectral_amplification_vs_v0_p95": 3.039236307144165,
+        "spectral_amplification_vs_v0_p99": 8.34658145904541,
+        "spectral_amplification_vs_mixture_max": 29.14205551147461,
+        "spectral_amplification_vs_mixture_p95": 1.001993179321289,
+        "spectral_amplification_vs_mixture_p99": 1.2094284296035767,
+        "spectral_amplification_active_bin_count": 1948250,
+        "vocal_output_gain_db": -0.7062157392501831,
+        "instrumental_output_gain_db": -0.47094640135765076
+      }
+    },
+    "mse_reduction_pct": 27.167209870317187,
+    "total_reduction_pct": 20.532679268734057,
+    "normalized_rmse_reduction_pct": 14.657870820044094,
+    "projected_vocal_sdr_gains_db": [
+      0.015085091218009161,
+      1.7731941028797138,
+      2.003075366170307,
+      2.7831236976885947
+    ],
+    "wins": 3,
+    "frozen_backbone_verified": true,
+    "per_parameter": {
+      "1": {
+        "stem.0.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 9.58877535595093e-06,
+          "before_parameter_l2": 3.217825174331665,
+          "displacement_l2": 9.58877535595093e-06
+        },
+        "stem.0.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 8.647959930385696e-07,
+          "before_parameter_l2": 0.2901245355606079,
+          "displacement_l2": 8.647959930385696e-07
+        },
+        "stem.1.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.685873940004967e-05,
+          "before_parameter_l2": 5.656854152679443,
+          "displacement_l2": 1.685873940004967e-05
+        },
+        "stem.1.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 0.0,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0
+        },
+        "blocks.0.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 9.93027879303554e-06,
+          "before_parameter_l2": 3.3326735496520996,
+          "displacement_l2": 9.93027879303554e-06
+        },
+        "blocks.0.depthwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 3.0874771255184896e-06,
+          "before_parameter_l2": 1.0347070693969727,
+          "displacement_l2": 3.0874771255184896e-06
+        },
+        "blocks.0.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 9.841835890256334e-06,
+          "before_parameter_l2": 3.30328106880188,
+          "displacement_l2": 9.841835890256334e-06
+        },
+        "blocks.0.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.7676342167760595e-06,
+          "before_parameter_l2": 0.5955997705459595,
+          "displacement_l2": 1.7676342167760595e-06
+        },
+        "blocks.0.norm.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.685873940004967e-05,
+          "before_parameter_l2": 5.656854152679443,
+          "displacement_l2": 1.685873940004967e-05
+        },
+        "blocks.0.norm.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 0.0,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0
+        },
+        "blocks.1.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.0196047696808819e-05,
+          "before_parameter_l2": 3.4233760833740234,
+          "displacement_l2": 1.0196047696808819e-05
+        },
+        "blocks.1.depthwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 2.9952907425467856e-06,
+          "before_parameter_l2": 1.0068564414978027,
+          "displacement_l2": 2.9952907425467856e-06
+        },
+        "blocks.1.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 9.721071364765521e-06,
+          "before_parameter_l2": 3.2616286277770996,
+          "displacement_l2": 9.721071364765521e-06
+        },
+        "blocks.1.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.7599533066459117e-06,
+          "before_parameter_l2": 0.5936034917831421,
+          "displacement_l2": 1.7599533066459117e-06
+        },
+        "blocks.1.norm.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.685873940004967e-05,
+          "before_parameter_l2": 5.656854152679443,
+          "displacement_l2": 1.685873940004967e-05
+        },
+        "blocks.1.norm.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 0.0,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0
+        },
+        "blocks.2.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 9.637009497964755e-06,
+          "before_parameter_l2": 3.2345354557037354,
+          "displacement_l2": 9.637009497964755e-06
+        },
+        "blocks.2.depthwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 3.4948516258737072e-06,
+          "before_parameter_l2": 1.1738243103027344,
+          "displacement_l2": 3.4948516258737072e-06
+        },
+        "blocks.2.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 9.841939572652336e-06,
+          "before_parameter_l2": 3.3024003505706787,
+          "displacement_l2": 9.841939572652336e-06
+        },
+        "blocks.2.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.7702018340060022e-06,
+          "before_parameter_l2": 0.5945940613746643,
+          "displacement_l2": 1.7702018340060022e-06
+        },
+        "blocks.2.norm.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.685873940004967e-05,
+          "before_parameter_l2": 5.656854152679443,
+          "displacement_l2": 1.685873940004967e-05
+        },
+        "blocks.2.norm.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 0.0,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0
+        },
+        "blocks.3.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.0005464901041705e-05,
+          "before_parameter_l2": 3.356267213821411,
+          "displacement_l2": 1.0005464901041705e-05
+        },
+        "blocks.3.depthwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 3.5842201668856433e-06,
+          "before_parameter_l2": 1.2049702405929565,
+          "displacement_l2": 3.5842201668856433e-06
+        },
+        "blocks.3.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 9.75282455328852e-06,
+          "before_parameter_l2": 3.272454023361206,
+          "displacement_l2": 9.75282455328852e-06
+        },
+        "blocks.3.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.7944248611456715e-06,
+          "before_parameter_l2": 0.6038817167282104,
+          "displacement_l2": 1.7944248611456715e-06
+        },
+        "blocks.3.norm.weight": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 1.685873940004967e-05,
+          "before_parameter_l2": 5.656854152679443,
+          "displacement_l2": 1.685873940004967e-05
+        },
+        "blocks.3.norm.bias": {
+          "gradient_l2_after_clip": 0.0,
+          "update_l2": 0.0,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0
+        },
+        "final.weight": {
+          "gradient_l2_after_clip": 0.03820100799202919,
+          "update_l2": 0.0033940633293241262,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0033940633293241262
+        },
+        "final.bias": {
+          "gradient_l2_after_clip": 2.5652305339463055e-05,
+          "update_l2": 0.0005995312822051346,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0005995312822051346
+        }
+      },
+      "2": {
+        "stem.0.weight": {
+          "gradient_l2_after_clip": 0.00028993969317525625,
+          "update_l2": 0.012904103845357895,
+          "before_parameter_l2": 3.217815637588501,
+          "displacement_l2": 0.012904533185064793
+        },
+        "stem.0.bias": {
+          "gradient_l2_after_clip": 2.3947863155626692e-05,
+          "update_l2": 0.0012375744991004467,
+          "before_parameter_l2": 0.2901236414909363,
+          "displacement_l2": 0.0012376849772408605
+        },
+        "stem.1.weight": {
+          "gradient_l2_after_clip": 1.9694411093951203e-05,
+          "update_l2": 0.001230144640430808,
+          "before_parameter_l2": 5.656837463378906,
+          "displacement_l2": 0.0012188047403469682
+        },
+        "stem.1.bias": {
+          "gradient_l2_after_clip": 5.981574304314563e-06,
+          "update_l2": 0.0012160552432760596,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0012160552432760596
+        },
+        "blocks.0.depthwise.weight": {
+          "gradient_l2_after_clip": 5.167682684259489e-05,
+          "update_l2": 0.0037148548290133476,
+          "before_parameter_l2": 3.3326637744903564,
+          "displacement_l2": 0.0037149377167224884
+        },
+        "blocks.0.depthwise.bias": {
+          "gradient_l2_after_clip": 1.1299063771730289e-05,
+          "update_l2": 0.0012343793641775846,
+          "before_parameter_l2": 1.0347039699554443,
+          "displacement_l2": 0.001235535484738648
+        },
+        "blocks.0.pointwise.weight": {
+          "gradient_l2_after_clip": 9.780777327250689e-05,
+          "update_l2": 0.006967827677726746,
+          "before_parameter_l2": 3.3032710552215576,
+          "displacement_l2": 0.006967905443161726
+        },
+        "blocks.0.pointwise.bias": {
+          "gradient_l2_after_clip": 1.6623469491605647e-05,
+          "update_l2": 0.0012430032948032022,
+          "before_parameter_l2": 0.595598042011261,
+          "displacement_l2": 0.0012433708179742098
+        },
+        "blocks.0.norm.weight": {
+          "gradient_l2_after_clip": 1.1294474461465143e-05,
+          "update_l2": 0.0011942203855141997,
+          "before_parameter_l2": 5.656837463378906,
+          "displacement_l2": 0.0011914899805560708
+        },
+        "blocks.0.norm.bias": {
+          "gradient_l2_after_clip": 3.52601728081936e-06,
+          "update_l2": 0.0011738872854039073,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0011738872854039073
+        },
+        "blocks.1.depthwise.weight": {
+          "gradient_l2_after_clip": 3.188785558450036e-05,
+          "update_l2": 0.003660648362711072,
+          "before_parameter_l2": 3.423366069793701,
+          "displacement_l2": 0.0036604732740670443
+        },
+        "blocks.1.depthwise.bias": {
+          "gradient_l2_after_clip": 3.5432994991424493e-06,
+          "update_l2": 0.0011879014782607555,
+          "before_parameter_l2": 1.0068533420562744,
+          "displacement_l2": 0.001187128946185112
+        },
+        "blocks.1.pointwise.weight": {
+          "gradient_l2_after_clip": 6.073788244975731e-05,
+          "update_l2": 0.006898868829011917,
+          "before_parameter_l2": 3.2616188526153564,
+          "displacement_l2": 0.006898659747093916
+        },
+        "blocks.1.pointwise.bias": {
+          "gradient_l2_after_clip": 5.08920084030251e-06,
+          "update_l2": 0.0012183398939669132,
+          "before_parameter_l2": 0.5936017632484436,
+          "displacement_l2": 0.0012182029895484447
+        },
+        "blocks.1.norm.weight": {
+          "gradient_l2_after_clip": 5.003948444937123e-06,
+          "update_l2": 0.0011929195607081056,
+          "before_parameter_l2": 5.656837463378906,
+          "displacement_l2": 0.001192362979054451
+        },
+        "blocks.1.norm.bias": {
+          "gradient_l2_after_clip": 1.9794413219642593e-06,
+          "update_l2": 0.0010943362722173333,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0010943362722173333
+        },
+        "blocks.2.depthwise.weight": {
+          "gradient_l2_after_clip": 2.6295747375115752e-05,
+          "update_l2": 0.0035750390961766243,
+          "before_parameter_l2": 3.234525680541992,
+          "displacement_l2": 0.0035755541175603867
+        },
+        "blocks.2.depthwise.bias": {
+          "gradient_l2_after_clip": 1.8752423329715384e-06,
+          "update_l2": 0.0011544798035174608,
+          "before_parameter_l2": 1.1738208532333374,
+          "displacement_l2": 0.0011548667680472136
+        },
+        "blocks.2.pointwise.weight": {
+          "gradient_l2_after_clip": 3.44891486747656e-05,
+          "update_l2": 0.006746530067175627,
+          "before_parameter_l2": 3.3023905754089355,
+          "displacement_l2": 0.006746507715433836
+        },
+        "blocks.2.pointwise.bias": {
+          "gradient_l2_after_clip": 3.19948367177858e-06,
+          "update_l2": 0.0011944628786295652,
+          "before_parameter_l2": 0.594592273235321,
+          "displacement_l2": 0.0011949697509407997
+        },
+        "blocks.2.norm.weight": {
+          "gradient_l2_after_clip": 3.88485887015122e-06,
+          "update_l2": 0.0011367800179868937,
+          "before_parameter_l2": 5.656837463378906,
+          "displacement_l2": 0.0011379545321688056
+        },
+        "blocks.2.norm.bias": {
+          "gradient_l2_after_clip": 1.8548549860497587e-06,
+          "update_l2": 0.0011577868135645986,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0011577868135645986
+        },
+        "blocks.3.depthwise.weight": {
+          "gradient_l2_after_clip": 2.9651022487087175e-05,
+          "update_l2": 0.003671076614409685,
+          "before_parameter_l2": 3.356257438659668,
+          "displacement_l2": 0.003670820966362953
+        },
+        "blocks.3.depthwise.bias": {
+          "gradient_l2_after_clip": 2.2105080006440403e-06,
+          "update_l2": 0.0011461119865998626,
+          "before_parameter_l2": 1.2049665451049805,
+          "displacement_l2": 0.0011467321310192347
+        },
+        "blocks.3.pointwise.weight": {
+          "gradient_l2_after_clip": 5.6684515584493056e-05,
+          "update_l2": 0.006865078583359718,
+          "before_parameter_l2": 3.272444248199463,
+          "displacement_l2": 0.006865005940198898
+        },
+        "blocks.3.pointwise.bias": {
+          "gradient_l2_after_clip": 3.677447693917202e-06,
+          "update_l2": 0.0012070307275280356,
+          "before_parameter_l2": 0.6038799285888672,
+          "displacement_l2": 0.001207780442200601
+        },
+        "blocks.3.norm.weight": {
+          "gradient_l2_after_clip": 3.5886318983102683e-06,
+          "update_l2": 0.0011325487866997719,
+          "before_parameter_l2": 5.656837463378906,
+          "displacement_l2": 0.0011264572385698557
+        },
+        "blocks.3.norm.bias": {
+          "gradient_l2_after_clip": 1.510336119281419e-06,
+          "update_l2": 0.0011599852005019784,
+          "before_parameter_l2": 0.0,
+          "displacement_l2": 0.0011599852005019784
+        },
+        "final.weight": {
+          "gradient_l2_after_clip": 0.038708534091711044,
+          "update_l2": 0.0029908213764429092,
+          "before_parameter_l2": 0.0033940633293241262,
+          "displacement_l2": 0.006172331515699625
+        },
+        "final.bias": {
+          "gradient_l2_after_clip": 0.0014171364018693566,
+          "update_l2": 0.00045656520524062216,
+          "before_parameter_l2": 0.0005995312822051346,
+          "displacement_l2": 0.0009351446642540395
+        }
+      },
+      "25": {
+        "stem.0.weight": {
+          "gradient_l2_after_clip": 0.0011740687768906355,
+          "update_l2": 0.015657948330044746,
+          "before_parameter_l2": 3.2167398929595947,
+          "displacement_l2": 0.3510896563529968
+        },
+        "stem.0.bias": {
+          "gradient_l2_after_clip": 6.0837108321720734e-05,
+          "update_l2": 0.0015034939860925078,
+          "before_parameter_l2": 0.28484147787094116,
+          "displacement_l2": 0.034161634743213654
+        },
+        "stem.1.weight": {
+          "gradient_l2_after_clip": 5.967672768747434e-05,
+          "update_l2": 0.0013673442881554365,
+          "before_parameter_l2": 5.675386428833008,
+          "displacement_l2": 0.03256779536604881
+        },
+        "stem.1.bias": {
+          "gradient_l2_after_clip": 2.678931377886329e-05,
+          "update_l2": 0.0016486126696690917,
+          "before_parameter_l2": 0.03462497889995575,
+          "displacement_l2": 0.03615464270114899
+        },
+        "blocks.0.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0002007368311751634,
+          "update_l2": 0.0045505547896027565,
+          "before_parameter_l2": 3.3333852291107178,
+          "displacement_l2": 0.0977630540728569
+        },
+        "blocks.0.depthwise.bias": {
+          "gradient_l2_after_clip": 3.3759817597456276e-05,
+          "update_l2": 0.0013372601242735982,
+          "before_parameter_l2": 1.0264180898666382,
+          "displacement_l2": 0.033172689378261566
+        },
+        "blocks.0.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0003954524581786245,
+          "update_l2": 0.008699885569512844,
+          "before_parameter_l2": 3.3033387660980225,
+          "displacement_l2": 0.1856021136045456
+        },
+        "blocks.0.pointwise.bias": {
+          "gradient_l2_after_clip": 5.7674380514072254e-05,
+          "update_l2": 0.0013928732369095087,
+          "before_parameter_l2": 0.589859127998352,
+          "displacement_l2": 0.03379553556442261
+        },
+        "blocks.0.norm.weight": {
+          "gradient_l2_after_clip": 3.7555604649242014e-05,
+          "update_l2": 0.0015203871298581362,
+          "before_parameter_l2": 5.660928726196289,
+          "displacement_l2": 0.032687656581401825
+        },
+        "blocks.0.norm.bias": {
+          "gradient_l2_after_clip": 1.588666418683715e-05,
+          "update_l2": 0.0014314732979983091,
+          "before_parameter_l2": 0.03139279782772064,
+          "displacement_l2": 0.03253372758626938
+        },
+        "blocks.1.depthwise.weight": {
+          "gradient_l2_after_clip": 0.000179039197973907,
+          "update_l2": 0.0049705589190125465,
+          "before_parameter_l2": 3.4206390380859375,
+          "displacement_l2": 0.1031542718410492
+        },
+        "blocks.1.depthwise.bias": {
+          "gradient_l2_after_clip": 1.6931062418734655e-05,
+          "update_l2": 0.0015325261047109962,
+          "before_parameter_l2": 1.015937089920044,
+          "displacement_l2": 0.032993875443935394
+        },
+        "blocks.1.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0003731875622179359,
+          "update_l2": 0.008968238718807697,
+          "before_parameter_l2": 3.267352342605591,
+          "displacement_l2": 0.19310027360916138
+        },
+        "blocks.1.pointwise.bias": {
+          "gradient_l2_after_clip": 3.17258236464113e-05,
+          "update_l2": 0.00143235654104501,
+          "before_parameter_l2": 0.6028613448143005,
+          "displacement_l2": 0.03101188875734806
+        },
+        "blocks.1.norm.weight": {
+          "gradient_l2_after_clip": 3.16006044158712e-05,
+          "update_l2": 0.0015973180998116732,
+          "before_parameter_l2": 5.650022506713867,
+          "displacement_l2": 0.03430204465985298
+        },
+        "blocks.1.norm.bias": {
+          "gradient_l2_after_clip": 8.510451152687892e-06,
+          "update_l2": 0.0014212765963748097,
+          "before_parameter_l2": 0.02698167972266674,
+          "displacement_l2": 0.02807190828025341
+        },
+        "blocks.2.depthwise.weight": {
+          "gradient_l2_after_clip": 0.00020558740652631968,
+          "update_l2": 0.004805898759514093,
+          "before_parameter_l2": 3.224853038787842,
+          "displacement_l2": 0.09553961455821991
+        },
+        "blocks.2.depthwise.bias": {
+          "gradient_l2_after_clip": 1.2550674910016824e-05,
+          "update_l2": 0.0015463227173313498,
+          "before_parameter_l2": 1.1814919710159302,
+          "displacement_l2": 0.03063867799937725
+        },
+        "blocks.2.pointwise.weight": {
+          "gradient_l2_after_clip": 0.00031802570447325706,
+          "update_l2": 0.009321252815425396,
+          "before_parameter_l2": 3.3066773414611816,
+          "displacement_l2": 0.18592475354671478
+        },
+        "blocks.2.pointwise.bias": {
+          "gradient_l2_after_clip": 2.267215313622728e-05,
+          "update_l2": 0.0014553836081176996,
+          "before_parameter_l2": 0.5975091457366943,
+          "displacement_l2": 0.029512489214539528
+        },
+        "blocks.2.norm.weight": {
+          "gradient_l2_after_clip": 3.148020914522931e-05,
+          "update_l2": 0.0014673399273306131,
+          "before_parameter_l2": 5.651843547821045,
+          "displacement_l2": 0.028785550966858864
+        },
+        "blocks.2.norm.bias": {
+          "gradient_l2_after_clip": 7.672233550692908e-06,
+          "update_l2": 0.0012265447294339538,
+          "before_parameter_l2": 0.02954506129026413,
+          "displacement_l2": 0.03051753155887127
+        },
+        "blocks.3.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0001333416294073686,
+          "update_l2": 0.004488050006330013,
+          "before_parameter_l2": 3.36285662651062,
+          "displacement_l2": 0.09488009661436081
+        },
+        "blocks.3.depthwise.bias": {
+          "gradient_l2_after_clip": 7.743600690446328e-06,
+          "update_l2": 0.0012833585496991873,
+          "before_parameter_l2": 1.2042299509048462,
+          "displacement_l2": 0.030217256397008896
+        },
+        "blocks.3.pointwise.weight": {
+          "gradient_l2_after_clip": 0.00026153959333896637,
+          "update_l2": 0.008320885710418224,
+          "before_parameter_l2": 3.2721972465515137,
+          "displacement_l2": 0.17781241238117218
+        },
+        "blocks.3.pointwise.bias": {
+          "gradient_l2_after_clip": 1.5218995031318627e-05,
+          "update_l2": 0.0011306455126032233,
+          "before_parameter_l2": 0.5917442440986633,
+          "displacement_l2": 0.028833232820034027
+        },
+        "blocks.3.norm.weight": {
+          "gradient_l2_after_clip": 1.5949271983117796e-05,
+          "update_l2": 0.0013643926940858364,
+          "before_parameter_l2": 5.664093971252441,
+          "displacement_l2": 0.026566332206130028
+        },
+        "blocks.3.norm.bias": {
+          "gradient_l2_after_clip": 8.74604029377224e-06,
+          "update_l2": 0.0011134622618556023,
+          "before_parameter_l2": 0.025478875264525414,
+          "displacement_l2": 0.025901606306433678
+        },
+        "final.weight": {
+          "gradient_l2_after_clip": 0.007092395331710577,
+          "update_l2": 0.0012525334022939205,
+          "before_parameter_l2": 0.04513223096728325,
+          "displacement_l2": 0.04571034014225006
+        },
+        "final.bias": {
+          "gradient_l2_after_clip": 0.0006271807942539454,
+          "update_l2": 0.0002722622884903103,
+          "before_parameter_l2": 0.00843318086117506,
+          "displacement_l2": 0.008568902499973774
+        }
+      },
+      "100": {
+        "stem.0.weight": {
+          "gradient_l2_after_clip": 0.0010815749410539865,
+          "update_l2": 0.01676548644900322,
+          "before_parameter_l2": 3.295494794845581,
+          "displacement_l2": 1.1603009700775146
+        },
+        "stem.0.bias": {
+          "gradient_l2_after_clip": 6.465779733844101e-05,
+          "update_l2": 0.0014422077219933271,
+          "before_parameter_l2": 0.304659903049469,
+          "displacement_l2": 0.11291809380054474
+        },
+        "stem.1.weight": {
+          "gradient_l2_after_clip": 7.43478158256039e-05,
+          "update_l2": 0.0017213743412867188,
+          "before_parameter_l2": 5.671600818634033,
+          "displacement_l2": 0.09721657633781433
+        },
+        "stem.1.bias": {
+          "gradient_l2_after_clip": 3.899897274095565e-05,
+          "update_l2": 0.0018507156055420637,
+          "before_parameter_l2": 0.11469154059886932,
+          "displacement_l2": 0.115530826151371
+        },
+        "blocks.0.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0002916146186180413,
+          "update_l2": 0.0055423760786652565,
+          "before_parameter_l2": 3.336622714996338,
+          "displacement_l2": 0.36177951097488403
+        },
+        "blocks.0.depthwise.bias": {
+          "gradient_l2_after_clip": 3.336514419061132e-05,
+          "update_l2": 0.0013725749449804425,
+          "before_parameter_l2": 1.0239530801773071,
+          "displacement_l2": 0.10563423484563828
+        },
+        "blocks.0.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0005786396795883775,
+          "update_l2": 0.010761641897261143,
+          "before_parameter_l2": 3.315067768096924,
+          "displacement_l2": 0.7095524072647095
+        },
+        "blocks.0.pointwise.bias": {
+          "gradient_l2_after_clip": 6.19321726844646e-05,
+          "update_l2": 0.001452361117117107,
+          "before_parameter_l2": 0.5807066559791565,
+          "displacement_l2": 0.10329516232013702
+        },
+        "blocks.0.norm.weight": {
+          "gradient_l2_after_clip": 5.022524419473484e-05,
+          "update_l2": 0.001683762762695551,
+          "before_parameter_l2": 5.704998970031738,
+          "displacement_l2": 0.12063082307577133
+        },
+        "blocks.0.norm.bias": {
+          "gradient_l2_after_clip": 2.994781061715912e-05,
+          "update_l2": 0.0018268820131197572,
+          "before_parameter_l2": 0.12025221437215805,
+          "displacement_l2": 0.12156391143798828
+        },
+        "blocks.1.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0002896708028856665,
+          "update_l2": 0.005915075074881315,
+          "before_parameter_l2": 3.400623321533203,
+          "displacement_l2": 0.3818226158618927
+        },
+        "blocks.1.depthwise.bias": {
+          "gradient_l2_after_clip": 3.084309719270095e-05,
+          "update_l2": 0.0016584743279963732,
+          "before_parameter_l2": 1.0255837440490723,
+          "displacement_l2": 0.10512617230415344
+        },
+        "blocks.1.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0004984508268535137,
+          "update_l2": 0.010963213630020618,
+          "before_parameter_l2": 3.2791106700897217,
+          "displacement_l2": 0.7129610776901245
+        },
+        "blocks.1.pointwise.bias": {
+          "gradient_l2_after_clip": 6.11758150625974e-05,
+          "update_l2": 0.0018820356344804168,
+          "before_parameter_l2": 0.6299115419387817,
+          "displacement_l2": 0.10286219418048859
+        },
+        "blocks.1.norm.weight": {
+          "gradient_l2_after_clip": 4.1724255424924195e-05,
+          "update_l2": 0.0017867914866656065,
+          "before_parameter_l2": 5.657966613769531,
+          "displacement_l2": 0.09638084471225739
+        },
+        "blocks.1.norm.bias": {
+          "gradient_l2_after_clip": 2.6745108698378317e-05,
+          "update_l2": 0.002099583623930812,
+          "before_parameter_l2": 0.1120195984840393,
+          "displacement_l2": 0.11339684575796127
+        },
+        "blocks.2.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0003193695447407663,
+          "update_l2": 0.005936914123594761,
+          "before_parameter_l2": 3.194685459136963,
+          "displacement_l2": 0.39481106400489807
+        },
+        "blocks.2.depthwise.bias": {
+          "gradient_l2_after_clip": 1.401280769641744e-05,
+          "update_l2": 0.0014933956554159522,
+          "before_parameter_l2": 1.182990550994873,
+          "displacement_l2": 0.08786965906620026
+        },
+        "blocks.2.pointwise.weight": {
+          "gradient_l2_after_clip": 0.00042364641558378935,
+          "update_l2": 0.010952923446893692,
+          "before_parameter_l2": 3.3160958290100098,
+          "displacement_l2": 0.7245648503303528
+        },
+        "blocks.2.pointwise.bias": {
+          "gradient_l2_after_clip": 3.0281349609140307e-05,
+          "update_l2": 0.0017148455372080207,
+          "before_parameter_l2": 0.6007484793663025,
+          "displacement_l2": 0.10719121247529984
+        },
+        "blocks.2.norm.weight": {
+          "gradient_l2_after_clip": 4.1780269384616986e-05,
+          "update_l2": 0.0018855968955904245,
+          "before_parameter_l2": 5.650444507598877,
+          "displacement_l2": 0.1359211653470993
+        },
+        "blocks.2.norm.bias": {
+          "gradient_l2_after_clip": 2.1680330974049866e-05,
+          "update_l2": 0.001981794834136963,
+          "before_parameter_l2": 0.10769298672676086,
+          "displacement_l2": 0.10889772325754166
+        },
+        "blocks.3.depthwise.weight": {
+          "gradient_l2_after_clip": 0.00029481833917088807,
+          "update_l2": 0.005934417713433504,
+          "before_parameter_l2": 3.363790273666382,
+          "displacement_l2": 0.35775986313819885
+        },
+        "blocks.3.depthwise.bias": {
+          "gradient_l2_after_clip": 3.380823545739986e-05,
+          "update_l2": 0.002252435078844428,
+          "before_parameter_l2": 1.2123850584030151,
+          "displacement_l2": 0.13156220316886902
+        },
+        "blocks.3.pointwise.weight": {
+          "gradient_l2_after_clip": 0.00043646973790600896,
+          "update_l2": 0.01091486681252718,
+          "before_parameter_l2": 3.2667181491851807,
+          "displacement_l2": 0.6753562092781067
+        },
+        "blocks.3.pointwise.bias": {
+          "gradient_l2_after_clip": 5.6422100897179917e-05,
+          "update_l2": 0.001987988129258156,
+          "before_parameter_l2": 0.5687928199768066,
+          "displacement_l2": 0.11837683618068695
+        },
+        "blocks.3.norm.weight": {
+          "gradient_l2_after_clip": 7.94538646005094e-05,
+          "update_l2": 0.002272332552820444,
+          "before_parameter_l2": 5.734864234924316,
+          "displacement_l2": 0.12352894246578217
+        },
+        "blocks.3.norm.bias": {
+          "gradient_l2_after_clip": 2.9681685191462748e-05,
+          "update_l2": 0.0020506195724010468,
+          "before_parameter_l2": 0.1056940034031868,
+          "displacement_l2": 0.10713513940572739
+        },
+        "final.weight": {
+          "gradient_l2_after_clip": 0.006016026716679335,
+          "update_l2": 0.0013361433520913124,
+          "before_parameter_l2": 0.10812424123287201,
+          "displacement_l2": 0.10933567583560944
+        },
+        "final.bias": {
+          "gradient_l2_after_clip": 0.00032159281545318663,
+          "update_l2": 0.0001402511406922713,
+          "before_parameter_l2": 0.014849887229502201,
+          "displacement_l2": 0.014899492263793945
+        }
+      },
+      "200": {
+        "stem.0.weight": {
+          "gradient_l2_after_clip": 0.0018247185507789254,
+          "update_l2": 0.01629319228231907,
+          "before_parameter_l2": 3.4521102905273438,
+          "displacement_l2": 2.091862916946411
+        },
+        "stem.0.bias": {
+          "gradient_l2_after_clip": 0.000376867683371529,
+          "update_l2": 0.0009104612981900573,
+          "before_parameter_l2": 0.3609445095062256,
+          "displacement_l2": 0.21081069111824036
+        },
+        "stem.1.weight": {
+          "gradient_l2_after_clip": 0.00026472072931937873,
+          "update_l2": 0.00153984478674829,
+          "before_parameter_l2": 5.599849224090576,
+          "displacement_l2": 0.21093885600566864
+        },
+        "stem.1.bias": {
+          "gradient_l2_after_clip": 0.00034386335755698383,
+          "update_l2": 0.0017807121621444821,
+          "before_parameter_l2": 0.2174048274755478,
+          "displacement_l2": 0.2186225801706314
+        },
+        "blocks.0.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0007174380007199943,
+          "update_l2": 0.005630895495414734,
+          "before_parameter_l2": 3.3282053470611572,
+          "displacement_l2": 0.729636013507843
+        },
+        "blocks.0.depthwise.bias": {
+          "gradient_l2_after_clip": 0.00042442340054549277,
+          "update_l2": 0.0007017147145234048,
+          "before_parameter_l2": 1.0281622409820557,
+          "displacement_l2": 0.12129246443510056
+        },
+        "blocks.0.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0017290274845436215,
+          "update_l2": 0.010324833914637566,
+          "before_parameter_l2": 3.334245204925537,
+          "displacement_l2": 1.3253724575042725
+        },
+        "blocks.0.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0007248215260915458,
+          "update_l2": 0.0006683096871711314,
+          "before_parameter_l2": 0.5402705669403076,
+          "displacement_l2": 0.16234563291072845
+        },
+        "blocks.0.norm.weight": {
+          "gradient_l2_after_clip": 0.00021344066772144288,
+          "update_l2": 0.00207343278452754,
+          "before_parameter_l2": 5.746737003326416,
+          "displacement_l2": 0.24291767179965973
+        },
+        "blocks.0.norm.bias": {
+          "gradient_l2_after_clip": 0.00018351228209212422,
+          "update_l2": 0.0015934145776554942,
+          "before_parameter_l2": 0.24038228392601013,
+          "displacement_l2": 0.2416541427373886
+        },
+        "blocks.1.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0007343427860178053,
+          "update_l2": 0.005568538326770067,
+          "before_parameter_l2": 3.4000842571258545,
+          "displacement_l2": 0.7411661744117737
+        },
+        "blocks.1.depthwise.bias": {
+          "gradient_l2_after_clip": 0.00023023031826596707,
+          "update_l2": 0.0014467124128714204,
+          "before_parameter_l2": 1.0441166162490845,
+          "displacement_l2": 0.23786833882331848
+        },
+        "blocks.1.pointwise.weight": {
+          "gradient_l2_after_clip": 0.001320068957284093,
+          "update_l2": 0.010872464627027512,
+          "before_parameter_l2": 3.303445816040039,
+          "displacement_l2": 1.3796041011810303
+        },
+        "blocks.1.pointwise.bias": {
+          "gradient_l2_after_clip": 0.00039954998646862805,
+          "update_l2": 0.001235217205248773,
+          "before_parameter_l2": 0.6489078402519226,
+          "displacement_l2": 0.19559921324253082
+        },
+        "blocks.1.norm.weight": {
+          "gradient_l2_after_clip": 0.00016090698773041368,
+          "update_l2": 0.0018949918448925018,
+          "before_parameter_l2": 5.69474458694458,
+          "displacement_l2": 0.23135603964328766
+        },
+        "blocks.1.norm.bias": {
+          "gradient_l2_after_clip": 0.00013924049562774599,
+          "update_l2": 0.0018166303634643555,
+          "before_parameter_l2": 0.2615700960159302,
+          "displacement_l2": 0.2629728317260742
+        },
+        "blocks.2.depthwise.weight": {
+          "gradient_l2_after_clip": 0.000754360284190625,
+          "update_l2": 0.006343856919556856,
+          "before_parameter_l2": 3.13307785987854,
+          "displacement_l2": 0.8351370096206665
+        },
+        "blocks.2.depthwise.bias": {
+          "gradient_l2_after_clip": 0.00013096269685775042,
+          "update_l2": 0.0012648877454921603,
+          "before_parameter_l2": 1.2099308967590332,
+          "displacement_l2": 0.16180260479450226
+        },
+        "blocks.2.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0011477915104478598,
+          "update_l2": 0.010837339796125889,
+          "before_parameter_l2": 3.3373217582702637,
+          "displacement_l2": 1.3759512901306152
+        },
+        "blocks.2.pointwise.bias": {
+          "gradient_l2_after_clip": 0.00028664531419053674,
+          "update_l2": 0.0014599645510315895,
+          "before_parameter_l2": 0.6465769410133362,
+          "displacement_l2": 0.20355182886123657
+        },
+        "blocks.2.norm.weight": {
+          "gradient_l2_after_clip": 0.0001688043266767636,
+          "update_l2": 0.001960177207365632,
+          "before_parameter_l2": 5.64381742477417,
+          "displacement_l2": 0.2416383922100067
+        },
+        "blocks.2.norm.bias": {
+          "gradient_l2_after_clip": 0.000134286456159316,
+          "update_l2": 0.001654479536227882,
+          "before_parameter_l2": 0.24872200191020966,
+          "displacement_l2": 0.24984218180179596
+        },
+        "blocks.3.depthwise.weight": {
+          "gradient_l2_after_clip": 0.001508416491560638,
+          "update_l2": 0.005376521032303572,
+          "before_parameter_l2": 3.3707797527313232,
+          "displacement_l2": 0.7475332617759705
+        },
+        "blocks.3.depthwise.bias": {
+          "gradient_l2_after_clip": 0.00022776405967306346,
+          "update_l2": 0.001002754084765911,
+          "before_parameter_l2": 1.2050411701202393,
+          "displacement_l2": 0.23631253838539124
+        },
+        "blocks.3.pointwise.weight": {
+          "gradient_l2_after_clip": 0.001879952265881002,
+          "update_l2": 0.010362728498876095,
+          "before_parameter_l2": 3.2791695594787598,
+          "displacement_l2": 1.39878511428833
+        },
+        "blocks.3.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0003502524341456592,
+          "update_l2": 0.0012116495054215193,
+          "before_parameter_l2": 0.5471361875534058,
+          "displacement_l2": 0.2052946388721466
+        },
+        "blocks.3.norm.weight": {
+          "gradient_l2_after_clip": 0.000217860855627805,
+          "update_l2": 0.0021750994492322206,
+          "before_parameter_l2": 5.915008544921875,
+          "displacement_l2": 0.31884849071502686
+        },
+        "blocks.3.norm.bias": {
+          "gradient_l2_after_clip": 0.00014185227337293327,
+          "update_l2": 0.0019039921462535858,
+          "before_parameter_l2": 0.2714731693267822,
+          "displacement_l2": 0.2731865644454956
+        },
+        "final.weight": {
+          "gradient_l2_after_clip": 0.016451358795166016,
+          "update_l2": 0.0011467215372249484,
+          "before_parameter_l2": 0.22407639026641846,
+          "displacement_l2": 0.22500920295715332
+        },
+        "final.bias": {
+          "gradient_l2_after_clip": 0.0014441483654081821,
+          "update_l2": 0.00011662244651233777,
+          "before_parameter_l2": 0.011495436541736126,
+          "displacement_l2": 0.01139343623071909
+        }
+      },
+      "300": {
+        "stem.0.weight": {
+          "gradient_l2_after_clip": 0.004035014659166336,
+          "update_l2": 0.012652471661567688,
+          "before_parameter_l2": 3.5486931800842285,
+          "displacement_l2": 2.6621100902557373
+        },
+        "stem.0.bias": {
+          "gradient_l2_after_clip": 0.0006895523983985186,
+          "update_l2": 0.0003167334070894867,
+          "before_parameter_l2": 0.38893991708755493,
+          "displacement_l2": 0.24897360801696777
+        },
+        "stem.1.weight": {
+          "gradient_l2_after_clip": 0.0005768117262050509,
+          "update_l2": 0.0011336324969306588,
+          "before_parameter_l2": 5.526711940765381,
+          "displacement_l2": 0.28827765583992004
+        },
+        "stem.1.bias": {
+          "gradient_l2_after_clip": 0.0006704658735543489,
+          "update_l2": 0.0013592570321634412,
+          "before_parameter_l2": 0.3393043577671051,
+          "displacement_l2": 0.34037286043167114
+        },
+        "blocks.0.depthwise.weight": {
+          "gradient_l2_after_clip": 0.001985705690458417,
+          "update_l2": 0.004236103035509586,
+          "before_parameter_l2": 3.328108072280884,
+          "displacement_l2": 0.9566428065299988
+        },
+        "blocks.0.depthwise.bias": {
+          "gradient_l2_after_clip": 0.0008820380899123847,
+          "update_l2": 0.0004205724108032882,
+          "before_parameter_l2": 1.0544639825820923,
+          "displacement_l2": 0.13450659811496735
+        },
+        "blocks.0.pointwise.weight": {
+          "gradient_l2_after_clip": 0.003814119379967451,
+          "update_l2": 0.007660929579287767,
+          "before_parameter_l2": 3.3593404293060303,
+          "displacement_l2": 1.7104952335357666
+        },
+        "blocks.0.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0016374824335798621,
+          "update_l2": 0.00048357064952142537,
+          "before_parameter_l2": 0.5347597002983093,
+          "displacement_l2": 0.1959773451089859
+        },
+        "blocks.0.norm.weight": {
+          "gradient_l2_after_clip": 0.0003976406587753445,
+          "update_l2": 0.0015418686671182513,
+          "before_parameter_l2": 5.761689186096191,
+          "displacement_l2": 0.3675861358642578
+        },
+        "blocks.0.norm.bias": {
+          "gradient_l2_after_clip": 0.00023705796047579497,
+          "update_l2": 0.0013876004377380013,
+          "before_parameter_l2": 0.34673812985420227,
+          "displacement_l2": 0.3476827144622803
+        },
+        "blocks.1.depthwise.weight": {
+          "gradient_l2_after_clip": 0.001270261942408979,
+          "update_l2": 0.004250471945852041,
+          "before_parameter_l2": 3.3985610008239746,
+          "displacement_l2": 0.9994860291481018
+        },
+        "blocks.1.depthwise.bias": {
+          "gradient_l2_after_clip": 0.00035945529816672206,
+          "update_l2": 0.0005795208853669465,
+          "before_parameter_l2": 1.06461763381958,
+          "displacement_l2": 0.3019779920578003
+        },
+        "blocks.1.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0022241792175918818,
+          "update_l2": 0.008735405281186104,
+          "before_parameter_l2": 3.3207809925079346,
+          "displacement_l2": 1.807671308517456
+        },
+        "blocks.1.pointwise.bias": {
+          "gradient_l2_after_clip": 0.0004600024258252233,
+          "update_l2": 0.0005752699798904359,
+          "before_parameter_l2": 0.6630504131317139,
+          "displacement_l2": 0.247106671333313
+        },
+        "blocks.1.norm.weight": {
+          "gradient_l2_after_clip": 0.0003061148163396865,
+          "update_l2": 0.0011829412542283535,
+          "before_parameter_l2": 5.70930290222168,
+          "displacement_l2": 0.32049113512039185
+        },
+        "blocks.1.norm.bias": {
+          "gradient_l2_after_clip": 0.0001319763105129823,
+          "update_l2": 0.0011911219917237759,
+          "before_parameter_l2": 0.37869805097579956,
+          "displacement_l2": 0.3795696496963501
+        },
+        "blocks.2.depthwise.weight": {
+          "gradient_l2_after_clip": 0.0011710915714502335,
+          "update_l2": 0.005119487643241882,
+          "before_parameter_l2": 3.074140787124634,
+          "displacement_l2": 1.2049894332885742
+        },
+        "blocks.2.depthwise.bias": {
+          "gradient_l2_after_clip": 0.00020311343541834503,
+          "update_l2": 0.0007408164674416184,
+          "before_parameter_l2": 1.2324492931365967,
+          "displacement_l2": 0.20462177693843842
+        },
+        "blocks.2.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0017411665758118033,
+          "update_l2": 0.008921405300498009,
+          "before_parameter_l2": 3.331779718399048,
+          "displacement_l2": 1.8708186149597168
+        },
+        "blocks.2.pointwise.bias": {
+          "gradient_l2_after_clip": 0.000284662120975554,
+          "update_l2": 0.0009942257311195135,
+          "before_parameter_l2": 0.6682721376419067,
+          "displacement_l2": 0.25310206413269043
+        },
+        "blocks.2.norm.weight": {
+          "gradient_l2_after_clip": 0.0002014130586758256,
+          "update_l2": 0.0017757003661245108,
+          "before_parameter_l2": 5.645945072174072,
+          "displacement_l2": 0.37182554602622986
+        },
+        "blocks.2.norm.bias": {
+          "gradient_l2_after_clip": 0.00011396681657060981,
+          "update_l2": 0.0013906991807743907,
+          "before_parameter_l2": 0.367453008890152,
+          "displacement_l2": 0.36868035793304443
+        },
+        "blocks.3.depthwise.weight": {
+          "gradient_l2_after_clip": 0.001487394911237061,
+          "update_l2": 0.003800381673499942,
+          "before_parameter_l2": 3.35251784324646,
+          "displacement_l2": 1.0047274827957153
+        },
+        "blocks.3.depthwise.bias": {
+          "gradient_l2_after_clip": 0.00014463183470070362,
+          "update_l2": 0.0005314141744747758,
+          "before_parameter_l2": 1.1863713264465332,
+          "displacement_l2": 0.27415701746940613
+        },
+        "blocks.3.pointwise.weight": {
+          "gradient_l2_after_clip": 0.0016305765602737665,
+          "update_l2": 0.007198992185294628,
+          "before_parameter_l2": 3.2851884365081787,
+          "displacement_l2": 1.8836910724639893
+        },
+        "blocks.3.pointwise.bias": {
+          "gradient_l2_after_clip": 0.00020129617769271135,
+          "update_l2": 0.0005952383507974446,
+          "before_parameter_l2": 0.5198249816894531,
+          "displacement_l2": 0.24893984198570251
+        },
+        "blocks.3.norm.weight": {
+          "gradient_l2_after_clip": 0.00024868763284757733,
+          "update_l2": 0.002017796505242586,
+          "before_parameter_l2": 6.10194206237793,
+          "displacement_l2": 0.5097214579582214
+        },
+        "blocks.3.norm.bias": {
+          "gradient_l2_after_clip": 0.0001418343890691176,
+          "update_l2": 0.0016628142911940813,
+          "before_parameter_l2": 0.4353216886520386,
+          "displacement_l2": 0.4368584156036377
+        },
+        "final.weight": {
+          "gradient_l2_after_clip": 0.005828360095620155,
+          "update_l2": 0.0008282313938252628,
+          "before_parameter_l2": 0.30373868346214294,
+          "displacement_l2": 0.3043535053730011
+        },
+        "final.bias": {
+          "gradient_l2_after_clip": 0.0006386953173205256,
+          "update_l2": 7.627470040461048e-05,
+          "before_parameter_l2": 0.008807379752397537,
+          "displacement_l2": 0.008794225752353668
+        }
+      }
+    },
+    "training_maxima": {
+      "waveform_peak": 0.7333789467811584,
+      "clipped_sample_pct": 0.0,
+      "total_gradient_norm": 0.038735868380854396,
+      "nonfinite_gradients": 0.0,
+      "nonfinite_count": 0.0,
+      "complex_violations": 0.0,
+      "complex_max_error_to_bound": 0.19482244551181793,
+      "spectral_amplification_vs_v0_max": 148.30267333984375,
+      "spectral_amplification_vs_v0_p99": 8.708980560302734,
+      "spectral_amplification_vs_mixture_max": 30.097999572753906,
+      "spectral_amplification_vs_mixture_p99": 1.227526307106018
+    },
+    "gradient_clipped_steps": 0
+  },
+  "gradient_propagation_verified": true,
+  "risk_analysis": {
+    "segments": [
+      {
+        "track": "Johnny Lokke - Whisper To A Scream",
+        "decomposition": {
+          "ideal_normalized_energy": 46182.75390625,
+          "prediction_normalized_energy": 2231.116943359375,
+          "twice_alignment": 1135.6168212890625,
+          "remaining_rmse_fraction": 1.011790974492478,
+          "analysis_resynthesized_remaining_rmse_fraction": 0.9987281285580979,
+          "analysis_resynthesis_difference_energy": 1369.1630859375
+        },
+        "sources": {
+          "vocals": {
+            "groups": {
+              "quiet": {
+                "bins": 440886,
+                "max_ratio": 188066168832.0,
+                "p99_before": 0.9969580769538879,
+                "p99_after": 42851.05859375,
+                "p99_change_db": 92.6656931803972,
+                "mixture_stft_energy": 1809.683349609375,
+                "post_error_energy": 2294.119873046875,
+                "initial_error_energy": 1382.4193115234375
+              },
+              "low": {
+                "bins": 428777,
+                "max_ratio": 9.59207534790039,
+                "p99_before": 0.5937197208404541,
+                "p99_after": 0.7700223922729492,
+                "p99_change_db": 2.258437601465618,
+                "mixture_stft_energy": 231577.953125,
+                "post_error_energy": 65963.640625,
+                "initial_error_energy": 62693.09765625
+              },
+              "mid": {
+                "bins": 176499,
+                "max_ratio": 2.288794755935669,
+                "p99_before": 0.9170884490013123,
+                "p99_after": 0.9507269263267517,
+                "p99_change_db": 0.3128914137061161,
+                "mixture_stft_energy": 4321191.5,
+                "post_error_energy": 596453.0625,
+                "initial_error_energy": 588732.3125
+              },
+              "high": {
+                "bins": 13688,
+                "max_ratio": 1.1733675003051758,
+                "p99_before": 0.9864155650138855,
+                "p99_after": 1.0191781520843506,
+                "p99_change_db": 0.28380377348296576,
+                "mixture_stft_energy": 18695668.0,
+                "post_error_energy": 354059.625,
+                "initial_error_energy": 342371.9375
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 9.59207534790039,
+                "channel": 0,
+                "frequency_hz": 1033.59375,
+                "segment_time_s": 5.688888888888889,
+                "song_time_s": 110.68888888888888,
+                "mixture_fraction_of_channel_peak": 0.0011023131664842367,
+                "mixture_bin_energy": 0.02024945802986622,
+                "estimate_bin_energy": 1.8631101846694946,
+                "reference_bin_energy": 0.11126851290464401,
+                "initial_error_energy": 0.1309610903263092,
+                "post_error_energy": 1.181052565574646,
+                "fraction_of_total_source_error": 1.1592920827752096e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 9.26694107055664,
+                "channel": 1,
+                "frequency_hz": 0.0,
+                "segment_time_s": 2.043356009070295,
+                "song_time_s": 107.0433560090703,
+                "mixture_fraction_of_channel_peak": 0.0013976169284433126,
+                "mixture_bin_energy": 0.06826821714639664,
+                "estimate_bin_energy": 5.862614631652832,
+                "reference_bin_energy": 7.800752064213157e-05,
+                "initial_error_energy": 0.00014043314149603248,
+                "post_error_energy": 5.829431533813477,
+                "fraction_of_total_source_error": 5.722026344301412e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 9.108589172363281,
+                "channel": 1,
+                "frequency_hz": 947.4609375,
+                "segment_time_s": 5.909478458049887,
+                "song_time_s": 110.90947845804989,
+                "mixture_fraction_of_channel_peak": 0.0012547059450298548,
+                "mixture_bin_energy": 0.055020712316036224,
+                "estimate_bin_energy": 4.564870357513428,
+                "reference_bin_energy": 2.0246126651763916,
+                "initial_error_energy": 2.0784575939178467,
+                "post_error_energy": 0.7311227917671204,
+                "fraction_of_total_source_error": 7.176520853136026e-07
+              },
+              {
+                "region": "all_active",
+                "ratio": 6.955105304718018,
+                "channel": 1,
+                "frequency_hz": 818.26171875,
+                "segment_time_s": 1.18421768707483,
+                "song_time_s": 106.18421768707483,
+                "mixture_fraction_of_channel_peak": 0.001440064050257206,
+                "mixture_bin_energy": 0.07247794419527054,
+                "estimate_bin_energy": 3.5060110092163086,
+                "reference_bin_energy": 1.4087879657745361,
+                "initial_error_energy": 1.1485962867736816,
+                "post_error_energy": 2.785304546356201,
+                "fraction_of_total_source_error": 2.7339863208908355e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 6.9500203132629395,
+                "channel": 0,
+                "frequency_hz": 0.0,
+                "segment_time_s": 0.301859410430839,
+                "song_time_s": 105.30185941043084,
+                "mixture_fraction_of_channel_peak": 0.0012043023016303778,
+                "mixture_bin_energy": 0.02416987717151642,
+                "estimate_bin_energy": 1.167472243309021,
+                "reference_bin_energy": 0.014482102356851101,
+                "initial_error_energy": 0.01531060691922903,
+                "post_error_energy": 1.4288523197174072,
+                "fraction_of_total_source_error": 1.4025262089489843e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.1733675003051758,
+                "channel": 1,
+                "frequency_hz": 1012.060546875,
+                "segment_time_s": 5.8165986394557825,
+                "song_time_s": 110.81659863945578,
+                "mixture_fraction_of_channel_peak": 0.13928277790546417,
+                "mixture_bin_energy": 678.0115966796875,
+                "estimate_bin_energy": 933.4805297851562,
+                "reference_bin_energy": 827.9839477539062,
+                "initial_error_energy": 26.004838943481445,
+                "post_error_energy": 12.200782775878906,
+                "fraction_of_total_source_error": 1.1975987945334055e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.1300265789031982,
+                "channel": 1,
+                "frequency_hz": 990.52734375,
+                "segment_time_s": 5.8165986394557825,
+                "song_time_s": 110.81659863945578,
+                "mixture_fraction_of_channel_peak": 0.21059586107730865,
+                "mixture_bin_energy": 1550.0364990234375,
+                "estimate_bin_energy": 1979.3348388671875,
+                "reference_bin_energy": 1743.8994140625,
+                "initial_error_energy": 14.47978401184082,
+                "post_error_energy": 22.132295608520508,
+                "fraction_of_total_source_error": 2.17245160456514e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.116137981414795,
+                "channel": 0,
+                "frequency_hz": 1205.859375,
+                "segment_time_s": 2.5541950113378684,
+                "song_time_s": 107.55419501133787,
+                "mixture_fraction_of_channel_peak": 0.10869316011667252,
+                "mixture_bin_energy": 196.8828582763672,
+                "estimate_bin_energy": 245.26956176757812,
+                "reference_bin_energy": 208.6049041748047,
+                "initial_error_energy": 3.053818464279175,
+                "post_error_energy": 1.7587599754333496,
+                "fraction_of_total_source_error": 1.7263554354940425e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.1111888885498047,
+                "channel": 1,
+                "frequency_hz": 1076.66015625,
+                "segment_time_s": 3.0650340136054424,
+                "song_time_s": 108.06503401360544,
+                "mixture_fraction_of_channel_peak": 0.1061917319893837,
+                "mixture_bin_energy": 394.11566162109375,
+                "estimate_bin_energy": 486.6307067871094,
+                "reference_bin_energy": 526.995361328125,
+                "initial_error_energy": 15.24670696258545,
+                "post_error_energy": 0.8148768544197083,
+                "fraction_of_total_source_error": 7.998630167094234e-07
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.1023832559585571,
+                "channel": 1,
+                "frequency_hz": 839.794921875,
+                "segment_time_s": 5.758548752834467,
+                "song_time_s": 110.75854875283447,
+                "mixture_fraction_of_channel_peak": 0.11686726659536362,
+                "mixture_bin_energy": 477.3402404785156,
+                "estimate_bin_energy": 580.087158203125,
+                "reference_bin_energy": 456.08709716796875,
+                "initial_error_energy": 0.26239049434661865,
+                "post_error_energy": 16.598445892333984,
+                "fraction_of_total_source_error": 1.6292624422931112e-05
+              }
+            ],
+            "active_over_2x_count": 168,
+            "active_over_2x_fraction_of_total_error": 0.00040147000559973396,
+            "high_peak_review_flag": false
+          },
+          "instrumental": {
+            "groups": {
+              "quiet": {
+                "bins": 440886,
+                "max_ratio": 188066168832.0,
+                "p99_before": 1.0,
+                "p99_after": 42851.8984375,
+                "p99_change_db": 92.63940133856451,
+                "mixture_stft_energy": 1809.683349609375,
+                "post_error_energy": 2294.11962890625,
+                "initial_error_energy": 1382.4193115234375
+              },
+              "low": {
+                "bins": 428777,
+                "max_ratio": 10.582343101501465,
+                "p99_before": 0.9976341724395752,
+                "p99_after": 1.1904003620147705,
+                "p99_change_db": 1.5344346690880095,
+                "mixture_stft_energy": 231577.953125,
+                "post_error_energy": 65963.640625,
+                "initial_error_energy": 62693.09765625
+              },
+              "mid": {
+                "bins": 176499,
+                "max_ratio": 2.463257312774658,
+                "p99_before": 0.9966871738433838,
+                "p99_after": 1.040836215019226,
+                "p99_change_db": 0.3764705054809401,
+                "mixture_stft_energy": 4321191.5,
+                "post_error_energy": 596453.0625,
+                "initial_error_energy": 588732.3125
+              },
+              "high": {
+                "bins": 13688,
+                "max_ratio": 1.2296169996261597,
+                "p99_before": 0.999966561794281,
+                "p99_after": 1.0629228353500366,
+                "p99_change_db": 0.5303251921784489,
+                "mixture_stft_energy": 18695668.0,
+                "post_error_energy": 354059.625,
+                "initial_error_energy": 342371.90625
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 10.582343101501465,
+                "channel": 0,
+                "frequency_hz": 1033.59375,
+                "segment_time_s": 5.688888888888889,
+                "song_time_s": 110.68888888888888,
+                "mixture_fraction_of_channel_peak": 0.0011023131664842367,
+                "mixture_bin_energy": 0.02024945802986622,
+                "estimate_bin_energy": 2.267655611038208,
+                "reference_bin_energy": 0.2065231055021286,
+                "initial_error_energy": 0.13096106052398682,
+                "post_error_energy": 1.181052565574646,
+                "fraction_of_total_source_error": 1.1592920827752096e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 10.0642671585083,
+                "channel": 1,
+                "frequency_hz": 0.0,
+                "segment_time_s": 2.043356009070295,
+                "song_time_s": 107.0433560090703,
+                "mixture_fraction_of_channel_peak": 0.0013976169284433126,
+                "mixture_bin_energy": 0.06826821714639664,
+                "estimate_bin_energy": 6.914851665496826,
+                "reference_bin_energy": 0.07296160608530045,
+                "initial_error_energy": 0.00014043378178030252,
+                "post_error_energy": 5.829431533813477,
+                "fraction_of_total_source_error": 5.722026344301412e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 8.9453706741333,
+                "channel": 1,
+                "frequency_hz": 947.4609375,
+                "segment_time_s": 5.909478458049887,
+                "song_time_s": 110.90947845804989,
+                "mixture_fraction_of_channel_peak": 0.0012547059450298548,
+                "mixture_bin_energy": 0.055020712316036224,
+                "estimate_bin_energy": 4.402738571166992,
+                "reference_bin_energy": 2.114699363708496,
+                "initial_error_energy": 2.0784573554992676,
+                "post_error_energy": 0.7311226725578308,
+                "fraction_of_total_source_error": 7.176519716267649e-07
+              },
+              {
+                "region": "all_active",
+                "ratio": 6.766950607299805,
+                "channel": 1,
+                "frequency_hz": 818.26171875,
+                "segment_time_s": 1.18421768707483,
+                "song_time_s": 106.18421768707483,
+                "mixture_fraction_of_channel_peak": 0.001440064050257206,
+                "mixture_bin_energy": 0.07247794419527054,
+                "estimate_bin_energy": 3.318882703781128,
+                "reference_bin_energy": 0.8603788614273071,
+                "initial_error_energy": 1.1485965251922607,
+                "post_error_energy": 2.785304546356201,
+                "fraction_of_total_source_error": 2.7339863208908355e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 6.008836269378662,
+                "channel": 0,
+                "frequency_hz": 0.0,
+                "segment_time_s": 0.301859410430839,
+                "song_time_s": 105.30185941043084,
+                "mixture_fraction_of_channel_peak": 0.0012043023016303778,
+                "mixture_bin_energy": 0.02416987717151642,
+                "estimate_bin_energy": 0.8726804256439209,
+                "reference_bin_energy": 0.07607018947601318,
+                "initial_error_energy": 0.015310603193938732,
+                "post_error_energy": 1.4288523197174072,
+                "fraction_of_total_source_error": 1.4025262089489843e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2296169996261597,
+                "channel": 0,
+                "frequency_hz": 43.06640625,
+                "segment_time_s": 1.4628571428571429,
+                "song_time_s": 106.46285714285715,
+                "mixture_fraction_of_channel_peak": 0.12432804703712463,
+                "mixture_bin_energy": 257.5975036621094,
+                "estimate_bin_energy": 389.4766540527344,
+                "reference_bin_energy": 265.0639953613281,
+                "initial_error_energy": 0.11555728316307068,
+                "post_error_energy": 12.68715763092041,
+                "fraction_of_total_source_error": 1.2453400813683402e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.224176287651062,
+                "channel": 0,
+                "frequency_hz": 43.06640625,
+                "segment_time_s": 1.4512471655328798,
+                "song_time_s": 106.45124716553288,
+                "mixture_fraction_of_channel_peak": 0.12221962213516235,
+                "mixture_bin_energy": 248.93463134765625,
+                "estimate_bin_energy": 373.0553283691406,
+                "reference_bin_energy": 237.14759826660156,
+                "initial_error_energy": 0.15672069787979126,
+                "post_error_energy": 22.522233963012695,
+                "fraction_of_total_source_error": 2.210726961493492e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.1910700798034668,
+                "channel": 0,
+                "frequency_hz": 43.06640625,
+                "segment_time_s": 3.0882539682539685,
+                "song_time_s": 108.08825396825397,
+                "mixture_fraction_of_channel_peak": 0.1297590583562851,
+                "mixture_bin_energy": 280.5942687988281,
+                "estimate_bin_energy": 398.0644836425781,
+                "reference_bin_energy": 270.2405700683594,
+                "initial_error_energy": 0.10264386236667633,
+                "post_error_energy": 15.909380912780762,
+                "fraction_of_total_source_error": 1.5616256860084832e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.1885104179382324,
+                "channel": 0,
+                "frequency_hz": 86.1328125,
+                "segment_time_s": 0.2438095238095238,
+                "song_time_s": 105.24380952380952,
+                "mixture_fraction_of_channel_peak": 0.12063435465097427,
+                "mixture_bin_energy": 242.51882934570312,
+                "estimate_bin_energy": 342.5716857910156,
+                "reference_bin_energy": 249.4459686279297,
+                "initial_error_energy": 0.12933266162872314,
+                "post_error_energy": 7.47688627243042,
+                "fraction_of_total_source_error": 7.3391270234424155e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.1747759580612183,
+                "channel": 0,
+                "frequency_hz": 86.1328125,
+                "segment_time_s": 0.2089795918367347,
+                "song_time_s": 105.20897959183674,
+                "mixture_fraction_of_channel_peak": 0.21292920410633087,
+                "mixture_bin_energy": 755.568603515625,
+                "estimate_bin_energy": 1042.7591552734375,
+                "reference_bin_energy": 776.7826538085938,
+                "initial_error_energy": 0.27064594626426697,
+                "post_error_energy": 22.537569046020508,
+                "fraction_of_total_source_error": 2.2122321752249263e-05
+              }
+            ],
+            "active_over_2x_count": 231,
+            "active_over_2x_fraction_of_total_error": 0.00045212651836668564,
+            "high_peak_review_flag": false
+          }
+        },
+        "waveform": {
+          "mixture": {
+            "peak": 0.8392539024353027,
+            "rms": 0.16910074651241302,
+            "clipped_samples": 0
+          },
+          "reference_vocals": {
+            "peak": 0.526273787021637,
+            "rms": 0.08419393002986908,
+            "clipped_samples": 0
+          },
+          "reference_instrumental": {
+            "peak": 0.6638752222061157,
+            "rms": 0.146647647023201,
+            "clipped_samples": 0
+          },
+          "exp04_vocals": {
+            "peak": 0.5052201151847839,
+            "rms": 0.07327894121408463,
+            "clipped_samples": 0
+          },
+          "exp04_instrumental": {
+            "peak": 0.6292864084243774,
+            "rms": 0.14251504838466644,
+            "clipped_samples": 0
+          },
+          "mse_vocals": {
+            "peak": 0.5095371603965759,
+            "rms": 0.07429037988185883,
+            "clipped_samples": 0
+          },
+          "mse_instrumental": {
+            "peak": 0.6140360236167908,
+            "rms": 0.14154815673828125,
+            "clipped_samples": 0
+          }
+        },
+        "audio_dir": "reports/exp07/complex_mse_formal/audio/01"
+      },
+      {
+        "track": "Leaf - Summerghost",
+        "decomposition": {
+          "ideal_normalized_energy": 51143.6875,
+          "prediction_normalized_energy": 15522.4462890625,
+          "twice_alignment": 27833.326171875,
+          "remaining_rmse_fraction": 0.8713715180585093,
+          "analysis_resynthesized_remaining_rmse_fraction": 0.8294946521416148,
+          "analysis_resynthesis_difference_energy": 5675.1884765625
+        },
+        "sources": {
+          "vocals": {
+            "groups": {
+              "quiet": {
+                "bins": 662785,
+                "max_ratio": 200523481088.0,
+                "p99_before": 0.9962732791900635,
+                "p99_after": 27711.73046875,
+                "p99_change_db": 88.88570327871811,
+                "mixture_stft_energy": 2559.9873046875,
+                "post_error_energy": 2359.5625,
+                "initial_error_energy": 1149.8580322265625
+              },
+              "low": {
+                "bins": 333343,
+                "max_ratio": 18.30379295349121,
+                "p99_before": 0.9797320365905762,
+                "p99_after": 1.4423742294311523,
+                "p99_change_db": 3.3594128984029363,
+                "mixture_stft_energy": 96536.3046875,
+                "post_error_energy": 25850.033203125,
+                "initial_error_energy": 21096.8203125
+              },
+              "mid": {
+                "bins": 50375,
+                "max_ratio": 5.084072113037109,
+                "p99_before": 0.9931482672691345,
+                "p99_after": 1.3232502937316895,
+                "p99_change_db": 2.4925581967257178,
+                "mixture_stft_energy": 1846718.125,
+                "post_error_energy": 233405.15625,
+                "initial_error_energy": 307912.1875
+              },
+              "high": {
+                "bins": 13347,
+                "max_ratio": 1.4067012071609497,
+                "p99_before": 0.9978353381156921,
+                "p99_after": 1.103726863861084,
+                "p99_change_db": 0.8760546550946646,
+                "mixture_stft_energy": 11467818.0,
+                "post_error_energy": 229734.28125,
+                "initial_error_energy": 316939.375
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 18.30379295349121,
+                "channel": 0,
+                "frequency_hz": 581.396484375,
+                "segment_time_s": 1.8924263038548752,
+                "song_time_s": 97.89242630385488,
+                "mixture_fraction_of_channel_peak": 0.0013893889263272285,
+                "mixture_bin_energy": 0.0428147092461586,
+                "estimate_bin_energy": 14.344161987304688,
+                "reference_bin_energy": 0.1261066347360611,
+                "initial_error_energy": 0.07124242186546326,
+                "post_error_energy": 12.467245101928711,
+                "fraction_of_total_source_error": 2.537350337661337e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.628439903259277,
+                "channel": 1,
+                "frequency_hz": 1098.193359375,
+                "segment_time_s": 1.0216780045351475,
+                "song_time_s": 97.02167800453515,
+                "mixture_fraction_of_channel_peak": 0.001515101408585906,
+                "mixture_bin_energy": 0.055475395172834396,
+                "estimate_bin_energy": 10.30368709564209,
+                "reference_bin_energy": 0.15302042663097382,
+                "initial_error_energy": 0.04427076876163483,
+                "post_error_energy": 8.207771301269531,
+                "fraction_of_total_source_error": 1.6704565496183932e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.244131088256836,
+                "channel": 0,
+                "frequency_hz": 366.064453125,
+                "segment_time_s": 4.4117913832199545,
+                "song_time_s": 100.41179138321995,
+                "mixture_fraction_of_channel_peak": 0.0010780894663184881,
+                "mixture_bin_energy": 0.025778334587812424,
+                "estimate_bin_energy": 4.521700859069824,
+                "reference_bin_energy": 2.114952802658081,
+                "initial_error_energy": 2.1209969520568848,
+                "post_error_energy": 1.145537257194519,
+                "fraction_of_total_source_error": 2.3314125883189263e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.961941719055176,
+                "channel": 1,
+                "frequency_hz": 1313.525390625,
+                "segment_time_s": 5.468299319727891,
+                "song_time_s": 101.46829931972789,
+                "mixture_fraction_of_channel_peak": 0.0010340657318010926,
+                "mixture_bin_energy": 0.025841234251856804,
+                "estimate_bin_energy": 4.341635704040527,
+                "reference_bin_energy": 0.4533994793891907,
+                "initial_error_energy": 0.4086489975452423,
+                "post_error_energy": 7.585827827453613,
+                "fraction_of_total_source_error": 1.5438778063980862e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.061080932617188,
+                "channel": 0,
+                "frequency_hz": 882.861328125,
+                "segment_time_s": 5.3986394557823125,
+                "song_time_s": 101.39863945578232,
+                "mixture_fraction_of_channel_peak": 0.0017034466145560145,
+                "mixture_bin_energy": 0.06435796618461609,
+                "estimate_bin_energy": 9.362133026123047,
+                "reference_bin_energy": 0.12091498076915741,
+                "initial_error_energy": 0.28422409296035767,
+                "post_error_energy": 7.410593032836914,
+                "fraction_of_total_source_error": 1.5082136997079942e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.4067012071609497,
+                "channel": 1,
+                "frequency_hz": 1033.59375,
+                "segment_time_s": 1.4164172335600906,
+                "song_time_s": 97.4164172335601,
+                "mixture_fraction_of_channel_peak": 0.10009900480508804,
+                "mixture_bin_energy": 242.1455535888672,
+                "estimate_bin_energy": 479.1596374511719,
+                "reference_bin_energy": 236.69430541992188,
+                "initial_error_energy": 0.14112745225429535,
+                "post_error_energy": 42.340476989746094,
+                "fraction_of_total_source_error": 8.617190178483725e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.352589726448059,
+                "channel": 1,
+                "frequency_hz": 409.130859375,
+                "segment_time_s": 4.9458503401360545,
+                "song_time_s": 100.94585034013605,
+                "mixture_fraction_of_channel_peak": 0.13025261461734772,
+                "mixture_bin_energy": 410.0056457519531,
+                "estimate_bin_energy": 750.1048583984375,
+                "reference_bin_energy": 527.20166015625,
+                "initial_error_energy": 24.060056686401367,
+                "post_error_energy": 31.63992691040039,
+                "fraction_of_total_source_error": 6.439400021918118e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2637032270431519,
+                "channel": 1,
+                "frequency_hz": 904.39453125,
+                "segment_time_s": 5.445079365079365,
+                "song_time_s": 101.44507936507937,
+                "mixture_fraction_of_channel_peak": 0.13230229914188385,
+                "mixture_bin_energy": 423.0111083984375,
+                "estimate_bin_energy": 675.52587890625,
+                "reference_bin_energy": 362.9752197265625,
+                "initial_error_energy": 0.4537014067173004,
+                "post_error_energy": 64.86463928222656,
+                "fraction_of_total_source_error": 0.00013201337424106896
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2634955644607544,
+                "channel": 1,
+                "frequency_hz": 1227.392578125,
+                "segment_time_s": 5.746938775510204,
+                "song_time_s": 101.7469387755102,
+                "mixture_fraction_of_channel_peak": 0.10022353380918503,
+                "mixture_bin_energy": 242.74839782714844,
+                "estimate_bin_energy": 387.52862548828125,
+                "reference_bin_energy": 250.67018127441406,
+                "initial_error_energy": 0.2348329722881317,
+                "post_error_energy": 15.039026260375977,
+                "fraction_of_total_source_error": 3.0607625376433134e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2596749067306519,
+                "channel": 0,
+                "frequency_hz": 602.9296875,
+                "segment_time_s": 3.378503401360544,
+                "song_time_s": 99.37850340136055,
+                "mixture_fraction_of_channel_peak": 0.11246141046285629,
+                "mixture_bin_energy": 280.5126037597656,
+                "estimate_bin_energy": 445.112060546875,
+                "reference_bin_energy": 324.0643310546875,
+                "initial_error_energy": 139.25242614746094,
+                "post_error_energy": 116.27802276611328,
+                "fraction_of_total_source_error": 0.00023665057960897684
+              }
+            ],
+            "active_over_2x_count": 1373,
+            "active_over_2x_fraction_of_total_error": 0.011653495974856976,
+            "high_peak_review_flag": false
+          },
+          "instrumental": {
+            "groups": {
+              "quiet": {
+                "bins": 662785,
+                "max_ratio": 200523481088.0,
+                "p99_before": 1.0,
+                "p99_after": 27712.72265625,
+                "p99_change_db": 88.85358390900373,
+                "mixture_stft_energy": 2559.9873046875,
+                "post_error_energy": 2359.5625,
+                "initial_error_energy": 1149.8580322265625
+              },
+              "low": {
+                "bins": 333343,
+                "max_ratio": 17.304452896118164,
+                "p99_before": 0.9874523878097534,
+                "p99_after": 1.3225630521774292,
+                "p99_change_db": 2.5380044303508456,
+                "mixture_stft_energy": 96536.3046875,
+                "post_error_energy": 25850.033203125,
+                "initial_error_energy": 21096.8203125
+              },
+              "mid": {
+                "bins": 50375,
+                "max_ratio": 5.773610591888428,
+                "p99_before": 0.9974146485328674,
+                "p99_after": 1.259731650352478,
+                "p99_change_db": 2.028045976151878,
+                "mixture_stft_energy": 1846718.125,
+                "post_error_energy": 233405.15625,
+                "initial_error_energy": 307912.1875
+              },
+              "high": {
+                "bins": 13347,
+                "max_ratio": 1.5106258392333984,
+                "p99_before": 0.999973714351654,
+                "p99_after": 1.0867260694503784,
+                "p99_change_db": 0.7226300265884869,
+                "mixture_stft_energy": 11467818.0,
+                "post_error_energy": 229734.28125,
+                "initial_error_energy": 316939.375
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 17.304452896118164,
+                "channel": 0,
+                "frequency_hz": 581.396484375,
+                "segment_time_s": 1.8924263038548752,
+                "song_time_s": 97.89242630385488,
+                "mixture_fraction_of_channel_peak": 0.0013893889263272285,
+                "mixture_bin_energy": 0.0428147092461586,
+                "estimate_bin_energy": 12.820611000061035,
+                "reference_bin_energy": 0.05609332397580147,
+                "initial_error_energy": 0.07124242186546326,
+                "post_error_energy": 12.467246055603027,
+                "fraction_of_total_source_error": 2.5373505195602775e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.731520652770996,
+                "channel": 0,
+                "frequency_hz": 366.064453125,
+                "segment_time_s": 4.4117913832199545,
+                "song_time_s": 100.41179138321995,
+                "mixture_fraction_of_channel_peak": 0.0010780894663184881,
+                "mixture_bin_energy": 0.025778334587812424,
+                "estimate_bin_energy": 4.860625267028809,
+                "reference_bin_energy": 2.1399073600769043,
+                "initial_error_energy": 2.1209969520568848,
+                "post_error_energy": 1.145537257194519,
+                "fraction_of_total_source_error": 2.3314125883189263e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.419766426086426,
+                "channel": 1,
+                "frequency_hz": 1313.525390625,
+                "segment_time_s": 5.468299319727891,
+                "song_time_s": 101.46829931972789,
+                "mixture_fraction_of_channel_peak": 0.0010340657318010926,
+                "mixture_bin_energy": 0.025841234251856804,
+                "estimate_bin_energy": 4.653750896453857,
+                "reference_bin_energy": 0.4076220989227295,
+                "initial_error_energy": 0.4086489975452423,
+                "post_error_energy": 7.585827827453613,
+                "fraction_of_total_source_error": 1.5438778063980862e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.640191078186035,
+                "channel": 1,
+                "frequency_hz": 1098.193359375,
+                "segment_time_s": 1.0216780045351475,
+                "song_time_s": 97.02167800453515,
+                "mixture_fraction_of_channel_peak": 0.001515101408585906,
+                "mixture_bin_energy": 0.055475395172834396,
+                "estimate_bin_energy": 8.86354923248291,
+                "reference_bin_energy": 0.0332040935754776,
+                "initial_error_energy": 0.04427076876163483,
+                "post_error_energy": 8.207771301269531,
+                "fraction_of_total_source_error": 1.6704565496183932e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.621345520019531,
+                "channel": 0,
+                "frequency_hz": 882.861328125,
+                "segment_time_s": 5.3986394557823125,
+                "song_time_s": 101.39863945578232,
+                "mixture_fraction_of_channel_peak": 0.0017034466145560145,
+                "mixture_bin_energy": 0.06435796618461609,
+                "estimate_bin_energy": 10.252119064331055,
+                "reference_bin_energy": 0.31054964661598206,
+                "initial_error_energy": 0.28422409296035767,
+                "post_error_energy": 7.410593032836914,
+                "fraction_of_total_source_error": 1.5082136997079942e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.5106258392333984,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 0.592108843537415,
+                "song_time_s": 96.59210884353742,
+                "mixture_fraction_of_channel_peak": 0.12754957377910614,
+                "mixture_bin_energy": 360.83056640625,
+                "estimate_bin_energy": 823.411865234375,
+                "reference_bin_energy": 902.4898681640625,
+                "initial_error_energy": 189.69676208496094,
+                "post_error_energy": 5.252359390258789,
+                "fraction_of_total_source_error": 1.0689671398722567e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2721505165100098,
+                "channel": 1,
+                "frequency_hz": 172.265625,
+                "segment_time_s": 2.995374149659864,
+                "song_time_s": 98.99537414965987,
+                "mixture_fraction_of_channel_peak": 0.10768044739961624,
+                "mixture_bin_energy": 280.2145690917969,
+                "estimate_bin_energy": 453.4900207519531,
+                "reference_bin_energy": 334.3979187011719,
+                "initial_error_energy": 4.065348148345947,
+                "post_error_energy": 9.065971374511719,
+                "fraction_of_total_source_error": 1.8451184587320313e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2544125318527222,
+                "channel": 0,
+                "frequency_hz": 172.265625,
+                "segment_time_s": 2.8792743764172335,
+                "song_time_s": 98.87927437641723,
+                "mixture_fraction_of_channel_peak": 0.11629936099052429,
+                "mixture_bin_energy": 299.98529052734375,
+                "estimate_bin_energy": 472.0421142578125,
+                "reference_bin_energy": 341.8120422363281,
+                "initial_error_energy": 5.619917392730713,
+                "post_error_energy": 11.86007308959961,
+                "fraction_of_total_source_error": 2.4137778382282704e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2343180179595947,
+                "channel": 1,
+                "frequency_hz": 150.732421875,
+                "segment_time_s": 5.479909297052155,
+                "song_time_s": 101.47990929705216,
+                "mixture_fraction_of_channel_peak": 0.10884591192007065,
+                "mixture_bin_energy": 286.3131103515625,
+                "estimate_bin_energy": 436.20977783203125,
+                "reference_bin_energy": 272.88897705078125,
+                "initial_error_energy": 0.1276244968175888,
+                "post_error_energy": 25.8621826171875,
+                "fraction_of_total_source_error": 5.263505590846762e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.2322524785995483,
+                "channel": 1,
+                "frequency_hz": 150.732421875,
+                "segment_time_s": 5.410249433106576,
+                "song_time_s": 101.41024943310657,
+                "mixture_fraction_of_channel_peak": 0.10641969740390778,
+                "mixture_bin_energy": 273.69134521484375,
+                "estimate_bin_energy": 415.5855712890625,
+                "reference_bin_energy": 269.21142578125,
+                "initial_error_energy": 0.018950052559375763,
+                "post_error_energy": 15.834437370300293,
+                "fraction_of_total_source_error": 3.222645682399161e-05
+              }
+            ],
+            "active_over_2x_count": 1165,
+            "active_over_2x_fraction_of_total_error": 0.010068623336594763,
+            "high_peak_review_flag": false
+          }
+        },
+        "waveform": {
+          "mixture": {
+            "peak": 0.8359594345092773,
+            "rms": 0.1283673644065857,
+            "clipped_samples": 0
+          },
+          "reference_vocals": {
+            "peak": 0.4032207131385803,
+            "rms": 0.08860106021165848,
+            "clipped_samples": 0
+          },
+          "reference_instrumental": {
+            "peak": 0.7694743275642395,
+            "rms": 0.09299901127815247,
+            "clipped_samples": 0
+          },
+          "exp04_vocals": {
+            "peak": 0.3821183741092682,
+            "rms": 0.0831519365310669,
+            "clipped_samples": 0
+          },
+          "exp04_instrumental": {
+            "peak": 0.7333789467811584,
+            "rms": 0.08973520249128342,
+            "clipped_samples": 0
+          },
+          "mse_vocals": {
+            "peak": 0.40183964371681213,
+            "rms": 0.08626595884561539,
+            "clipped_samples": 0
+          },
+          "mse_instrumental": {
+            "peak": 0.7311540246009827,
+            "rms": 0.08806301653385162,
+            "clipped_samples": 0
+          }
+        },
+        "audio_dir": "reports/exp07/complex_mse_formal/audio/02"
+      },
+      {
+        "track": "Traffic Experiment - Sirens",
+        "decomposition": {
+          "ideal_normalized_energy": 171497.359375,
+          "prediction_normalized_energy": 52338.5078125,
+          "twice_alignment": 106857.0625,
+          "remaining_rmse_fraction": 0.8258950924049684,
+          "analysis_resynthesized_remaining_rmse_fraction": 0.7999694299765774,
+          "analysis_resynthesis_difference_energy": 10142.0126953125
+        },
+        "sources": {
+          "vocals": {
+            "groups": {
+              "quiet": {
+                "bins": 492213,
+                "max_ratio": 430145110016.0,
+                "p99_before": 0.9970406889915466,
+                "p99_after": 39506.06640625,
+                "p99_change_db": 91.95901814566908,
+                "mixture_stft_energy": 1205.380126953125,
+                "post_error_energy": 3153.162109375,
+                "initial_error_energy": 1414.2001953125
+              },
+              "low": {
+                "bins": 368874,
+                "max_ratio": 18.009765625,
+                "p99_before": 0.9775859117507935,
+                "p99_after": 1.33866286277771,
+                "p99_change_db": 2.7303256226987633,
+                "mixture_stft_energy": 116512.3359375,
+                "post_error_energy": 57048.45703125,
+                "initial_error_energy": 52112.66015625
+              },
+              "mid": {
+                "bins": 176085,
+                "max_ratio": 8.887906074523926,
+                "p99_before": 0.9814804792404175,
+                "p99_after": 1.0855885744094849,
+                "p99_change_db": 0.8756719504157127,
+                "mixture_stft_energy": 4191017.0,
+                "post_error_energy": 1046671.625,
+                "initial_error_energy": 1133320.875
+              },
+              "high": {
+                "bins": 22678,
+                "max_ratio": 2.5711119174957275,
+                "p99_before": 0.9409340023994446,
+                "p99_after": 1.1550930738449097,
+                "p99_change_db": 1.7811563379257338,
+                "mixture_stft_energy": 17661170.0,
+                "post_error_energy": 1319937.5,
+                "initial_error_energy": 2369787.25
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 18.009765625,
+                "channel": 0,
+                "frequency_hz": 839.794921875,
+                "segment_time_s": 3.657142857142857,
+                "song_time_s": 204.65714285714284,
+                "mixture_fraction_of_channel_peak": 0.001139012398198247,
+                "mixture_bin_energy": 0.02253900095820427,
+                "estimate_bin_energy": 7.310562610626221,
+                "reference_bin_energy": 2.3318028450012207,
+                "initial_error_energy": 2.2955496311187744,
+                "post_error_energy": 8.831289291381836,
+                "fraction_of_total_source_error": 3.6390517834661296e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 14.235057830810547,
+                "channel": 1,
+                "frequency_hz": 538.330078125,
+                "segment_time_s": 1.3235374149659864,
+                "song_time_s": 202.32353741496598,
+                "mixture_fraction_of_channel_peak": 0.0011283688945695758,
+                "mixture_bin_energy": 0.02410329319536686,
+                "estimate_bin_energy": 4.88421630859375,
+                "reference_bin_energy": 2.6770663261413574,
+                "initial_error_energy": 2.6398048400878906,
+                "post_error_energy": 4.364938259124756,
+                "fraction_of_total_source_error": 1.7986317288887221e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 14.137223243713379,
+                "channel": 0,
+                "frequency_hz": 387.59765625,
+                "segment_time_s": 1.4628571428571429,
+                "song_time_s": 202.46285714285713,
+                "mixture_fraction_of_channel_peak": 0.0013532467419281602,
+                "mixture_bin_energy": 0.03181498125195503,
+                "estimate_bin_energy": 6.358575820922852,
+                "reference_bin_energy": 1.0709742307662964,
+                "initial_error_energy": 1.0633236169815063,
+                "post_error_energy": 2.669239044189453,
+                "fraction_of_total_source_error": 1.0998959396602004e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.4183349609375,
+                "channel": 0,
+                "frequency_hz": 925.927734375,
+                "segment_time_s": 1.7066666666666668,
+                "song_time_s": 202.70666666666668,
+                "mixture_fraction_of_channel_peak": 0.0012547580990940332,
+                "mixture_bin_energy": 0.02735254541039467,
+                "estimate_bin_energy": 4.218173980712891,
+                "reference_bin_energy": 0.09573791176080704,
+                "initial_error_energy": 0.1057979166507721,
+                "post_error_energy": 5.089480400085449,
+                "fraction_of_total_source_error": 2.0971890535292914e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.167174339294434,
+                "channel": 0,
+                "frequency_hz": 882.861328125,
+                "segment_time_s": 5.9675283446712015,
+                "song_time_s": 206.9675283446712,
+                "mixture_fraction_of_channel_peak": 0.0014534733491018414,
+                "mixture_bin_energy": 0.036702174693346024,
+                "estimate_bin_energy": 5.433394908905029,
+                "reference_bin_energy": 0.6713468432426453,
+                "initial_error_energy": 0.6057227849960327,
+                "post_error_energy": 8.741979598999023,
+                "fraction_of_total_source_error": 3.602250671974616e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 2.5711119174957275,
+                "channel": 1,
+                "frequency_hz": 279.931640625,
+                "segment_time_s": 1.1029478458049886,
+                "song_time_s": 202.10294784580498,
+                "mixture_fraction_of_channel_peak": 0.10781426727771759,
+                "mixture_bin_energy": 220.0526885986328,
+                "estimate_bin_energy": 1454.6839599609375,
+                "reference_bin_energy": 887.8968505859375,
+                "initial_error_energy": 814.7108764648438,
+                "post_error_energy": 294.2566833496094,
+                "fraction_of_total_source_error": 0.00012125243665650487
+              },
+              {
+                "region": "high_energy",
+                "ratio": 2.2041218280792236,
+                "channel": 0,
+                "frequency_hz": 344.53125,
+                "segment_time_s": 5.479909297052155,
+                "song_time_s": 206.47990929705216,
+                "mixture_fraction_of_channel_peak": 0.10093796253204346,
+                "mixture_bin_energy": 177.0054931640625,
+                "estimate_bin_energy": 859.9197387695312,
+                "reference_bin_energy": 1369.7828369140625,
+                "initial_error_energy": 835.5173950195312,
+                "post_error_energy": 108.94676208496094,
+                "fraction_of_total_source_error": 4.489298225962557e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 2.1421115398406982,
+                "channel": 1,
+                "frequency_hz": 279.931640625,
+                "segment_time_s": 1.0913378684807256,
+                "song_time_s": 202.09133786848074,
+                "mixture_fraction_of_channel_peak": 0.13136182725429535,
+                "mixture_bin_energy": 326.6724853515625,
+                "estimate_bin_energy": 1498.9830322265625,
+                "reference_bin_energy": 956.9323120117188,
+                "initial_error_energy": 875.4635009765625,
+                "post_error_energy": 80.10282135009766,
+                "fraction_of_total_source_error": 3.300744720036164e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 2.0920348167419434,
+                "channel": 1,
+                "frequency_hz": 279.931640625,
+                "segment_time_s": 1.1145578231292517,
+                "song_time_s": 202.11455782312925,
+                "mixture_fraction_of_channel_peak": 0.11218808591365814,
+                "mixture_bin_energy": 238.26905822753906,
+                "estimate_bin_energy": 1042.8106689453125,
+                "reference_bin_energy": 990.4781494140625,
+                "initial_error_energy": 915.5800170898438,
+                "post_error_energy": 27.119783401489258,
+                "fraction_of_total_source_error": 1.1175072359037586e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 2.070150136947632,
+                "channel": 0,
+                "frequency_hz": 258.3984375,
+                "segment_time_s": 0.603718820861678,
+                "song_time_s": 201.60371882086167,
+                "mixture_fraction_of_channel_peak": 0.10841872543096542,
+                "mixture_bin_energy": 204.21437072753906,
+                "estimate_bin_energy": 875.1651611328125,
+                "reference_bin_energy": 1488.7303466796875,
+                "initial_error_energy": 1026.7198486328125,
+                "post_error_energy": 184.71229553222656,
+                "fraction_of_total_source_error": 7.611319597344846e-05
+              }
+            ],
+            "active_over_2x_count": 1109,
+            "active_over_2x_fraction_of_total_error": 0.009462595361792774,
+            "high_peak_review_flag": true
+          },
+          "instrumental": {
+            "groups": {
+              "quiet": {
+                "bins": 492213,
+                "max_ratio": 430145110016.0,
+                "p99_before": 0.9999851584434509,
+                "p99_after": 39505.3359375,
+                "p99_change_db": 91.93324409735641,
+                "mixture_stft_energy": 1205.380126953125,
+                "post_error_energy": 3153.162109375,
+                "initial_error_energy": 1414.2001953125
+              },
+              "low": {
+                "bins": 368874,
+                "max_ratio": 17.49136734008789,
+                "p99_before": 0.9847872257232666,
+                "p99_after": 1.4321837425231934,
+                "p99_change_db": 3.253126661015196,
+                "mixture_stft_energy": 116512.3359375,
+                "post_error_energy": 57048.45703125,
+                "initial_error_energy": 52112.66015625
+              },
+              "mid": {
+                "bins": 176085,
+                "max_ratio": 8.531473159790039,
+                "p99_before": 0.9906761050224304,
+                "p99_after": 1.230155110359192,
+                "p99_change_db": 1.8805637425208759,
+                "mixture_stft_energy": 4191017.0,
+                "post_error_energy": 1046671.625,
+                "initial_error_energy": 1133321.0
+              },
+              "high": {
+                "bins": 22678,
+                "max_ratio": 1.839607834815979,
+                "p99_before": 0.9993162155151367,
+                "p99_after": 1.1515095233917236,
+                "p99_change_db": 1.2312919897771215,
+                "mixture_stft_energy": 17661170.0,
+                "post_error_energy": 1319937.5,
+                "initial_error_energy": 2369787.25
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 17.49136734008789,
+                "channel": 0,
+                "frequency_hz": 839.794921875,
+                "segment_time_s": 3.657142857142857,
+                "song_time_s": 204.65714285714284,
+                "mixture_fraction_of_channel_peak": 0.001139012398198247,
+                "mixture_bin_energy": 0.02253900095820427,
+                "estimate_bin_energy": 6.895760536193848,
+                "reference_bin_energy": 1.9456608295440674,
+                "initial_error_energy": 2.2955496311187744,
+                "post_error_energy": 8.831289291381836,
+                "fraction_of_total_source_error": 3.6390517834661296e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 14.52457332611084,
+                "channel": 1,
+                "frequency_hz": 538.330078125,
+                "segment_time_s": 1.3235374149659864,
+                "song_time_s": 202.32353741496598,
+                "mixture_fraction_of_channel_peak": 0.0011283688945695758,
+                "mixture_bin_energy": 0.02410329319536686,
+                "estimate_bin_energy": 5.084908485412598,
+                "reference_bin_energy": 2.3185737133026123,
+                "initial_error_energy": 2.6398048400878906,
+                "post_error_energy": 4.364938259124756,
+                "fraction_of_total_source_error": 1.7986317288887221e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.187385559082031,
+                "channel": 0,
+                "frequency_hz": 387.59765625,
+                "segment_time_s": 1.4628571428571429,
+                "song_time_s": 202.46285714285713,
+                "mixture_fraction_of_channel_peak": 0.0013532467419281602,
+                "mixture_bin_energy": 0.03181498125195503,
+                "estimate_bin_energy": 5.532851696014404,
+                "reference_bin_energy": 0.8275097012519836,
+                "initial_error_energy": 1.0633236169815063,
+                "post_error_energy": 2.6692397594451904,
+                "fraction_of_total_source_error": 1.0998962807207135e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.158195495605469,
+                "channel": 0,
+                "frequency_hz": 882.861328125,
+                "segment_time_s": 5.9675283446712015,
+                "song_time_s": 206.9675283446712,
+                "mixture_fraction_of_channel_peak": 0.0014534733491018414,
+                "mixture_bin_energy": 0.036702174693346024,
+                "estimate_bin_energy": 6.3545451164245605,
+                "reference_bin_energy": 0.4618259370326996,
+                "initial_error_energy": 0.6057226657867432,
+                "post_error_energy": 8.741979598999023,
+                "fraction_of_total_source_error": 3.602250671974616e-06
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.295060157775879,
+                "channel": 0,
+                "frequency_hz": 925.927734375,
+                "segment_time_s": 1.3119274376417234,
+                "song_time_s": 202.3119274376417,
+                "mixture_fraction_of_channel_peak": 0.001957740169018507,
+                "mixture_bin_energy": 0.06658675521612167,
+                "estimate_bin_energy": 10.065820693969727,
+                "reference_bin_energy": 0.049733083695173264,
+                "initial_error_energy": 0.07041363418102264,
+                "post_error_energy": 8.73675537109375,
+                "fraction_of_total_source_error": 3.6000978980155196e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.839607834815979,
+                "channel": 1,
+                "frequency_hz": 279.931640625,
+                "segment_time_s": 1.5325170068027212,
+                "song_time_s": 202.53251700680272,
+                "mixture_fraction_of_channel_peak": 0.1256597340106964,
+                "mixture_bin_energy": 298.92791748046875,
+                "estimate_bin_energy": 1011.6189575195312,
+                "reference_bin_energy": 608.8429565429688,
+                "initial_error_energy": 400.4779052734375,
+                "post_error_energy": 323.49188232421875,
+                "fraction_of_total_source_error": 0.00013329919602256268
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.6408329010009766,
+                "channel": 1,
+                "frequency_hz": 279.931640625,
+                "segment_time_s": 1.1029478458049886,
+                "song_time_s": 202.10294784580498,
+                "mixture_fraction_of_channel_peak": 0.10781426727771759,
+                "mixture_bin_energy": 220.0526885986328,
+                "estimate_bin_energy": 592.4550170898438,
+                "reference_bin_energy": 234.1165008544922,
+                "initial_error_energy": 814.7106323242188,
+                "post_error_energy": 294.2566833496094,
+                "fraction_of_total_source_error": 0.00012125243665650487
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.6332818269729614,
+                "channel": 1,
+                "frequency_hz": 279.931640625,
+                "segment_time_s": 1.3119274376417234,
+                "song_time_s": 202.3119274376417,
+                "mixture_fraction_of_channel_peak": 0.1502014398574829,
+                "mixture_bin_energy": 427.09295654296875,
+                "estimate_bin_energy": 1139.317138671875,
+                "reference_bin_energy": 355.8270568847656,
+                "initial_error_energy": 16.102848052978516,
+                "post_error_energy": 235.7707977294922,
+                "fraction_of_total_source_error": 9.71525369095616e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.6303820610046387,
+                "channel": 0,
+                "frequency_hz": 0.0,
+                "segment_time_s": 5.085170068027211,
+                "song_time_s": 206.08517006802722,
+                "mixture_fraction_of_channel_peak": 0.11584822833538055,
+                "mixture_bin_energy": 233.16131591796875,
+                "estimate_bin_energy": 619.7767333984375,
+                "reference_bin_energy": 1022.1600341796875,
+                "initial_error_energy": 365.0791320800781,
+                "post_error_energy": 88.37306213378906,
+                "fraction_of_total_source_error": 3.641531293396838e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.5941294431686401,
+                "channel": 0,
+                "frequency_hz": 258.3984375,
+                "segment_time_s": 0.603718820861678,
+                "song_time_s": 201.60371882086167,
+                "mixture_fraction_of_channel_peak": 0.10841872543096542,
+                "mixture_bin_energy": 204.21437072753906,
+                "estimate_bin_energy": 518.9595336914062,
+                "reference_bin_energy": 749.1771850585938,
+                "initial_error_energy": 1026.7198486328125,
+                "post_error_energy": 184.71234130859375,
+                "fraction_of_total_source_error": 7.611321052536368e-05
+              }
+            ],
+            "active_over_2x_count": 1266,
+            "active_over_2x_fraction_of_total_error": 0.007952095359577931,
+            "high_peak_review_flag": false
+          }
+        },
+        "waveform": {
+          "mixture": {
+            "peak": 0.7901159524917603,
+            "rms": 0.16126394271850586,
+            "clipped_samples": 0
+          },
+          "reference_vocals": {
+            "peak": 0.5260032415390015,
+            "rms": 0.0951133668422699,
+            "clipped_samples": 0
+          },
+          "reference_instrumental": {
+            "peak": 0.7711218595504761,
+            "rms": 0.1320808082818985,
+            "clipped_samples": 0
+          },
+          "exp04_vocals": {
+            "peak": 0.2973501980304718,
+            "rms": 0.05994744226336479,
+            "clipped_samples": 0
+          },
+          "exp04_instrumental": {
+            "peak": 0.6926848292350769,
+            "rms": 0.1315857470035553,
+            "clipped_samples": 0
+          },
+          "mse_vocals": {
+            "peak": 0.326290488243103,
+            "rms": 0.07659617811441422,
+            "clipped_samples": 0
+          },
+          "mse_instrumental": {
+            "peak": 0.7211756706237793,
+            "rms": 0.12288885563611984,
+            "clipped_samples": 0
+          }
+        },
+        "audio_dir": "reports/exp07/complex_mse_formal/audio/03"
+      },
+      {
+        "track": "Skelpolu - Together Alone",
+        "decomposition": {
+          "ideal_normalized_energy": 65883.53125,
+          "prediction_normalized_energy": 28168.51171875,
+          "twice_alignment": 53365.25390625,
+          "remaining_rmse_fraction": 0.785847572715629,
+          "analysis_resynthesized_remaining_rmse_fraction": 0.7673785091807649,
+          "analysis_resynthesis_difference_energy": 7499.3154296875
+        },
+        "sources": {
+          "vocals": {
+            "groups": {
+              "quiet": {
+                "bins": 695266,
+                "max_ratio": 96647495680.0,
+                "p99_before": 0.9974135160446167,
+                "p99_after": 32895.453125,
+                "p99_change_db": 90.36521247925862,
+                "mixture_stft_energy": 1471.3680419921875,
+                "post_error_energy": 2074.51806640625,
+                "initial_error_energy": 886.0635375976562
+              },
+              "low": {
+                "bins": 281623,
+                "max_ratio": 29.14205551147461,
+                "p99_before": 0.9827889204025269,
+                "p99_after": 1.2216706275939941,
+                "p99_change_db": 1.889877611560113,
+                "mixture_stft_energy": 123811.6171875,
+                "post_error_energy": 33839.0390625,
+                "initial_error_energy": 32375.41015625
+              },
+              "mid": {
+                "bins": 74849,
+                "max_ratio": 11.063342094421387,
+                "p99_before": 0.9820184707641602,
+                "p99_after": 1.1195663213729858,
+                "p99_change_db": 1.13860338219083,
+                "mixture_stft_energy": 1617996.75,
+                "post_error_energy": 236797.234375,
+                "initial_error_energy": 279969.78125
+              },
+              "high": {
+                "bins": 8112,
+                "max_ratio": 2.0819313526153564,
+                "p99_before": 0.9957005977630615,
+                "p99_after": 1.2762120962142944,
+                "p99_change_db": 2.155881775768161,
+                "mixture_stft_energy": 14700601.0,
+                "post_error_energy": 341871.9375,
+                "initial_error_energy": 715855.5
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 29.14205551147461,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 4.458231292517007,
+                "song_time_s": 313.458231292517,
+                "mixture_fraction_of_channel_peak": 0.005721402354538441,
+                "mixture_bin_energy": 0.5732873678207397,
+                "estimate_bin_energy": 486.8697204589844,
+                "reference_bin_energy": 352.25177001953125,
+                "initial_error_energy": 364.72607421875,
+                "post_error_energy": 122.60157012939453,
+                "fraction_of_total_source_error": 0.0001994875055970624
+              },
+              {
+                "region": "all_active",
+                "ratio": 16.21295928955078,
+                "channel": 1,
+                "frequency_hz": 624.462890625,
+                "segment_time_s": 2.6354648526077096,
+                "song_time_s": 311.6354648526077,
+                "mixture_fraction_of_channel_peak": 0.001182824606075883,
+                "mixture_bin_energy": 0.04065925255417824,
+                "estimate_bin_energy": 10.687692642211914,
+                "reference_bin_energy": 0.022719860076904297,
+                "initial_error_energy": 0.00971138384193182,
+                "post_error_energy": 10.187117576599121,
+                "fraction_of_total_source_error": 1.6575666450080462e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 14.679910659790039,
+                "channel": 1,
+                "frequency_hz": 624.462890625,
+                "segment_time_s": 2.705124716553288,
+                "song_time_s": 311.7051247165533,
+                "mixture_fraction_of_channel_peak": 0.0011455350322648883,
+                "mixture_bin_energy": 0.03813603147864342,
+                "estimate_bin_energy": 8.218306541442871,
+                "reference_bin_energy": 0.09970133751630783,
+                "initial_error_energy": 0.04596075788140297,
+                "post_error_energy": 9.303200721740723,
+                "fraction_of_total_source_error": 1.5137426998990122e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.08536434173584,
+                "channel": 1,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 3.7268027210884354,
+                "song_time_s": 312.72680272108846,
+                "mixture_fraction_of_channel_peak": 0.009862764738500118,
+                "mixture_bin_energy": 2.8269364833831787,
+                "estimate_bin_energy": 484.04718017578125,
+                "reference_bin_energy": 849.514892578125,
+                "initial_error_energy": 847.11962890625,
+                "post_error_energy": 103.52290344238281,
+                "fraction_of_total_source_error": 0.00016844422498252243
+              },
+              {
+                "region": "all_active",
+                "ratio": 11.45480728149414,
+                "channel": 1,
+                "frequency_hz": 301.46484375,
+                "segment_time_s": 3.7732426303854876,
+                "song_time_s": 312.7732426303855,
+                "mixture_fraction_of_channel_peak": 0.0014808776322752237,
+                "mixture_bin_energy": 0.06373193114995956,
+                "estimate_bin_energy": 8.362432479858398,
+                "reference_bin_energy": 1.9193072319030762,
+                "initial_error_energy": 2.2473268508911133,
+                "post_error_energy": 2.273163080215454,
+                "fraction_of_total_source_error": 3.6987098610552493e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 2.0819313526153564,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 3.7732426303854876,
+                "song_time_s": 312.7732426303855,
+                "mixture_fraction_of_channel_peak": 0.12009171396493912,
+                "mixture_bin_energy": 252.5768280029297,
+                "estimate_bin_energy": 1094.7786865234375,
+                "reference_bin_energy": 1043.796875,
+                "initial_error_energy": 534.1990966796875,
+                "post_error_energy": 4.0804924964904785,
+                "fraction_of_total_source_error": 6.639452294621151e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.987499713897705,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 3.5526530612244898,
+                "song_time_s": 312.5526530612245,
+                "mixture_fraction_of_channel_peak": 0.13782832026481628,
+                "mixture_bin_energy": 332.6934814453125,
+                "estimate_bin_energy": 1314.1907958984375,
+                "reference_bin_energy": 1310.4105224609375,
+                "initial_error_energy": 521.8793334960938,
+                "post_error_energy": 18.79808807373047,
+                "fraction_of_total_source_error": 3.058675065403804e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.9831969738006592,
+                "channel": 1,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 3.4133333333333336,
+                "song_time_s": 312.41333333333336,
+                "mixture_fraction_of_channel_peak": 0.12242361903190613,
+                "mixture_bin_energy": 435.5611572265625,
+                "estimate_bin_energy": 1713.092529296875,
+                "reference_bin_energy": 2008.12158203125,
+                "initial_error_energy": 731.3939819335938,
+                "post_error_energy": 16.42169952392578,
+                "fraction_of_total_source_error": 2.672008122317493e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.9428460597991943,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 4.272471655328798,
+                "song_time_s": 313.2724716553288,
+                "mixture_fraction_of_channel_peak": 0.11647450923919678,
+                "mixture_bin_energy": 237.59056091308594,
+                "estimate_bin_energy": 896.8213500976562,
+                "reference_bin_energy": 1181.2677001953125,
+                "initial_error_energy": 1003.08251953125,
+                "post_error_energy": 44.42830276489258,
+                "fraction_of_total_source_error": 7.229019684018567e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.9392569065093994,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 3.93578231292517,
+                "song_time_s": 312.9357823129252,
+                "mixture_fraction_of_channel_peak": 0.1288314312696457,
+                "mixture_bin_energy": 290.67730712890625,
+                "estimate_bin_energy": 1093.1551513671875,
+                "reference_bin_energy": 1071.5133056640625,
+                "initial_error_energy": 447.38720703125,
+                "post_error_energy": 1.7829585075378418,
+                "fraction_of_total_source_error": 2.901088009821251e-06
+              }
+            ],
+            "active_over_2x_count": 567,
+            "active_over_2x_fraction_of_total_error": 0.007618855993543587,
+            "high_peak_review_flag": true
+          },
+          "instrumental": {
+            "groups": {
+              "quiet": {
+                "bins": 695266,
+                "max_ratio": 96647495680.0,
+                "p99_before": 0.9998334050178528,
+                "p99_after": 32895.96484375,
+                "p99_change_db": 90.34429972306638,
+                "mixture_stft_energy": 1471.3680419921875,
+                "post_error_energy": 2074.51806640625,
+                "initial_error_energy": 886.0634765625
+              },
+              "low": {
+                "bins": 281623,
+                "max_ratio": 29.187210083007812,
+                "p99_before": 0.9998366832733154,
+                "p99_after": 1.2295570373535156,
+                "p99_change_db": 1.7963922634764862,
+                "mixture_stft_energy": 123811.6171875,
+                "post_error_energy": 33839.0390625,
+                "initial_error_energy": 32375.41015625
+              },
+              "mid": {
+                "bins": 74849,
+                "max_ratio": 11.69648265838623,
+                "p99_before": 0.9998483061790466,
+                "p99_after": 1.1067783832550049,
+                "p99_change_db": 0.882531060645561,
+                "mixture_stft_energy": 1617996.75,
+                "post_error_energy": 236797.234375,
+                "initial_error_energy": 279969.78125
+              },
+              "high": {
+                "bins": 8112,
+                "max_ratio": 2.067298412322998,
+                "p99_before": 0.9996765851974487,
+                "p99_after": 1.1535801887512207,
+                "p99_change_db": 1.2437653794994592,
+                "mixture_stft_energy": 14700601.0,
+                "post_error_energy": 341871.9375,
+                "initial_error_energy": 715855.5
+              }
+            },
+            "outliers": [
+              {
+                "region": "all_active",
+                "ratio": 29.187210083007812,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 4.458231292517007,
+                "song_time_s": 313.458231292517,
+                "mixture_fraction_of_channel_peak": 0.005721402354538441,
+                "mixture_bin_energy": 0.5732873678207397,
+                "estimate_bin_energy": 488.3796691894531,
+                "reference_bin_energy": 367.76495361328125,
+                "initial_error_energy": 364.7262268066406,
+                "post_error_energy": 122.60157012939453,
+                "fraction_of_total_source_error": 0.0001994875055970624
+              },
+              {
+                "region": "all_active",
+                "ratio": 16.389789581298828,
+                "channel": 1,
+                "frequency_hz": 624.462890625,
+                "segment_time_s": 2.6354648526077096,
+                "song_time_s": 311.6354648526077,
+                "mixture_fraction_of_channel_peak": 0.001182824606075883,
+                "mixture_bin_energy": 0.04065925255417824,
+                "estimate_bin_energy": 10.922099113464355,
+                "reference_bin_energy": 0.017171066254377365,
+                "initial_error_energy": 0.009711382910609245,
+                "post_error_energy": 10.187117576599121,
+                "fraction_of_total_source_error": 1.6575666450080462e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 15.531820297241211,
+                "channel": 1,
+                "frequency_hz": 624.462890625,
+                "segment_time_s": 2.705124716553288,
+                "song_time_s": 311.7051247165533,
+                "mixture_fraction_of_channel_peak": 0.0011455350322648883,
+                "mixture_bin_energy": 0.03813603147864342,
+                "estimate_bin_energy": 9.199837684631348,
+                "reference_bin_energy": 0.02556646429002285,
+                "initial_error_energy": 0.04596076160669327,
+                "post_error_energy": 9.303202629089355,
+                "fraction_of_total_source_error": 1.513743063696893e-05
+              },
+              {
+                "region": "all_active",
+                "ratio": 13.352618217468262,
+                "channel": 1,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 3.7268027210884354,
+                "song_time_s": 312.72680272108846,
+                "mixture_fraction_of_channel_peak": 0.009862764738500118,
+                "mixture_bin_energy": 2.8269364833831787,
+                "estimate_bin_energy": 504.0213623046875,
+                "reference_bin_energy": 847.1373901367188,
+                "initial_error_energy": 847.1197509765625,
+                "post_error_energy": 103.5229263305664,
+                "fraction_of_total_source_error": 0.00016844425408635288
+              },
+              {
+                "region": "all_active",
+                "ratio": 12.060356140136719,
+                "channel": 1,
+                "frequency_hz": 301.46484375,
+                "segment_time_s": 3.7732426303854876,
+                "song_time_s": 312.7732426303855,
+                "mixture_fraction_of_channel_peak": 0.0014808776322752237,
+                "mixture_bin_energy": 0.06373193114995956,
+                "estimate_bin_energy": 9.269948959350586,
+                "reference_bin_energy": 2.404963970184326,
+                "initial_error_energy": 2.2473270893096924,
+                "post_error_energy": 2.273163080215454,
+                "fraction_of_total_source_error": 3.6987098610552493e-06
+              },
+              {
+                "region": "high_energy",
+                "ratio": 2.067298412322998,
+                "channel": 1,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 4.284081632653061,
+                "song_time_s": 313.28408163265306,
+                "mixture_fraction_of_channel_peak": 0.10489164292812347,
+                "mixture_bin_energy": 319.7425842285156,
+                "estimate_bin_energy": 1366.4913330078125,
+                "reference_bin_energy": 2292.175537109375,
+                "initial_error_energy": 2057.900390625,
+                "post_error_energy": 119.40283203125,
+                "fraction_of_total_source_error": 0.00019428278028499335
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.959858775138855,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 4.098321995464852,
+                "song_time_s": 313.09832199546486,
+                "mixture_fraction_of_channel_peak": 0.11347512900829315,
+                "mixture_bin_energy": 225.5115509033203,
+                "estimate_bin_energy": 866.2003784179688,
+                "reference_bin_energy": 1278.400146484375,
+                "initial_error_energy": 1063.5390625,
+                "post_error_energy": 50.03216552734375,
+                "fraction_of_total_source_error": 8.14083541627042e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.9571824073791504,
+                "channel": 0,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 4.272471655328798,
+                "song_time_s": 313.2724716553288,
+                "mixture_fraction_of_channel_peak": 0.11647450923919678,
+                "mixture_bin_energy": 237.59056091308594,
+                "estimate_bin_energy": 910.1056518554688,
+                "reference_bin_energy": 1005.258544921875,
+                "initial_error_energy": 1003.08251953125,
+                "post_error_energy": 44.42830276489258,
+                "fraction_of_total_source_error": 7.229019684018567e-05
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.8571988344192505,
+                "channel": 1,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 4.690430839002268,
+                "song_time_s": 313.69043083900226,
+                "mixture_fraction_of_channel_peak": 0.1212887391448021,
+                "mixture_bin_energy": 427.523193359375,
+                "estimate_bin_energy": 1474.6075439453125,
+                "reference_bin_energy": 3234.187744140625,
+                "initial_error_energy": 2938.135498046875,
+                "post_error_energy": 370.5494384765625,
+                "fraction_of_total_source_error": 0.0006029285141266882
+              },
+              {
+                "region": "high_energy",
+                "ratio": 1.8283036947250366,
+                "channel": 1,
+                "frequency_hz": 193.798828125,
+                "segment_time_s": 3.0650340136054424,
+                "song_time_s": 312.06503401360544,
+                "mixture_fraction_of_channel_peak": 0.13299746811389923,
+                "mixture_bin_energy": 514.050048828125,
+                "estimate_bin_energy": 1718.312255859375,
+                "reference_bin_energy": 3272.999755859375,
+                "initial_error_energy": 3093.30810546875,
+                "post_error_energy": 295.181640625,
+                "fraction_of_total_source_error": 0.00048029606114141643
+              }
+            ],
+            "active_over_2x_count": 571,
+            "active_over_2x_fraction_of_total_error": 0.008318745765037923,
+            "high_peak_review_flag": true
+          }
+        },
+        "waveform": {
+          "mixture": {
+            "peak": 0.7785239219665527,
+            "rms": 0.14222276210784912,
+            "clipped_samples": 0
+          },
+          "reference_vocals": {
+            "peak": 0.6245815753936768,
+            "rms": 0.12851548194885254,
+            "clipped_samples": 0
+          },
+          "reference_instrumental": {
+            "peak": 0.29362785816192627,
+            "rms": 0.0608380101621151,
+            "clipped_samples": 0
+          },
+          "exp04_vocals": {
+            "peak": 0.6580082774162292,
+            "rms": 0.12014921009540558,
+            "clipped_samples": 0
+          },
+          "exp04_instrumental": {
+            "peak": 0.25798436999320984,
+            "rms": 0.050779376178979874,
+            "clipped_samples": 0
+          },
+          "mse_vocals": {
+            "peak": 0.6370760202407837,
+            "rms": 0.12483472377061844,
+            "clipped_samples": 0
+          },
+          "mse_instrumental": {
+            "peak": 0.28384435176849365,
+            "rms": 0.0556732714176178,
+            "clipped_samples": 0
+          }
+        },
+        "audio_dir": "reports/exp07/complex_mse_formal/audio/04"
+      }
+    ],
+    "failures": [],
+    "listening_judgment": "pending independent listening"
+  },
+  "full_song": {
+    "track": "Music Delta - Rock.stem",
+    "samples": 568493,
+    "variants": {
+      "full": {
+        "global_nrmse_pct": 2.1121214053090865e-05,
+        "global_max_abs": 3.5762786865234375e-07,
+        "max_seam_window_abs": 2.980232238769531e-07
+      },
+      "magnitude_only": {
+        "global_nrmse_pct": 2.106467837111169e-05,
+        "global_max_abs": 3.5762786865234375e-07,
+        "max_seam_window_abs": 3.5762786865234375e-07
+      },
+      "phase_only": {
+        "global_nrmse_pct": 2.113467039454758e-05,
+        "global_max_abs": 3.5762786865234375e-07,
+        "max_seam_window_abs": 2.384185791015625e-07
+      }
+    }
+  },
+  "protected_checkpoints_unchanged": true,
+  "previous_reports_unchanged": true,
+  "passed": false
+}

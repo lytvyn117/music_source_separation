@@ -1,0 +1,19 @@
+{
+  "gates": {
+    "updates": true,
+    "throughput": true,
+    "reserved": true,
+    "headroom": true,
+    "gradient_clipping": true,
+    "finite_reconstruction": true,
+    "fitting_loss_decreased": true,
+    "fitting_vocal_sdr_improved": true,
+    "fitting_absolute_bleed_decreased": true,
+    "held_absolute_bleed_decreased": true,
+    "major_branch_gradients": true,
+    "resume": true,
+    "bounded_oracle": true
+  },
+  "estimated_training_hours_excluding_validation": 4.065962026596069,
+  "decision": "GO"
+}

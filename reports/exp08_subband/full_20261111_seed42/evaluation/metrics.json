@@ -1,0 +1,1473 @@
+{
+  "selected_epoch": 53,
+  "baseline": [
+    {
+      "track": "James May - On The Line.stem",
+      "vocal_sdr": 8.198591165170372,
+      "instrumental_sdr": 16.13205065675582,
+      "vocal_si_sdr": 7.580806354918331,
+      "bleed": 0.1482703427399684,
+      "consistency": 2.199167101935018e-05,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        2.363484369194699,
+        0.10151415892656605
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.5979736412613209,
+        -0.17794424893831343
+      ],
+      "bleed_energy_pct": 2.19840945362277,
+      "output_peak": [
+        0.44146305322647095,
+        0.8649929761886597
+      ]
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "vocal_sdr": 8.075699282088753,
+      "instrumental_sdr": 12.787354272964107,
+      "vocal_si_sdr": 7.462931683108773,
+      "bleed": 0.12456795445449106,
+      "consistency": 0.19627876579761505,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.25832112130038765
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.4085203077835389,
+        -0.27085944374205795
+      ],
+      "bleed_energy_pct": 1.551717527697616,
+      "output_peak": [
+        0.3971473276615143,
+        0.9888352155685425
+      ]
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "vocal_sdr": 3.757929357422535,
+      "instrumental_sdr": 12.300477006865968,
+      "vocal_si_sdr": 1.5540817085995595,
+      "bleed": 0.4300448023658359,
+      "consistency": 0.0003469374787528068,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        2.828953217153888,
+        0.12233951354767114
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -2.5758290266003976,
+        -0.05543667330389623
+      ],
+      "bleed_energy_pct": 18.49385320418709,
+      "output_peak": [
+        0.28737083077430725,
+        0.9855758547782898
+      ]
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "vocal_sdr": 7.37613922603178,
+      "instrumental_sdr": 13.86488397325527,
+      "vocal_si_sdr": 6.585775280778182,
+      "bleed": 0.21747080698829946,
+      "consistency": 0.05966397374868393,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        2.56019395093467,
+        0.10706337494098866
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.2092224195397017,
+        -0.02217584096148995
+      ],
+      "bleed_energy_pct": 4.729355189214219,
+      "output_peak": [
+        0.5528126955032349,
+        0.9695654511451721
+      ]
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "vocal_sdr": 8.626859060586458,
+      "instrumental_sdr": 9.655391141951,
+      "vocal_si_sdr": 8.00290710665187,
+      "bleed": 0.13077751909829177,
+      "consistency": 0.20713505148887634,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.5529979831100439,
+        0.909416005321153
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.6364666433610351,
+        -0.6069333361398989
+      ],
+      "bleed_energy_pct": 1.710275950150407,
+      "output_peak": [
+        0.5460067987442017,
+        0.8018283843994141
+      ]
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "vocal_sdr": 3.6897496348111036,
+      "instrumental_sdr": 18.337798054807138,
+      "vocal_si_sdr": 1.7154918749380248,
+      "bleed": 0.3435230133481761,
+      "consistency": 0.040493350476026535,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.5435494991685008
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.12112526999122762,
+        -0.10733451455205628
+      ],
+      "bleed_energy_pct": 11.800806069981116,
+      "output_peak": [
+        0.37039700150489807,
+        0.9975188374519348
+      ]
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "vocal_sdr": 8.412439462127569,
+      "instrumental_sdr": 11.52649945129253,
+      "vocal_si_sdr": 7.770503187263046,
+      "bleed": 0.23533001576729978,
+      "consistency": 4.172325134277344e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.267517221510598,
+        0.6201342532374953
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.378663383710553,
+        -0.07725609193449537
+      ],
+      "bleed_energy_pct": 5.5380216321037565,
+      "output_peak": [
+        0.6123090386390686,
+        0.8908191919326782
+      ]
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "vocal_sdr": 6.792287116915602,
+      "instrumental_sdr": 31.571475717122322,
+      "vocal_si_sdr": 6.009229132585453,
+      "bleed": 0.2139263252620699,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        2.3479218738489753,
+        0.016445771650601158
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.1149209090510317,
+        -0.18142954505870074
+      ],
+      "bleed_energy_pct": 4.576447264013293,
+      "output_peak": [
+        0.48556312918663025,
+        0.9857605695724487
+      ]
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "vocal_sdr": 7.123350068742301,
+      "instrumental_sdr": 15.254219177212738,
+      "vocal_si_sdr": 6.225364484296362,
+      "bleed": 0.1719617764725067,
+      "consistency": 0.00010906030365731567,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.9582730104144996,
+        0.5302776662945932
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.7428298116193972,
+        -0.3650978652057475
+      ],
+      "bleed_energy_pct": 2.9570852567580364,
+      "output_peak": [
+        0.5215669274330139,
+        0.9502070546150208
+      ]
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "vocal_sdr": 4.780758546940256,
+      "instrumental_sdr": 13.204021524225475,
+      "vocal_si_sdr": 3.2491948987798853,
+      "bleed": 0.25140211339245017,
+      "consistency": 0.062302786856889725,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.9935921650716435
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.3973555009594124,
+        -0.4833926236264994
+      ],
+      "bleed_energy_pct": 6.320302261819037,
+      "output_peak": [
+        0.5158360600471497,
+        0.8754910230636597
+      ]
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "vocal_sdr": 5.7135957933315975,
+      "instrumental_sdr": 10.692625205422777,
+      "vocal_si_sdr": 4.447786532614337,
+      "bleed": 0.3246161574972592,
+      "consistency": 4.172325134277344e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        2.700901318881446,
+        0.23574589387648076
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.9379202357286942,
+        -0.15065696198156325
+      ],
+      "bleed_energy_pct": 10.537564970828539,
+      "output_peak": [
+        0.46207332611083984,
+        0.9589451551437378
+      ]
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "vocal_sdr": 4.0015827788228995,
+      "instrumental_sdr": 11.264171263521714,
+      "vocal_si_sdr": 2.422354018199657,
+      "bleed": 0.1774077283023326,
+      "consistency": 0.0028501846827566624,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.836202407424397,
+        0.26920150325925074
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.21126941204975966,
+        -0.4568496187644534
+      ],
+      "bleed_energy_pct": 3.147350206139426,
+      "output_peak": [
+        0.6010774374008179,
+        0.7930370569229126
+      ]
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "vocal_sdr": 6.467694622016692,
+      "instrumental_sdr": 13.015301658339666,
+      "vocal_si_sdr": 5.773020796343468,
+      "bleed": 0.15963494555068924,
+      "consistency": 0.06830061972141266,
+      "consistency_limit": 2.0122735500335696e-05,
+      "side_error": [
+        null,
+        0.8178301939117594
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.69813559663924,
+        -0.2714702787443926
+      ],
+      "bleed_energy_pct": 2.548331584097152,
+      "output_peak": [
+        0.5066811442375183,
+        0.8040457367897034
+      ]
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "vocal_sdr": 6.741539742096972,
+      "instrumental_sdr": 10.059814243780057,
+      "vocal_si_sdr": 5.7601029245264925,
+      "bleed": 0.2098551762521011,
+      "consistency": 0.027150169014930725,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.31144667008424837,
+        1.0613163092884843
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.045334747232247,
+        -0.5859119899907249
+      ],
+      "bleed_energy_pct": 4.4039194999800415,
+      "output_peak": [
+        0.584757387638092,
+        0.7366520166397095
+      ]
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "vocal_sdr": 2.4494971282150404,
+      "instrumental_sdr": 9.808755407785952,
+      "vocal_si_sdr": 0.7760389236390737,
+      "bleed": 0.23591214200393845,
+      "consistency": 0.020533746108412743,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.5957447312173808
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.15072818746034722,
+        -0.7826479733655907
+      ],
+      "bleed_energy_pct": 5.565453874488642,
+      "output_peak": [
+        0.48065248131752014,
+        0.8705918192863464
+      ]
+    }
+  ],
+  "native": [
+    {
+      "track": "James May - On The Line.stem",
+      "vocal_sdr": 7.677525280818434,
+      "instrumental_sdr": 15.937322824658303,
+      "vocal_si_sdr": 7.113165003410474,
+      "bleed": 0.155015691492249,
+      "consistency": 4.172325134277344e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        3.186616556067997,
+        0.152460441503525
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.591806086076151,
+        -0.18220668533412726
+      ],
+      "bleed_energy_pct": 2.402986460882012,
+      "output_peak": [
+        0.42006129026412964,
+        0.8698223233222961
+      ]
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "vocal_sdr": 7.5899846782426215,
+      "instrumental_sdr": 12.527759069969138,
+      "vocal_si_sdr": 7.000143344763343,
+      "bleed": 0.1309624785952612,
+      "consistency": 4.172325134277344e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.2840357608623535
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.4461150217135218,
+        -0.2468486964547023
+      ],
+      "bleed_energy_pct": 1.7151170799814246,
+      "output_peak": [
+        0.35466575622558594,
+        0.9918675422668457
+      ]
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "vocal_sdr": 4.284820762147137,
+      "instrumental_sdr": 12.573822536410901,
+      "vocal_si_sdr": 2.511532601559958,
+      "bleed": 0.36917432275489676,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.805818928576213,
+        0.20114947190543328
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.9726076715237264,
+        -0.13226044060960856
+      ],
+      "bleed_energy_pct": 13.628968058153667,
+      "output_peak": [
+        0.2986781597137451,
+        0.9870713353157043
+      ]
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "vocal_sdr": 6.7489607395529045,
+      "instrumental_sdr": 13.29765498798454,
+      "vocal_si_sdr": 5.776266770763533,
+      "bleed": 0.15702837702785458,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.8060820815948699,
+        0.43104241367809604
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.5363994881777405,
+        -0.23425329643738266
+      ],
+      "bleed_energy_pct": 2.4657911192002047,
+      "output_peak": [
+        0.5844324231147766,
+        0.9041578769683838
+      ]
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "vocal_sdr": 7.967011344618426,
+      "instrumental_sdr": 8.745753200406428,
+      "vocal_si_sdr": 7.218436071181857,
+      "bleed": 0.1801233243901569,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.2752883792961813,
+        0.6646733269786776
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.9801860569955114,
+        -0.27331043035619207
+      ],
+      "bleed_energy_pct": 3.2444411989361694,
+      "output_peak": [
+        0.541012704372406,
+        0.8954243659973145
+      ]
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "vocal_sdr": 2.648864354771756,
+      "instrumental_sdr": 17.40139110074957,
+      "vocal_si_sdr": 0.45470224214422955,
+      "bleed": 0.33203048785587186,
+      "consistency": 5.960464477539062e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.8738616668466612
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.6464254294312878,
+        -0.1423285663129616
+      ],
+      "bleed_energy_pct": 11.024424486580827,
+      "output_peak": [
+        0.35968202352523804,
+        0.9916287660598755
+      ]
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "vocal_sdr": 8.327398167016716,
+      "instrumental_sdr": 11.186748178139485,
+      "vocal_si_sdr": 7.638432578098664,
+      "bleed": 0.16554792514978212,
+      "consistency": 4.172325134277344e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.9688221815911513,
+        1.2489570177939322
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.7327601263240592,
+        -0.377911688434858
+      ],
+      "bleed_energy_pct": 2.7406115521397862,
+      "output_peak": [
+        0.6496764421463013,
+        0.7790631055831909
+      ]
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "vocal_sdr": 7.204480116454172,
+      "instrumental_sdr": 31.320660503457717,
+      "vocal_si_sdr": 6.435642044673986,
+      "bleed": 0.15546174639091373,
+      "consistency": 5.960464477539062e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.4159640044006268,
+        0.24782231418384393
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.576301776693377,
+        -0.34908005846857904
+      ],
+      "bleed_energy_pct": 2.4168354590912777,
+      "output_peak": [
+        0.5097426772117615,
+        0.9831519722938538
+      ]
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "vocal_sdr": 6.320186740211966,
+      "instrumental_sdr": 14.800114052161426,
+      "vocal_si_sdr": 5.229975779171908,
+      "bleed": 0.19411736038521005,
+      "consistency": 4.172325134277344e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.2457193987429365,
+        0.43342588043451064
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.8767487247642692,
+        -0.3235056403609535
+      ],
+      "bleed_energy_pct": 3.768154960292151,
+      "output_peak": [
+        0.5599038600921631,
+        0.9598321914672852
+      ]
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "vocal_sdr": 5.5713608917941695,
+      "instrumental_sdr": 14.336818548962807,
+      "vocal_si_sdr": 4.20079965879934,
+      "bleed": 0.2082618210029453,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.971846693890581
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.3764963554068243,
+        -0.48405920534899505
+      ],
+      "bleed_energy_pct": 4.337298608746282,
+      "output_peak": [
+        0.554201066493988,
+        0.8670174479484558
+      ]
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "vocal_sdr": 5.777128282789108,
+      "instrumental_sdr": 10.339291856489059,
+      "vocal_si_sdr": 4.503375178326025,
+      "bleed": 0.24321771964354683,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.38127512392785,
+        0.4888729487354698
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.0711333943144632,
+        -0.34166535277655885
+      ],
+      "bleed_energy_pct": 5.915485914860694,
+      "output_peak": [
+        0.513299822807312,
+        0.9432433247566223
+      ]
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "vocal_sdr": 4.109559240606738,
+      "instrumental_sdr": 11.747732723439166,
+      "vocal_si_sdr": 2.8641988941423078,
+      "bleed": 0.17282433101138853,
+      "consistency": 4.172325134277344e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        2.1092301622787626,
+        0.15240015527104775
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.24373169807696074,
+        -0.4340694975735624
+      ],
+      "bleed_energy_pct": 2.986824938953399,
+      "output_peak": [
+        0.646215558052063,
+        0.802564263343811
+      ]
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "vocal_sdr": 5.738567801786093,
+      "instrumental_sdr": 12.075039567172093,
+      "vocal_si_sdr": 4.6676194763902235,
+      "bleed": 0.17633391291964468,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2.0122735500335696e-05,
+      "side_error": [
+        null,
+        0.9709372122074247
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.6338440376138894,
+        -0.3870956124818853
+      ],
+      "bleed_energy_pct": 3.109364884555283,
+      "output_peak": [
+        0.5379302501678467,
+        0.7830053567886353
+      ]
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "vocal_sdr": 6.465009674833301,
+      "instrumental_sdr": 9.933861029214906,
+      "vocal_si_sdr": 5.364422077976462,
+      "bleed": 0.2229022817748239,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.9797668306553842,
+        0.8119466559711213
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.1279188064556358,
+        -0.4703090619700082
+      ],
+      "bleed_energy_pct": 4.9685427220423,
+      "output_peak": [
+        0.5993178486824036,
+        0.8097095489501953
+      ]
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "vocal_sdr": 2.379717698830269,
+      "instrumental_sdr": 9.75110833733383,
+      "vocal_si_sdr": 0.9277514546157503,
+      "bleed": 0.1677698122424524,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.6205385763861346
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.6025789852462544,
+        -1.0142320700724825
+      ],
+      "bleed_energy_pct": 2.8146709899867735,
+      "output_peak": [
+        0.48477983474731445,
+        0.8486058115959167
+      ]
+    }
+  ],
+  "matched_six_seconds": [
+    {
+      "track": "James May - On The Line.stem",
+      "vocal_sdr": 7.756880808713928,
+      "instrumental_sdr": 15.926068664812673,
+      "vocal_si_sdr": 7.120762846051284,
+      "bleed": 0.15845447904027912,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        3.392032137651814,
+        0.19498275914292929
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.6181348871361673,
+        -0.1728676139641036
+      ],
+      "bleed_energy_pct": 2.5107821927926257,
+      "output_peak": [
+        0.4200064539909363,
+        0.8675663471221924
+      ]
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "vocal_sdr": 7.892646849416298,
+      "instrumental_sdr": 12.677758348182952,
+      "vocal_si_sdr": 7.272335963329599,
+      "bleed": 0.120646150398567,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.29604032134156416
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.35788825768546784,
+        -0.28534375014332786
+      ],
+      "bleed_energy_pct": 1.455549360599365,
+      "output_peak": [
+        0.35361865162849426,
+        0.9909815192222595
+      ]
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "vocal_sdr": 4.192248172927135,
+      "instrumental_sdr": 12.52899214080701,
+      "vocal_si_sdr": 2.407315068611411,
+      "bleed": 0.37609337879406407,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.9816820536695359,
+        0.19872200389857403
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -2.039431988236155,
+        -0.14182331877587667
+      ],
+      "bleed_energy_pct": 14.144622957273537,
+      "output_peak": [
+        0.2947021722793579,
+        0.986842930316925
+      ]
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "vocal_sdr": 6.793027499031484,
+      "instrumental_sdr": 13.135927090811874,
+      "vocal_si_sdr": 5.849564676177819,
+      "bleed": 0.15469906552478696,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.8379910258725869,
+        0.4341404188584555
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.5063276221827662,
+        -0.2514717971005987
+      ],
+      "bleed_energy_pct": 2.3931800874242333,
+      "output_peak": [
+        0.5825855135917664,
+        0.9144192337989807
+      ]
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "vocal_sdr": 7.964694285759098,
+      "instrumental_sdr": 8.734557710951073,
+      "vocal_si_sdr": 7.248337258510655,
+      "bleed": 0.17455403887359947,
+      "consistency": 3.8743019104003906e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.1185456207608766,
+        0.7378248427933114
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.9153932033957496,
+        -0.33461753445944464
+      ],
+      "bleed_energy_pct": 3.046911248708607,
+      "output_peak": [
+        0.5811493396759033,
+        0.8870630860328674
+      ]
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "vocal_sdr": 2.6792991724754622,
+      "instrumental_sdr": 17.287664041278504,
+      "vocal_si_sdr": 0.5264894328633491,
+      "bleed": 0.32623145069641274,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.8623161149232668
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.6707121399070834,
+        -0.14630555813469193
+      ],
+      "bleed_energy_pct": 10.642695942348597,
+      "output_peak": [
+        0.36246028542518616,
+        0.990925133228302
+      ]
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "vocal_sdr": 8.328477510329241,
+      "instrumental_sdr": 11.269344370944275,
+      "vocal_si_sdr": 7.66341814786642,
+      "bleed": 0.1683414585938817,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.819950864050904,
+        1.200530159107905
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.757978294473935,
+        -0.36307982610596695
+      ],
+      "bleed_energy_pct": 2.8338846681515584,
+      "output_peak": [
+        0.6551710963249207,
+        0.7823496460914612
+      ]
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "vocal_sdr": 7.101098899786924,
+      "instrumental_sdr": 31.24745253803595,
+      "vocal_si_sdr": 6.359567186035111,
+      "bleed": 0.16050448559330535,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.5681643927066795,
+        0.19299537906713304
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.6319486760264437,
+        -0.31737634580644275
+      ],
+      "bleed_energy_pct": 2.5761689895571567,
+      "output_peak": [
+        0.5072367191314697,
+        0.981957733631134
+      ]
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "vocal_sdr": 6.377416421973855,
+      "instrumental_sdr": 14.670960668850132,
+      "vocal_si_sdr": 5.289716159271428,
+      "bleed": 0.19641782283064854,
+      "consistency": 5.960464477539062e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.293350985011149,
+        0.41075068125051023
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.9049768425195055,
+        -0.31960816859112784
+      ],
+      "bleed_energy_pct": 3.857996112553204,
+      "output_peak": [
+        0.5528572201728821,
+        0.9548894762992859
+      ]
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "vocal_sdr": 5.346248352107912,
+      "instrumental_sdr": 14.12233940390082,
+      "vocal_si_sdr": 4.184818129669471,
+      "bleed": 0.19966538658430055,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        1.0228598384706102
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.22567920787576648,
+        -0.5344907749367122
+      ],
+      "bleed_energy_pct": 3.9866266599858187,
+      "output_peak": [
+        0.5668753981590271,
+        0.8640239238739014
+      ]
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "vocal_sdr": 5.764407067832502,
+      "instrumental_sdr": 10.342452690902352,
+      "vocal_si_sdr": 4.52305158197599,
+      "bleed": 0.2509727897394783,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.514774405240837,
+        0.4426587010092347
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.1566245268223523,
+        -0.313610277069076
+      ],
+      "bleed_energy_pct": 6.298734118961638,
+      "output_peak": [
+        0.5148143172264099,
+        0.9453626871109009
+      ]
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "vocal_sdr": 4.078084608289229,
+      "instrumental_sdr": 11.529632055192812,
+      "vocal_si_sdr": 2.983849821856312,
+      "bleed": 0.1650577715685586,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        1.956567077696194,
+        0.18809651538238525
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.33148542648323515,
+        -0.4618494996413178
+      ],
+      "bleed_energy_pct": 2.7244067955178473,
+      "output_peak": [
+        0.6390779614448547,
+        0.7984760999679565
+      ]
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "vocal_sdr": 5.7741904171935445,
+      "instrumental_sdr": 12.099867043691543,
+      "vocal_si_sdr": 4.886014029740073,
+      "bleed": 0.1687233972591025,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2.0122735500335696e-05,
+      "side_error": [
+        null,
+        0.9979005007370562
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -0.5542572003761455,
+        -0.41532558933716796
+      ],
+      "bleed_energy_pct": 2.8467584782652913,
+      "output_peak": [
+        0.5435560941696167,
+        0.7914823293685913
+      ]
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "vocal_sdr": 6.468600364435236,
+      "instrumental_sdr": 9.995484886444224,
+      "vocal_si_sdr": 5.370788904162893,
+      "bleed": 0.22146309182696156,
+      "consistency": 5.364418029785156e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        0.9557349938548089,
+        0.8249363023600047
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        -1.1193103655726846,
+        -0.4745480426719298
+      ],
+      "bleed_energy_pct": 4.90459010415572,
+      "output_peak": [
+        0.5969803333282471,
+        0.8174126148223877
+      ]
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "vocal_sdr": 2.5973898056579063,
+      "instrumental_sdr": 9.575599150869376,
+      "vocal_si_sdr": 1.093033459328672,
+      "bleed": 0.17224841773528488,
+      "consistency": 4.76837158203125e-07,
+      "consistency_limit": 2e-05,
+      "side_error": [
+        null,
+        0.5965577544918972
+      ],
+      "clipped": [
+        0.0,
+        0.0
+      ],
+      "rms_gain_db": [
+        0.5632988641474911,
+        -0.9851149348171848
+      ],
+      "bleed_energy_pct": 2.96695174123092,
+      "output_peak": [
+        0.48065146803855896,
+        0.8309492468833923
+      ]
+    }
+  ],
+  "grade": {
+    "decision": "NO-GO",
+    "gates": {
+      "vocal_sdr": false,
+      "instrumental_sdr": false,
+      "vocal_si_sdr": false,
+      "bleed": true,
+      "track_reliability": false,
+      "mixture_consistency": true,
+      "stereo": true,
+      "clipping": true
+    },
+    "medians": {
+      "vocal_sdr": 6.320186740211966,
+      "instrumental_sdr": 12.527759069969138,
+      "vocal_si_sdr": 5.229975779171908,
+      "bleed": 0.17633391291964468
+    },
+    "vocal_wins": 5,
+    "large_losses": 1,
+    "bootstrap_seed": 42,
+    "paired_95_ci": {
+      "vocal_sdr": [
+        -0.6271784864788756,
+        0.06353248945751044
+      ],
+      "instrumental_sdr": [
+        -0.5672289852707308,
+        -0.12595321456515052
+      ],
+      "vocal_si_sdr": [
+        -0.8095085100146493,
+        0.15171253097667659
+      ],
+      "bleed": [
+        -0.060870479610939165,
+        0.006745348752280611
+      ]
+    },
+    "deltas": [
+      {
+        "vocal_sdr": -0.6271784864788756,
+        "instrumental_sdr": -0.5672289852707308,
+        "vocal_si_sdr": -0.8095085100146493,
+        "bleed": -0.06044242996044488,
+        "track": "ANiMAL - Easy Tiger.stem"
+      },
+      {
+        "vocal_sdr": 0.10797646178383857,
+        "instrumental_sdr": 0.4835614599174516,
+        "vocal_si_sdr": 0.441844875942651,
+        "bleed": -0.0045833972909440635,
+        "track": "ANiMAL - Rockshow.stem"
+      },
+      {
+        "vocal_sdr": -0.08504129511085345,
+        "instrumental_sdr": -0.33975127315304476,
+        "vocal_si_sdr": -0.13207060916438174,
+        "bleed": -0.06978209061751767,
+        "track": "Actions - Devil_s Words.stem"
+      },
+      {
+        "vocal_sdr": -0.803163328530335,
+        "instrumental_sdr": -0.45410512505131173,
+        "vocal_si_sdr": -0.9953887051244541,
+        "bleed": 0.022155583912703336,
+        "track": "Bill Chudziak - Children Of No-one.stem"
+      },
+      {
+        "vocal_sdr": -0.4857146038461311,
+        "instrumental_sdr": -0.2595952029949693,
+        "vocal_si_sdr": -0.46278833834543054,
+        "bleed": 0.00639452414077013,
+        "track": "James May - If You Say.stem"
+      },
+      {
+        "vocal_sdr": -0.5210658843519376,
+        "instrumental_sdr": -0.19472783209751654,
+        "vocal_si_sdr": -0.467641351507857,
+        "bleed": 0.006745348752280611,
+        "track": "James May - On The Line.stem"
+      },
+      {
+        "vocal_sdr": -1.0408852800393475,
+        "instrumental_sdr": -0.936406954057567,
+        "vocal_si_sdr": -1.2607896327937953,
+        "bleed": -0.011492525492304229,
+        "track": "Lushlife - Toynbee Suite.stem"
+      },
+      {
+        "vocal_sdr": -0.7291268202305989,
+        "instrumental_sdr": -0.9402620911675736,
+        "vocal_si_sdr": -1.1054013199532449,
+        "bleed": 0.01669896736895543,
+        "track": "Music Delta - Beatles.stem"
+      },
+      {
+        "vocal_sdr": -0.27653006726367124,
+        "instrumental_sdr": -0.12595321456515052,
+        "vocal_si_sdr": -0.39568084655003055,
+        "bleed": 0.013047105522722813,
+        "track": "Music Delta - Britpop.stem"
+      },
+      {
+        "vocal_sdr": -0.6598477159680325,
+        "instrumental_sdr": -0.9096379415445721,
+        "vocal_si_sdr": -0.7844710354700126,
+        "bleed": 0.049345805291865136,
+        "track": "Music Delta - Rock.stem"
+      },
+      {
+        "vocal_sdr": 0.41219299953857025,
+        "instrumental_sdr": -0.25081521366460535,
+        "vocal_si_sdr": 0.4264129120885327,
+        "bleed": -0.058464578871156164,
+        "track": "Patrick Talbot - Set Me Free.stem"
+      },
+      {
+        "vocal_sdr": -0.06977942938477133,
+        "instrumental_sdr": -0.057647070452121696,
+        "vocal_si_sdr": 0.15171253097667659,
+        "bleed": -0.06814232976148604,
+        "track": "Port St Willow - Stay Even.stem"
+      },
+      {
+        "vocal_sdr": 0.06353248945751044,
+        "instrumental_sdr": -0.3533333489337185,
+        "vocal_si_sdr": 0.05558864571168787,
+        "bleed": -0.08139843785371237,
+        "track": "Remember December - C U Next Time.stem"
+      },
+      {
+        "vocal_sdr": 0.7906023448539132,
+        "instrumental_sdr": 1.1327970247373322,
+        "vocal_si_sdr": 0.951604760019455,
+        "bleed": -0.04314029238950487,
+        "track": "Spike Mullings - Mike_s Sulking.stem"
+      },
+      {
+        "vocal_sdr": 0.5268914047246023,
+        "instrumental_sdr": 0.2733455295449332,
+        "vocal_si_sdr": 0.9574508929603986,
+        "bleed": -0.060870479610939165,
+        "track": "Traffic Experiment - Once More (With Feeling).stem"
+      }
+    ]
+  },
+  "matched_sensitivity": {
+    "decision": "NO-GO",
+    "gates": {
+      "vocal_sdr": false,
+      "instrumental_sdr": false,
+      "vocal_si_sdr": false,
+      "bleed": true,
+      "track_reliability": false,
+      "mixture_consistency": true,
+      "stereo": true,
+      "clipping": true
+    },
+    "medians": {
+      "vocal_sdr": 6.377416421973855,
+      "instrumental_sdr": 12.52899214080701,
+      "vocal_si_sdr": 5.289716159271428,
+      "bleed": 0.17224841773528488
+    },
+    "vocal_wins": 6,
+    "large_losses": 1,
+    "bootstrap_seed": 42,
+    "paired_95_ci": {
+      "vocal_sdr": [
+        -0.5831117270002961,
+        0.14789267744286594
+      ],
+      "instrumental_sdr": [
+        -0.7289568824433967,
+        -0.06432935733583278
+      ],
+      "vocal_si_sdr": [
+        -0.7362106046003634,
+        0.31699453568959823
+      ],
+      "bleed": [
+        -0.0627717414635125,
+        0.009088451708413242
+      ]
+    },
+    "deltas": [
+      {
+        "vocal_sdr": -0.5831117270002961,
+        "instrumental_sdr": -0.7289568824433967,
+        "vocal_si_sdr": -0.7362106046003634,
+        "bleed": -0.0627717414635125,
+        "track": "ANiMAL - Easy Tiger.stem"
+      },
+      {
+        "vocal_sdr": 0.07650182946632977,
+        "instrumental_sdr": 0.2654607916710976,
+        "vocal_si_sdr": 0.5614958036566553,
+        "bleed": -0.012349956733773981,
+        "track": "ANiMAL - Rockshow.stem"
+      },
+      {
+        "vocal_sdr": -0.08396195179832766,
+        "instrumental_sdr": -0.2571550803482552,
+        "vocal_si_sdr": -0.10708503939662606,
+        "bleed": -0.06698855717341809,
+        "track": "Actions - Devil_s Words.stem"
+      },
+      {
+        "vocal_sdr": -0.7459336467684459,
+        "instrumental_sdr": -0.5832585083626061,
+        "vocal_si_sdr": -0.9356483250249337,
+        "bleed": 0.02445604635814183,
+        "track": "Bill Chudziak - Children Of No-one.stem"
+      },
+      {
+        "vocal_sdr": -0.1830524326724543,
+        "instrumental_sdr": -0.10959592478115532,
+        "vocal_si_sdr": -0.1905957197791741,
+        "bleed": -0.003921804055924058,
+        "track": "James May - If You Say.stem"
+      },
+      {
+        "vocal_sdr": -0.4417103564564444,
+        "instrumental_sdr": -0.20598199194314581,
+        "vocal_si_sdr": -0.4600435088670469,
+        "bleed": 0.010184136300310731,
+        "track": "James May - On The Line.stem"
+      },
+      {
+        "vocal_sdr": -1.0104504623356414,
+        "instrumental_sdr": -1.0501340135286341,
+        "vocal_si_sdr": -1.1890024420746756,
+        "bleed": -0.017291562651763348,
+        "track": "Lushlife - Toynbee Suite.stem"
+      },
+      {
+        "vocal_sdr": -0.6935042048231477,
+        "instrumental_sdr": -0.9154346146481238,
+        "vocal_si_sdr": -0.8870067666033954,
+        "bleed": 0.009088451708413242,
+        "track": "Music Delta - Beatles.stem"
+      },
+      {
+        "vocal_sdr": -0.2729393776617357,
+        "instrumental_sdr": -0.06432935733583278,
+        "vocal_si_sdr": -0.3893140203635994,
+        "bleed": 0.011607915574860461,
+        "track": "Music Delta - Britpop.stem"
+      },
+      {
+        "vocal_sdr": -0.6621647748273602,
+        "instrumental_sdr": -0.9208334309999273,
+        "vocal_si_sdr": -0.7545698481412151,
+        "bleed": 0.04377651977530769,
+        "track": "Music Delta - Rock.stem"
+      },
+      {
+        "vocal_sdr": 0.3088117828713228,
+        "instrumental_sdr": -0.324023179086371,
+        "vocal_si_sdr": 0.35033805344965785,
+        "bleed": -0.05342183966876454,
+        "track": "Patrick Talbot - Set Me Free.stem"
+      },
+      {
+        "vocal_sdr": 0.14789267744286594,
+        "instrumental_sdr": -0.23315625691657615,
+        "vocal_si_sdr": 0.31699453568959823,
+        "bleed": -0.06366372426865358,
+        "track": "Port St Willow - Stay Even.stem"
+      },
+      {
+        "vocal_sdr": 0.05081127450090417,
+        "instrumental_sdr": -0.3501725145204251,
+        "vocal_si_sdr": 0.07526504936165246,
+        "bleed": -0.07364336775778091,
+        "track": "Remember December - C U Next Time.stem"
+      },
+      {
+        "vocal_sdr": 0.5654898051676556,
+        "instrumental_sdr": 0.918317879675346,
+        "vocal_si_sdr": 0.9356232308895853,
+        "bleed": -0.05173672680814961,
+        "track": "Spike Mullings - Mike_s Sulking.stem"
+      },
+      {
+        "vocal_sdr": 0.43431881550460005,
+        "instrumental_sdr": 0.22851513394104117,
+        "vocal_si_sdr": 0.8532333600118513,
+        "bleed": -0.05395142357177185,
+        "track": "Traffic Experiment - Once More (With Feeling).stem"
+      }
+    ]
+  }
+}

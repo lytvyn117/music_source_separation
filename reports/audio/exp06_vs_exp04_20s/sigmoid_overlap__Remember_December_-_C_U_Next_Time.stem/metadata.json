@@ -1,0 +1,33 @@
+{
+  "track_name": "Remember December - C U Next Time.stem",
+  "category": "sigmoid_overlap",
+  "directory": "C:\\Users\\pasha\\music_source_separation\\reports\\audio\\exp06_vs_exp04_20s\\sigmoid_overlap__Remember_December_-_C_U_Next_Time.stem",
+  "start_seconds": 195.0,
+  "duration_seconds": 20.0,
+  "vocal_rms": 0.10414932653466644,
+  "instrumental_rms": 0.14946442095622517,
+  "overlap_selection_score": 0.1247662565900121,
+  "full_track_exp06_minus_exp04": {
+    "vocals_median_sdr_db": 0.06763380467828561,
+    "inst_median_sdr_db": -0.2629412750896467,
+    "vocals_median_si_sdr_db": 0.02844533789518522,
+    "vocal_to_inst_bleed_coeff": 0.03550923771266906,
+    "vocal_to_inst_bleed_energy_pct": 2.4314650566821623
+  },
+  "exp06_sigmoid_diagnostics": {
+    "mask_sum_energy_weighted_mean": 1.0447261783466002,
+    "mask_overlap_excess_energy_weighted": 0.04475207400020628,
+    "sum_output_gain_db": 0.39038092769581817,
+    "mixture_reconstruction_sdr_db": 23.03553841748804,
+    "mixture_reconstruction_nrmse_pct": 7.0505513365031645
+  },
+  "files": [
+    "mixture.wav",
+    "ground_truth_vocals.wav",
+    "ground_truth_instrumental.wav",
+    "exp04_vocals.wav",
+    "exp04_instrumental.wav",
+    "exp06_vocals.wav",
+    "exp06_instrumental.wav"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "updates": 15360,
+  "clipped_updates": 1938,
+  "clipping_fraction": 0.126171875,
+  "median_preclip_norm": 0.5963349938392639,
+  "max_preclip_norm": 6.6098504066467285,
+  "gpu_utilization_sampled_median_pct": 99.0,
+  "gpu_temperature_sampled_peak_c": 68,
+  "safety_stop": false,
+  "failure_log_exists": false,
+  "signal_maxima": {
+    "max_abs_gain_db_vocal": 97.02955627441406,
+    "max_abs_gain_db_instrumental": 90.56240844726562,
+    "max_clipped_fraction_vocal": 0.0,
+    "max_clipped_fraction_instrumental": 1.1904762686754111e-05,
+    "max_abs_dc_vocal": 0.007369062397629023,
+    "max_abs_dc_instrumental": 0.040011242032051086,
+    "max_side_rms_vocal": 0.10375693440437317,
+    "max_side_rms_instrumental": 0.09015414118766785,
+    "max_real_saturation_fraction": 1.131797853304306e-05,
+    "max_imag_saturation_fraction": 0.0,
+    "max_active_abs_gain_db_vocal": 28.76421356201172,
+    "max_active_abs_gain_db_instrumental": 13.450754165649414,
+    "peak_vocal": 0.9851977825164795,
+    "peak_instrumental": 1.0806329250335693
+  },
+  "reconstruction_guard_maxima": {
+    "max_complex_error_over_tolerance": 0.22777703404426575,
+    "max_mask_bound_violation": 0.0,
+    "max_waveform_error_over_tolerance": 0.038743019104003906,
+    "max_waveform_residual": 7.748603820800781e-07
+  },
+  "aliases_verified": [
+    "initial.pt",
+    "best.pt",
+    "latest.pt",
+    "snapshot_epoch_010.pt",
+    "snapshot_epoch_020.pt",
+    "snapshot_epoch_030.pt",
+    "snapshot_epoch_040.pt",
+    "snapshot_epoch_050.pt",
+    "snapshot_epoch_060.pt"
+  ]
+}

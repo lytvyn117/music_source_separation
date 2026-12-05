@@ -1,0 +1,95 @@
+{
+  "edge_samples_per_side": 8,
+  "results": [
+    {
+      "track": "James May - On The Line.stem",
+      "observed_peak": 2.199167101935018e-05,
+      "legacy_hann_floor_prediction": 2.199167101935018e-05,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "James May - If You Say.stem",
+      "observed_peak": 0.19627876579761505,
+      "legacy_hann_floor_prediction": 0.19627876579761505,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "Traffic Experiment - Once More (With Feeling).stem",
+      "observed_peak": 0.0003469374787528068,
+      "legacy_hann_floor_prediction": 0.0003469374787528068,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "ANiMAL - Easy Tiger.stem",
+      "observed_peak": 0.05966397374868393,
+      "legacy_hann_floor_prediction": 0.05966397374868393,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "Music Delta - Rock.stem",
+      "observed_peak": 0.20713505148887634,
+      "legacy_hann_floor_prediction": 0.20713506639003754,
+      "absolute_difference": 1.4901161193847656e-08
+    },
+    {
+      "track": "Lushlife - Toynbee Suite.stem",
+      "observed_peak": 0.040493350476026535,
+      "legacy_hann_floor_prediction": 0.040493350476026535,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "Actions - Devil_s Words.stem",
+      "observed_peak": 4.172325134277344e-07,
+      "legacy_hann_floor_prediction": 0.0,
+      "absolute_difference": 4.172325134277344e-07
+    },
+    {
+      "track": "Patrick Talbot - Set Me Free.stem",
+      "observed_peak": 4.76837158203125e-07,
+      "legacy_hann_floor_prediction": 0.0,
+      "absolute_difference": 4.76837158203125e-07
+    },
+    {
+      "track": "Bill Chudziak - Children Of No-one.stem",
+      "observed_peak": 0.00010906030365731567,
+      "legacy_hann_floor_prediction": 0.00010906030365731567,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "Spike Mullings - Mike_s Sulking.stem",
+      "observed_peak": 0.062302786856889725,
+      "legacy_hann_floor_prediction": 0.062302786856889725,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "Remember December - C U Next Time.stem",
+      "observed_peak": 4.172325134277344e-07,
+      "legacy_hann_floor_prediction": 0.0,
+      "absolute_difference": 4.172325134277344e-07
+    },
+    {
+      "track": "ANiMAL - Rockshow.stem",
+      "observed_peak": 0.0028501846827566624,
+      "legacy_hann_floor_prediction": 0.0028501844499260187,
+      "absolute_difference": 2.3283064365386963e-10
+    },
+    {
+      "track": "Music Delta - Beatles.stem",
+      "observed_peak": 0.06830061972141266,
+      "legacy_hann_floor_prediction": 0.06830061972141266,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "Music Delta - Britpop.stem",
+      "observed_peak": 0.027150169014930725,
+      "legacy_hann_floor_prediction": 0.027150169014930725,
+      "absolute_difference": 0.0
+    },
+    {
+      "track": "Port St Willow - Stay Even.stem",
+      "observed_peak": 0.020533746108412743,
+      "legacy_hann_floor_prediction": 0.020533746108412743,
+      "absolute_difference": 0.0
+    }
+  ]
+}

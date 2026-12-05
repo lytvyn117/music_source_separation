@@ -1,9 +1,7 @@
-numpy
-pandas
-matplotlib
-soundfile
-stempeg
-ipykernel
-jupyter
-librosa
 torch
+torchaudio
+numpy
+scipy
+soundfile
+tqdm
+pytest

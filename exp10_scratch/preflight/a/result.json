@@ -1,0 +1,53 @@
+{
+  "full_training_started": false,
+  "exp09_steps_matched": 12,
+  "updates_executed": 18,
+  "exact_resume": "raw model, optimizer, scheduler, EMA, CPU/CUDA/NumPy/Python RNG and history",
+  "deterministic_repeat_song": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+  "training_staging": [
+    {
+      "group": 2,
+      "seconds": 31.506628199946135,
+      "songs": 16,
+      "peak_bytes": 2056747152
+    }
+  ],
+  "validation_songs": 16,
+  "validation_chunks": 1459,
+  "full_panel_seconds": 119.33920919988304,
+  "repeat_song_seconds": 10.117899399716407,
+  "training_update_seconds": [
+    1.6137176002375782,
+    0.5388380000367761,
+    0.5419753002934158,
+    0.5339033002965152,
+    0.5358310998417437,
+    0.5395500999875367,
+    0.6564977001398802,
+    0.5488503999076784,
+    0.5539990002289414,
+    0.5441624000668526,
+    0.5381203000433743,
+    0.5360491001047194,
+    0.8738150000572205,
+    0.5354716996662319,
+    0.5382352997548878,
+    0.537805899977684,
+    0.5392226995900273,
+    0.5378419999033213
+  ],
+  "median_update_seconds": 0.5407627001404762,
+  "numbered_checkpoint_bytes": 187203801,
+  "checkpoint_commit_seconds": [
+    0.385442600119859,
+    0.7389979003928602,
+    0.7799904998391867
+  ],
+  "gpu": {
+    "free_gib": 7.6484375,
+    "total_gib": 11.99951171875,
+    "peak_allocated_gib": 2.220071792602539,
+    "peak_reserved_gib": 3.087890625
+  },
+  "wall_seconds": 221.88804969983175
+}

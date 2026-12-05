@@ -1,0 +1,74 @@
+{
+  "generated_utc": "2026-11-30T14:31:32.559805+00:00",
+  "train_cache_dir": "C:\\Users\\pasha\\music_source_separation\\exp19_data_aug\\train_cache_60",
+  "train_cache_songs": 60,
+  "train_cache_artists": 26,
+  "train_cache_bytes": 9186298880,
+  "development_cache_count": 16,
+  "song0_uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+  "song0_mixture_residual": 7.450580596923828e-09,
+  "smoke": {
+    "initial_model_sha256": "7435ad43ee0c221947b359befcfdd50ed35ad5a5cd1f1484c75be86b5edda557",
+    "model_parameters": 11662596,
+    "smoke_songs": [
+      "0d528a19-cb0f-4421-b250-444f9343e51c",
+      "1e957e76-d7a2-4b84-bc4a-afa87979ff57",
+      "7dd515b0-e218-425d-b8bf-a75056237d6a",
+      "9ce23a79-20eb-431a-80d2-eda3260ef503"
+    ],
+    "smoke_artists": [
+      "firefly",
+      "iainkerrfriends",
+      "skipsamsoo"
+    ],
+    "probe_32_draws": {
+      "cross_mix_count": 17,
+      "vocal_active_branch_count": 26,
+      "vocal_active_count": 32,
+      "max_linearity_err": 0.0,
+      "max_mixture_peak": 0.7868704795837402
+    },
+    "step_times_s": [
+      1.534693600027822,
+      0.6013847000431269,
+      0.605094900005497,
+      0.6110237999819219
+    ],
+    "mean_warm_step_s": 0.6058344666768486,
+    "losses": [
+      1.5036009140312672,
+      1.1166431028395891,
+      1.2112466655671597,
+      1.3030052799731493
+    ],
+    "grad_norms": [
+      0.37618452310562134,
+      0.47277605533599854,
+      0.44820690155029297,
+      0.4871699810028076
+    ],
+    "lrs": [
+      0.0002999999988434057,
+      0.00029999999537362295,
+      0.00029999998959065173,
+      0.00029999998149449225
+    ],
+    "cross_mix_counts": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "vocal_active_counts": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "peak_allocated_gib": 2.1332788467407227,
+    "peak_reserved_gib": 2.935546875,
+    "resume_parity_sha256": "738f17a7d9e6cd02aab12540f6ba83b4b9bdb9b976894d49f44f866f579149d0",
+    "resume_ema_parity_sha256": "eca8cde92a0858085de779f7f9d11ed95cc4b18889b709f22cc40bb3af68e447",
+    "estimated_6k_train_hours": 1.009724111128081
+  }
+}

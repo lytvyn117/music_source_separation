@@ -1,0 +1,171 @@
+{
+  "experiment": "exp21_expanded_data",
+  "seed": 909,
+  "expected_initial_model_sha256": "7435ad43ee0c221947b359befcfdd50ed35ad5a5cd1f1484c75be86b5edda557",
+  "expected_model_parameters": 11662596,
+  "expected_roster_sha256": "ec972e27252bcae2941392f6a3c1144333aee66e4066e87704c6f5f26bbf1fa5",
+  "expected_exp10_validation_history_sha256": "cc997976ed2bf37a847656843d8c504292b4f3a6486067062c19add4c0ffc86d",
+  "expected_exp19_validation_history_sha256": "23fee72d7d9eda0d7db6785ddee6aaf12a482be58a8a1989b5c39c2a328e2730",
+  "expected_exp20_validation_history_sha256": "c875f399de63c15d9f4909924e9c047ea9fcc95a8b8ffc76fcdf5789e8",
+  "moisesdb_archive_candidates": [
+    "D:/moisesdb.zip",
+    "C:/Users/pasha/Downloads/moisesdb.zip"
+  ],
+  "expected_archive_bytes": 88822120667,
+  "musdb18hq_archive_candidates": [
+    "D:/musdb18hq.zip",
+    "C:/Users/pasha/Downloads/musdb18hq.zip"
+  ],
+  "expected_musdb18hq_archive_bytes": 22656664047,
+  "pilot_steps": 6000,
+  "t_max": 36000,
+  "batch_size": 4,
+  "accumulation": 1,
+  "segment_frames": 176400,
+  "sample_rate": 44100,
+  "activation_checkpointing": true,
+  "precision": "deterministic CUDA BF16 with FP32 spectral and loss operations",
+  "ema_decay": 0.999,
+  "memory_guard_gib": 10.0,
+  "pilot_validation_every": 1000,
+  "long_run_validation_every": 2000,
+  "milestone_every": 6000,
+  "honor_early_stop": false,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "clip_grad_l2": 1.0
+  },
+  "scheduler": {
+    "name": "CosineAnnealingLR",
+    "eta_min": 3e-05,
+    "T_max": 36000
+  },
+  "loss_objective": "normalized_mse_bleed",
+  "loss_weights": {
+    "complex_mse": 1.0,
+    "logmag_l1": 0.5,
+    "wave_l1": 2.0,
+    "side_l1": 0.25,
+    "leakage": 0.25
+  },
+  "model_exp20": {
+    "rms_anchor": 0.06424,
+    "rms_floor": 1e-05,
+    "mask_cap": 4.0,
+    "mask_denom_sq": 64.0,
+    "origin_slope": 0.5
+  },
+  "cache_build": {
+    "output_cache_dir": "D:/music_source_separation_cache/exp21_train_cache",
+    "exp19_strict_cache_relpath": "exp19_data_aug/train_cache_60",
+    "moisesdb_manifest_relpath": "exp11_scratch/moisesdb_eligibility_manifest.json",
+    "exp09_eligibility_relpath": "exp10_scratch/preserved_exp09/training_eligibility.json",
+    "silent_tail_max_peak": 0.001,
+    "bleed_lag_ms": 20.0,
+    "bleed_max_lag_corr_threshold": 0.15,
+    "bleed_zero_lag_proj_threshold": 0.08,
+    "vocal_bleed_metadata_policy": "screen_acoustically",
+    "musdb_max_linearity_residual": 0.01
+  },
+  "data_exp21": {
+    "cache_dir": "D:/music_source_separation_cache/exp21_train_cache",
+    "rms_hop_frames": 22050,
+    "artist_balance": "sqrt",
+    "pure_inst_prob": 0.05,
+    "paired_prob": 0.475,
+    "cross_mix_prob": 0.475,
+    "pure_inst_gain_range": [
+      0.8,
+      1.25
+    ],
+    "paired_vocal_active_prob": 0.75,
+    "cross_vocal_active_prob": 0.85,
+    "vocal_active_rms_threshold": 0.01,
+    "quiet_song_top_fraction": 0.25,
+    "channel_swap_prob": 0.5,
+    "polarity_invert_prob": 0.5,
+    "paired_shared_gain_range": [
+      0.8,
+      1.25
+    ],
+    "paired_vocal_rel_gain_range": [
+      0.85,
+      1.18
+    ],
+    "cross_vocal_inst_ratio_bounds": [
+      0.35,
+      1.4
+    ],
+    "cross_ratio_clamp_bounds": [
+      0.25,
+      4.0
+    ],
+    "cross_vocal_rel_gain_range": [
+      0.75,
+      1.33
+    ],
+    "cross_mix_rms_bounds": [
+      0.05,
+      0.2
+    ],
+    "cross_shared_gain_range": [
+      0.8,
+      1.25
+    ],
+    "vocal_pan_prob": 0.4,
+    "vocal_pan_max_db": 1.5,
+    "vocal_side_scale_min_ratio": 0.05,
+    "vocal_side_scale_prob": 0.5,
+    "vocal_side_scale_range": [
+      0.85,
+      1.25
+    ],
+    "peak_limit": 0.99
+  },
+  "validation": {
+    "precision": "FP32",
+    "interval": 1000,
+    "segment_frames": 176400,
+    "hop_frames": 88200,
+    "window": "positive Hann",
+    "activity_dbfs": -45,
+    "side_activity_dbfs": -50,
+    "sample_rate": 44100,
+    "songs": 16,
+    "artists": 7
+  },
+  "selection": {
+    "primary": "vocal_sdr_db",
+    "guardrails": {
+      "instrumental_sdr_db": {
+        "min": 13.731167552442512
+      },
+      "v_side_sdr_db": {
+        "min": 2.392911334605736
+      },
+      "i_side_sdr_db": {
+        "min": 10.143704158830035
+      },
+      "abs_vocal_bleed_coeff": {
+        "max": 0.18831817448623753
+      }
+    },
+    "min_updates": 16000,
+    "patience_validations": 8,
+    "min_delta_db": 0.15
+  },
+  "pilot_gates_step_6000": {
+    "vocal_sdr_db_min_delta": 0.15,
+    "instrumental_sdr_db_min_delta": 0.1,
+    "v_side_sdr_db_min_delta": 0.15,
+    "abs_vocal_bleed_coeff_max_delta": 0.005,
+    "min_vocal_sdr_artists_improved": 5,
+    "require_positive_vocal_sdr_loao_min": true,
+    "other_branch_vocal_sdr_min_delta": -0.05,
+    "other_branch_bleed_max_delta": 0.01,
+    "nogo_vocal_sdr_drop_lt": -0.05,
+    "nogo_bleed_worse_gt": 0.01
+  }
+}

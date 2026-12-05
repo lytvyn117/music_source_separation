@@ -1,0 +1,1481 @@
+{
+  "generated_utc": "2026-11-30T19:19:25.762581+00:00",
+  "step": 6000,
+  "t_max": 24000,
+  "loss_objective": "normalized_mse_bleed",
+  "loss_weights": {
+    "complex_mse": 1.0,
+    "logmag_l1": 0.5,
+    "wave_l1": 2.0,
+    "side_l1": 0.25,
+    "leakage": 0.25
+  },
+  "exp20_step_6000": {
+    "raw": {
+      "songs": [
+        {
+          "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+          "artist_key": "horizon",
+          "chunks": 124,
+          "vocal_sdr_db": 6.089751629677502,
+          "instrumental_sdr_db": 10.742140907244517,
+          "v_side_sdr_db": 1.8004378634752292,
+          "i_side_sdr_db": 6.258300403746771,
+          "abs_vocal_bleed_coeff": 0.20122185562569994,
+          "signed_vocal_bleed_coeff": 0.20122185562569994,
+          "vocal_si_sdr_db": 5.001090013775677,
+          "instrumental_si_sdr_db": 10.547941669107146,
+          "inst_to_vocal_bleed_coeff": 0.06238365391840235,
+          "vocal_active_frames": 174,
+          "instrumental_active_frames": 242,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+          "artist_key": "sunnysideup",
+          "chunks": 28,
+          "vocal_sdr_db": 8.373658283598324,
+          "instrumental_sdr_db": 10.321244361159076,
+          "v_side_sdr_db": -0.7123595702164074,
+          "i_side_sdr_db": 9.398159448815226,
+          "abs_vocal_bleed_coeff": 0.05765406974438685,
+          "signed_vocal_bleed_coeff": 0.05765406974438685,
+          "vocal_si_sdr_db": 8.215916054314638,
+          "instrumental_si_sdr_db": 9.944033596647257,
+          "inst_to_vocal_bleed_coeff": 0.10061731662722061,
+          "vocal_active_frames": 40,
+          "instrumental_active_frames": 53,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+          "artist_key": "sunnysideup",
+          "chunks": 80,
+          "vocal_sdr_db": 13.910854846351615,
+          "instrumental_sdr_db": 14.248384341410148,
+          "v_side_sdr_db": 2.397509378967807,
+          "i_side_sdr_db": 12.048314338327351,
+          "abs_vocal_bleed_coeff": 0.0014847574627064168,
+          "signed_vocal_bleed_coeff": -0.0014847574627064168,
+          "vocal_si_sdr_db": 13.924717109089329,
+          "instrumental_si_sdr_db": 14.083480034762761,
+          "inst_to_vocal_bleed_coeff": 0.048157530203382266,
+          "vocal_active_frames": 124,
+          "instrumental_active_frames": 157,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "1ee489e8-55ad-4d4a-8277-24051b85c02d",
+          "artist_key": "strugzy",
+          "chunks": 96,
+          "vocal_sdr_db": 6.300457570716842,
+          "instrumental_sdr_db": 11.952284943252915,
+          "v_side_sdr_db": 4.600575477325554,
+          "i_side_sdr_db": 6.0010808870247985,
+          "abs_vocal_bleed_coeff": 0.22225469322983477,
+          "signed_vocal_bleed_coeff": 0.22225469322983477,
+          "vocal_si_sdr_db": 5.253333734921062,
+          "instrumental_si_sdr_db": 11.722348085316796,
+          "inst_to_vocal_bleed_coeff": 0.055308257746055065,
+          "vocal_active_frames": 161,
+          "instrumental_active_frames": 188,
+          "mixture_max_abs": 2.9802322387695312e-08
+        },
+        {
+          "uuid": "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+          "artist_key": "sunnysideup",
+          "chunks": 45,
+          "vocal_sdr_db": 10.853096775331867,
+          "instrumental_sdr_db": 14.782704021044514,
+          "v_side_sdr_db": 1.1854909462811798,
+          "i_side_sdr_db": 14.185219175367326,
+          "abs_vocal_bleed_coeff": 0.03111499143032178,
+          "signed_vocal_bleed_coeff": 0.03111499143032178,
+          "vocal_si_sdr_db": 10.649345723551697,
+          "instrumental_si_sdr_db": 14.672118879070506,
+          "inst_to_vocal_bleed_coeff": 0.039722365813405144,
+          "vocal_active_frames": 53,
+          "instrumental_active_frames": 89,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "378742ba-5ba8-44c2-9cfd-8a609decca57",
+          "artist_key": "sunnysideup",
+          "chunks": 45,
+          "vocal_sdr_db": 9.08805950279656,
+          "instrumental_sdr_db": 14.220635649927782,
+          "v_side_sdr_db": 0.7239970744726185,
+          "i_side_sdr_db": 11.545351744270205,
+          "abs_vocal_bleed_coeff": 0.06884871947365387,
+          "signed_vocal_bleed_coeff": 0.06884871947365387,
+          "vocal_si_sdr_db": 8.934431698476079,
+          "instrumental_si_sdr_db": 14.07130454968867,
+          "inst_to_vocal_bleed_coeff": 0.039479115520001676,
+          "vocal_active_frames": 54,
+          "instrumental_active_frames": 87,
+          "mixture_max_abs": 2.9802322387695312e-08
+        },
+        {
+          "uuid": "4999a0bf-a753-4e0e-85b1-690259dabf96",
+          "artist_key": "strugzy",
+          "chunks": 106,
+          "vocal_sdr_db": 5.620016185357981,
+          "instrumental_sdr_db": 11.494373461503494,
+          "v_side_sdr_db": 2.937881090207936,
+          "i_side_sdr_db": 8.586743654281456,
+          "abs_vocal_bleed_coeff": 0.23154539227151902,
+          "signed_vocal_bleed_coeff": 0.23154539227151902,
+          "vocal_si_sdr_db": 4.492655173073616,
+          "instrumental_si_sdr_db": 11.185582099695463,
+          "inst_to_vocal_bleed_coeff": 0.07717834550664131,
+          "vocal_active_frames": 175,
+          "instrumental_active_frames": 202,
+          "mixture_max_abs": 2.9802322387695312e-08
+        },
+        {
+          "uuid": "793b98a0-c776-4943-87eb-b7e07e50f531",
+          "artist_key": "evolvinghabits",
+          "chunks": 96,
+          "vocal_sdr_db": 6.194366647722464,
+          "instrumental_sdr_db": 16.462346788318342,
+          "v_side_sdr_db": 4.171487340595411,
+          "i_side_sdr_db": 9.691150366640148,
+          "abs_vocal_bleed_coeff": 0.11515319710257993,
+          "signed_vocal_bleed_coeff": 0.11515319710257993,
+          "vocal_si_sdr_db": 5.30452768143387,
+          "instrumental_si_sdr_db": 16.405845855388712,
+          "inst_to_vocal_bleed_coeff": 0.0722892525581809,
+          "vocal_active_frames": 97,
+          "instrumental_active_frames": 191,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "810d7318-4c9e-4160-b147-bbdb65d41861",
+          "artist_key": "horizon",
+          "chunks": 145,
+          "vocal_sdr_db": 4.150681788898426,
+          "instrumental_sdr_db": 10.884803089475362,
+          "v_side_sdr_db": 1.4370528081358778,
+          "i_side_sdr_db": 7.500880683135725,
+          "abs_vocal_bleed_coeff": 0.31045882707233535,
+          "signed_vocal_bleed_coeff": 0.31045882707233535,
+          "vocal_si_sdr_db": 2.252660588022131,
+          "instrumental_si_sdr_db": 10.600676901752973,
+          "inst_to_vocal_bleed_coeff": 0.058188335258412466,
+          "vocal_active_frames": 246,
+          "instrumental_active_frames": 288,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+          "artist_key": "sunnysideup",
+          "chunks": 53,
+          "vocal_sdr_db": 9.558981447101196,
+          "instrumental_sdr_db": 50.665920729018126,
+          "v_side_sdr_db": 0.022323041645046646,
+          "i_side_sdr_db": 14.157472157343369,
+          "abs_vocal_bleed_coeff": 0.04239245261783338,
+          "signed_vocal_bleed_coeff": 0.04239245261783338,
+          "vocal_si_sdr_db": 9.398100751588135,
+          "instrumental_si_sdr_db": 50.66702764289171,
+          "inst_to_vocal_bleed_coeff": 0.0308102118880478,
+          "vocal_active_frames": 45,
+          "instrumental_active_frames": 104,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "9653a690-c28c-4e8f-962e-ff7ed18b8ee9",
+          "artist_key": "prorata",
+          "chunks": 136,
+          "vocal_sdr_db": 5.024450839664556,
+          "instrumental_sdr_db": 11.028940901492968,
+          "v_side_sdr_db": 0.008264458034919708,
+          "i_side_sdr_db": 9.021662565581304,
+          "abs_vocal_bleed_coeff": 0.17627470733881112,
+          "signed_vocal_bleed_coeff": 0.17627470733881112,
+          "vocal_si_sdr_db": 3.8290979782131576,
+          "instrumental_si_sdr_db": 10.698740586815223,
+          "inst_to_vocal_bleed_coeff": 0.10457389755136715,
+          "vocal_active_frames": 218,
+          "instrumental_active_frames": 267,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "b207da3d-4baf-485a-98e1-657602479b3a",
+          "artist_key": "horizon",
+          "chunks": 145,
+          "vocal_sdr_db": 5.969917097783167,
+          "instrumental_sdr_db": 12.42267308091034,
+          "v_side_sdr_db": 3.7743620671923406,
+          "i_side_sdr_db": 8.428281200640557,
+          "abs_vocal_bleed_coeff": 0.2683770719359199,
+          "signed_vocal_bleed_coeff": 0.2683770719359199,
+          "vocal_si_sdr_db": 4.746829773629441,
+          "instrumental_si_sdr_db": 12.261417288740034,
+          "inst_to_vocal_bleed_coeff": 0.03655029758666799,
+          "vocal_active_frames": 194,
+          "instrumental_active_frames": 287,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "e1108928-9776-434c-bc57-c32dfdb7839c",
+          "artist_key": "houndedsoul",
+          "chunks": 124,
+          "vocal_sdr_db": 3.029618957808246,
+          "instrumental_sdr_db": 10.385746758451916,
+          "v_side_sdr_db": -0.9453727107742216,
+          "i_side_sdr_db": 9.43303087701707,
+          "abs_vocal_bleed_coeff": 0.29286701499947315,
+          "signed_vocal_bleed_coeff": 0.29286701499947315,
+          "vocal_si_sdr_db": 0.8876486416856538,
+          "instrumental_si_sdr_db": 10.06140718551287,
+          "inst_to_vocal_bleed_coeff": 0.09376881694446804,
+          "vocal_active_frames": 181,
+          "instrumental_active_frames": 240,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "e9336d31-c0df-4c91-be2b-7c4420c9cd34",
+          "artist_key": "sunnysideup",
+          "chunks": 92,
+          "vocal_sdr_db": 11.847275171992164,
+          "instrumental_sdr_db": 15.719918773203045,
+          "v_side_sdr_db": 3.2564378941737298,
+          "i_side_sdr_db": 11.232548678642289,
+          "abs_vocal_bleed_coeff": 0.00728337184107348,
+          "signed_vocal_bleed_coeff": 0.00728337184107348,
+          "vocal_si_sdr_db": 11.835687020198124,
+          "instrumental_si_sdr_db": 15.610659091258084,
+          "inst_to_vocal_bleed_coeff": 0.02889973860229176,
+          "vocal_active_frames": 115,
+          "instrumental_active_frames": 181,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "f0c565c5-fc73-4da1-b979-0fac0167f671",
+          "artist_key": "sunnysideup",
+          "chunks": 30,
+          "vocal_sdr_db": 12.00622701825229,
+          "instrumental_sdr_db": 14.602489340525082,
+          "v_side_sdr_db": 1.8869010452348713,
+          "i_side_sdr_db": 11.418732335908825,
+          "abs_vocal_bleed_coeff": 0.023346146121010672,
+          "signed_vocal_bleed_coeff": 0.023346146121010672,
+          "vocal_si_sdr_db": 11.745480933483833,
+          "instrumental_si_sdr_db": 14.488107832201255,
+          "inst_to_vocal_bleed_coeff": 0.04283405315730326,
+          "vocal_active_frames": 34,
+          "instrumental_active_frames": 56,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "f4d79498-4ba0-4813-9b9e-986374242573",
+          "artist_key": "andybennett",
+          "chunks": 114,
+          "vocal_sdr_db": 7.924873002070663,
+          "instrumental_sdr_db": 10.19865681334758,
+          "v_side_sdr_db": -2.822633967553348,
+          "i_side_sdr_db": 7.191731179403704,
+          "abs_vocal_bleed_coeff": 0.05739704044073859,
+          "signed_vocal_bleed_coeff": 0.05739704044073859,
+          "vocal_si_sdr_db": 7.54583253104376,
+          "instrumental_si_sdr_db": 9.817305255448115,
+          "inst_to_vocal_bleed_coeff": 0.13053380485422098,
+          "vocal_active_frames": 201,
+          "instrumental_active_frames": 226,
+          "mixture_max_abs": 1.4901161193847656e-08
+        }
+      ],
+      "artist_macro": {
+        "vocal_sdr_db": 6.334635276069087,
+        "instrumental_sdr_db": 12.910276468952679,
+        "v_side_sdr_db": 1.1099612931208185,
+        "i_side_sdr_db": 8.860754163903996,
+        "abs_vocal_bleed_coeff": 0.1659674140393777,
+        "vocal_si_sdr_db": 5.301749847033645,
+        "instrumental_si_sdr_db": 12.664374077454786,
+        "signed_vocal_bleed_coeff": 0.1659068116939611,
+        "inst_to_vocal_bleed_coeff": 0.08100005134017434
+      },
+      "seconds": 119.08509389997926
+    },
+    "ema": {
+      "songs": [
+        {
+          "uuid": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+          "artist_key": "horizon",
+          "chunks": 124,
+          "vocal_sdr_db": 5.9357419688972115,
+          "instrumental_sdr_db": 10.77593727981273,
+          "v_side_sdr_db": 2.2447656077225417,
+          "i_side_sdr_db": 6.702628147994085,
+          "abs_vocal_bleed_coeff": 0.25549956838014654,
+          "signed_vocal_bleed_coeff": 0.25549956838014654,
+          "vocal_si_sdr_db": 5.002923524852607,
+          "instrumental_si_sdr_db": 10.502985601976196,
+          "inst_to_vocal_bleed_coeff": 0.05581573560093237,
+          "vocal_active_frames": 174,
+          "instrumental_active_frames": 242,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+          "artist_key": "sunnysideup",
+          "chunks": 28,
+          "vocal_sdr_db": 8.659169022472698,
+          "instrumental_sdr_db": 10.402556116781252,
+          "v_side_sdr_db": -0.6361710393275709,
+          "i_side_sdr_db": 9.474347979704062,
+          "abs_vocal_bleed_coeff": 0.08634174787090584,
+          "signed_vocal_bleed_coeff": 0.08634174787090584,
+          "vocal_si_sdr_db": 8.268878892812442,
+          "instrumental_si_sdr_db": 10.213649133132572,
+          "inst_to_vocal_bleed_coeff": 0.09749403977466205,
+          "vocal_active_frames": 40,
+          "instrumental_active_frames": 53,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+          "artist_key": "sunnysideup",
+          "chunks": 80,
+          "vocal_sdr_db": 14.166147207016946,
+          "instrumental_sdr_db": 14.725679075471811,
+          "v_side_sdr_db": 2.8755558973659396,
+          "i_side_sdr_db": 12.526360818642651,
+          "abs_vocal_bleed_coeff": 0.0236915663727678,
+          "signed_vocal_bleed_coeff": 0.0236915663727678,
+          "vocal_si_sdr_db": 14.045517385757801,
+          "instrumental_si_sdr_db": 14.580413619918215,
+          "inst_to_vocal_bleed_coeff": 0.04504632613968116,
+          "vocal_active_frames": 124,
+          "instrumental_active_frames": 157,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "1ee489e8-55ad-4d4a-8277-24051b85c02d",
+          "artist_key": "strugzy",
+          "chunks": 96,
+          "vocal_sdr_db": 6.507391783474881,
+          "instrumental_sdr_db": 11.99127567362607,
+          "v_side_sdr_db": 4.452604376329064,
+          "i_side_sdr_db": 5.853110228481743,
+          "abs_vocal_bleed_coeff": 0.2662199319858233,
+          "signed_vocal_bleed_coeff": 0.2662199319858233,
+          "vocal_si_sdr_db": 5.431751551773841,
+          "instrumental_si_sdr_db": 11.744333432940405,
+          "inst_to_vocal_bleed_coeff": 0.04980014042891748,
+          "vocal_active_frames": 161,
+          "instrumental_active_frames": 188,
+          "mixture_max_abs": 2.9802322387695312e-08
+        },
+        {
+          "uuid": "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+          "artist_key": "sunnysideup",
+          "chunks": 45,
+          "vocal_sdr_db": 11.073753964344073,
+          "instrumental_sdr_db": 15.217088609202452,
+          "v_side_sdr_db": 1.3963395223195763,
+          "i_side_sdr_db": 14.396067751405724,
+          "abs_vocal_bleed_coeff": 0.052397587902424284,
+          "signed_vocal_bleed_coeff": 0.052397587902424284,
+          "vocal_si_sdr_db": 10.784378182877647,
+          "instrumental_si_sdr_db": 15.105816987311309,
+          "inst_to_vocal_bleed_coeff": 0.03763853142046049,
+          "vocal_active_frames": 53,
+          "instrumental_active_frames": 89,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "378742ba-5ba8-44c2-9cfd-8a609decca57",
+          "artist_key": "sunnysideup",
+          "chunks": 45,
+          "vocal_sdr_db": 9.493843759619619,
+          "instrumental_sdr_db": 14.720238046052073,
+          "v_side_sdr_db": 1.1249104353992765,
+          "i_side_sdr_db": 11.946265529808812,
+          "abs_vocal_bleed_coeff": 0.09387149425709061,
+          "signed_vocal_bleed_coeff": 0.09387149425709061,
+          "vocal_si_sdr_db": 9.150344979471772,
+          "instrumental_si_sdr_db": 14.591061929176526,
+          "inst_to_vocal_bleed_coeff": 0.03610213804295791,
+          "vocal_active_frames": 54,
+          "instrumental_active_frames": 87,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "4999a0bf-a753-4e0e-85b1-690259dabf96",
+          "artist_key": "strugzy",
+          "chunks": 106,
+          "vocal_sdr_db": 5.698112105969011,
+          "instrumental_sdr_db": 11.484873405512289,
+          "v_side_sdr_db": 3.110434234964453,
+          "i_side_sdr_db": 8.75929715424752,
+          "abs_vocal_bleed_coeff": 0.23959635163530696,
+          "signed_vocal_bleed_coeff": 0.23959635163530696,
+          "vocal_si_sdr_db": 4.441394853793479,
+          "instrumental_si_sdr_db": 11.247597105620226,
+          "inst_to_vocal_bleed_coeff": 0.07634001214970461,
+          "vocal_active_frames": 175,
+          "instrumental_active_frames": 202,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "793b98a0-c776-4943-87eb-b7e07e50f531",
+          "artist_key": "evolvinghabits",
+          "chunks": 96,
+          "vocal_sdr_db": 6.369093416209907,
+          "instrumental_sdr_db": 16.168636251835355,
+          "v_side_sdr_db": 4.437891739521423,
+          "i_side_sdr_db": 9.9575547470019,
+          "abs_vocal_bleed_coeff": 0.1474944614311268,
+          "signed_vocal_bleed_coeff": 0.1474944614311268,
+          "vocal_si_sdr_db": 5.4815064812750105,
+          "instrumental_si_sdr_db": 16.07913316563848,
+          "inst_to_vocal_bleed_coeff": 0.06257221731744153,
+          "vocal_active_frames": 97,
+          "instrumental_active_frames": 191,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "810d7318-4c9e-4160-b147-bbdb65d41861",
+          "artist_key": "horizon",
+          "chunks": 145,
+          "vocal_sdr_db": 4.306056539854517,
+          "instrumental_sdr_db": 10.812705547717089,
+          "v_side_sdr_db": 1.5299862041352839,
+          "i_side_sdr_db": 7.593813697775752,
+          "abs_vocal_bleed_coeff": 0.3545654119889172,
+          "signed_vocal_bleed_coeff": 0.3545654119889172,
+          "vocal_si_sdr_db": 2.567109150305324,
+          "instrumental_si_sdr_db": 10.552692179711183,
+          "inst_to_vocal_bleed_coeff": 0.049451350881138556,
+          "vocal_active_frames": 246,
+          "instrumental_active_frames": 288,
+          "mixture_max_abs": 2.9802322387695312e-08
+        },
+        {
+          "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+          "artist_key": "sunnysideup",
+          "chunks": 53,
+          "vocal_sdr_db": 9.551106319183539,
+          "instrumental_sdr_db": 49.954773750037056,
+          "v_side_sdr_db": 0.274788546805406,
+          "i_side_sdr_db": 14.40993766250373,
+          "abs_vocal_bleed_coeff": 0.07082805689166051,
+          "signed_vocal_bleed_coeff": 0.07082805689166051,
+          "vocal_si_sdr_db": 9.129201246672773,
+          "instrumental_si_sdr_db": 50.12199886838925,
+          "inst_to_vocal_bleed_coeff": 0.0318001992157798,
+          "vocal_active_frames": 45,
+          "instrumental_active_frames": 104,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "9653a690-c28c-4e8f-962e-ff7ed18b8ee9",
+          "artist_key": "prorata",
+          "chunks": 136,
+          "vocal_sdr_db": 5.198127534961593,
+          "instrumental_sdr_db": 11.099579889312238,
+          "v_side_sdr_db": 0.21935697679867566,
+          "i_side_sdr_db": 9.23275508434506,
+          "abs_vocal_bleed_coeff": 0.20928004822296462,
+          "signed_vocal_bleed_coeff": 0.20928004822296462,
+          "vocal_si_sdr_db": 3.821352519079463,
+          "instrumental_si_sdr_db": 10.811783427438264,
+          "inst_to_vocal_bleed_coeff": 0.10135809063625387,
+          "vocal_active_frames": 218,
+          "instrumental_active_frames": 267,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "b207da3d-4baf-485a-98e1-657602479b3a",
+          "artist_key": "horizon",
+          "chunks": 145,
+          "vocal_sdr_db": 5.5953984884007895,
+          "instrumental_sdr_db": 12.161068099070633,
+          "v_side_sdr_db": 3.8112504254252766,
+          "i_side_sdr_db": 8.465169558873493,
+          "abs_vocal_bleed_coeff": 0.3325126953788931,
+          "signed_vocal_bleed_coeff": 0.3325126953788931,
+          "vocal_si_sdr_db": 4.510124769196514,
+          "instrumental_si_sdr_db": 12.109596586883434,
+          "inst_to_vocal_bleed_coeff": 0.03166504543639375,
+          "vocal_active_frames": 194,
+          "instrumental_active_frames": 287,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "e1108928-9776-434c-bc57-c32dfdb7839c",
+          "artist_key": "houndedsoul",
+          "chunks": 124,
+          "vocal_sdr_db": 3.2179520431493986,
+          "instrumental_sdr_db": 10.622467835676964,
+          "v_side_sdr_db": -0.2478869528135302,
+          "i_side_sdr_db": 10.13051663497776,
+          "abs_vocal_bleed_coeff": 0.3607329948764949,
+          "signed_vocal_bleed_coeff": 0.3607329948764949,
+          "vocal_si_sdr_db": 0.8894702600762774,
+          "instrumental_si_sdr_db": 10.297538621044678,
+          "inst_to_vocal_bleed_coeff": 0.08091104280412523,
+          "vocal_active_frames": 181,
+          "instrumental_active_frames": 240,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "e9336d31-c0df-4c91-be2b-7c4420c9cd34",
+          "artist_key": "sunnysideup",
+          "chunks": 92,
+          "vocal_sdr_db": 11.895094099451393,
+          "instrumental_sdr_db": 15.781891315799022,
+          "v_side_sdr_db": 3.191388843418461,
+          "i_side_sdr_db": 11.167499125851217,
+          "abs_vocal_bleed_coeff": 0.030855538324103537,
+          "signed_vocal_bleed_coeff": 0.030855538324103537,
+          "vocal_si_sdr_db": 11.775883959182023,
+          "instrumental_si_sdr_db": 15.682239030666679,
+          "inst_to_vocal_bleed_coeff": 0.030077639228416355,
+          "vocal_active_frames": 115,
+          "instrumental_active_frames": 181,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "f0c565c5-fc73-4da1-b979-0fac0167f671",
+          "artist_key": "sunnysideup",
+          "chunks": 30,
+          "vocal_sdr_db": 12.32271116124178,
+          "instrumental_sdr_db": 14.5194966933844,
+          "v_side_sdr_db": 2.0192660964642584,
+          "i_side_sdr_db": 11.551097387138213,
+          "abs_vocal_bleed_coeff": 0.04680054566155893,
+          "signed_vocal_bleed_coeff": 0.04680054566155893,
+          "vocal_si_sdr_db": 12.061669031396894,
+          "instrumental_si_sdr_db": 14.44453951286941,
+          "inst_to_vocal_bleed_coeff": 0.043755312608850586,
+          "vocal_active_frames": 34,
+          "instrumental_active_frames": 56,
+          "mixture_max_abs": 1.4901161193847656e-08
+        },
+        {
+          "uuid": "f4d79498-4ba0-4813-9b9e-986374242573",
+          "artist_key": "andybennett",
+          "chunks": 114,
+          "vocal_sdr_db": 8.002543492386021,
+          "instrumental_sdr_db": 10.317180438760396,
+          "v_side_sdr_db": -2.279943425395202,
+          "i_side_sdr_db": 7.7344217215618505,
+          "abs_vocal_bleed_coeff": 0.08860758582468237,
+          "signed_vocal_bleed_coeff": 0.08860758582468237,
+          "vocal_si_sdr_db": 7.374707347345996,
+          "instrumental_si_sdr_db": 10.02080473689939,
+          "inst_to_vocal_bleed_coeff": 0.12120786367859597,
+          "vocal_active_frames": 201,
+          "instrumental_active_frames": 226,
+          "mixture_max_abs": 1.4901161193847656e-08
+        }
+      ],
+      "artist_macro": {
+        "vocal_sdr_db": 6.45609314721132,
+        "instrumental_sdr_db": 12.932502485473634,
+        "v_side_sdr_db": 1.4147615039948191,
+        "i_side_sdr_db": 9.165554408584638,
+        "abs_vocal_bleed_coeff": 0.20443463413305943,
+        "vocal_si_sdr_db": 5.325064824263698,
+        "instrumental_si_sdr_db": 12.715549710549055,
+        "signed_vocal_bleed_coeff": 0.20443463413305943,
+        "inst_to_vocal_bleed_coeff": 0.07439301080246231
+      },
+      "seconds": 118.80099229991902
+    }
+  },
+  "gate_evaluation": {
+    "decision": "GO",
+    "reason": "Qualifying branch(es) ['ema'] cleared all GO criteria and cross-branch guardrails.",
+    "clean_compute_history": true,
+    "raw_qualifies_go": false,
+    "ema_qualifies_go": true,
+    "cross_branch_non_catastrophic": {
+      "raw_safe": true,
+      "ema_safe": true
+    },
+    "nogo_triggers": {
+      "vocal_sdr_drop_lt_n0p05db_both": false,
+      "bleed_worse_gt_1pp_both": false
+    },
+    "branches": {
+      "raw": {
+        "passes_go_criteria": false,
+        "checks": {
+          "vocal_sdr_db": false,
+          "instrumental_sdr_db": true,
+          "v_side_sdr_db": false,
+          "abs_vocal_bleed_coeff": true,
+          "vocal_sdr_artists_5_of_7": true,
+          "vocal_sdr_loao_min_positive": true
+        },
+        "vocal_sdr_artists_improved": 6,
+        "vocal_sdr_loao_min": 0.059825949217787056,
+        "v_side_artists_improved": 5,
+        "bleed_artists_improved": 7,
+        "joint_v_side_and_bleed_count": 5
+      },
+      "ema": {
+        "passes_go_criteria": true,
+        "checks": {
+          "vocal_sdr_db": true,
+          "instrumental_sdr_db": true,
+          "v_side_sdr_db": true,
+          "abs_vocal_bleed_coeff": true,
+          "vocal_sdr_artists_5_of_7": true,
+          "vocal_sdr_loao_min_positive": true
+        },
+        "vocal_sdr_artists_improved": 7,
+        "vocal_sdr_loao_min": 0.19765417958745335,
+        "v_side_artists_improved": 5,
+        "bleed_artists_improved": 6,
+        "joint_v_side_and_bleed_count": 4
+      }
+    },
+    "comparison_vs_exp10": {
+      "raw": {
+        "metrics": {
+          "vocal_sdr_db": {
+            "exp20": 6.334635276069087,
+            "exp10": 6.2081388262061665,
+            "delta": 0.12649644986292063,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.12649644986292102,
+            "median_delta": 0.08471681978070755,
+            "hodges_lehmann_delta": 0.08475850733973811,
+            "exact_p_two_sided": 0.046875,
+            "loao_min": 0.059825949217787056,
+            "loao_max": 0.15673937214423703,
+            "worst_artist_delta": -0.054961083824975,
+            "artists_improved": 6,
+            "artist_deltas": {
+              "andybennett": 0.044598421568927904,
+              "evolvinghabits": 0.06804420026398272,
+              "horizon": 0.5265194537337248,
+              "houndedsoul": -0.054961083824975,
+              "prorata": 0.08471681978070755,
+              "strugzy": 0.08488357001682978,
+              "sunnysideup": 0.13167376750124937
+            }
+          },
+          "instrumental_sdr_db": {
+            "exp20": 12.910276468952679,
+            "exp10": 12.144889481524737,
+            "delta": 0.7653869874279415,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.7653869874279443,
+            "median_delta": 0.20666448646783664,
+            "hodges_lehmann_delta": 0.4306484753272901,
+            "exact_p_two_sided": 0.109375,
+            "loao_min": 0.2924232721242994,
+            "loao_max": 0.9130432773141992,
+            "worst_artist_delta": -0.12055075188958497,
+            "artists_improved": 5,
+            "artist_deltas": {
+              "andybennett": 0.020602678090753557,
+              "evolvinghabits": 0.9486689428442112,
+              "horizon": 0.7533475097222571,
+              "houndedsoul": -0.054193232489677,
+              "prorata": 0.20666448646783664,
+              "strugzy": -0.12055075188958497,
+              "sunnysideup": 3.603169279249814
+            }
+          },
+          "v_side_sdr_db": {
+            "exp20": 1.1099612931208185,
+            "exp10": 1.0162937565257424,
+            "delta": 0.0936675365950761,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.09366753659507612,
+            "median_delta": 0.13031556983170134,
+            "hodges_lehmann_delta": 0.10554340262839845,
+            "exact_p_two_sided": 0.515625,
+            "loao_min": 0.025427151384457437,
+            "loao_max": 0.17078640735919617,
+            "worst_artist_delta": -0.3690456879896442,
+            "artists_improved": 5,
+            "artist_deltas": {
+              "andybennett": -0.3690456879896442,
+              "evolvinghabits": 0.20118218907225316,
+              "horizon": 0.13031556983170134,
+              "houndedsoul": -0.36895413373190056,
+              "prorata": 0.4617789575637041,
+              "strugzy": 0.09728601356063082,
+              "sunnysideup": 0.5031098478587882
+            }
+          },
+          "i_side_sdr_db": {
+            "exp20": 8.860754163903996,
+            "exp10": 8.767086720811731,
+            "delta": 0.09366744309226505,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.09366744309226593,
+            "median_delta": 0.1303154814914178,
+            "hodges_lehmann_delta": 0.10554321106125819,
+            "exact_p_two_sided": 0.515625,
+            "loao_min": 0.025427050090269503,
+            "loao_max": 0.17078629827258437,
+            "worst_artist_delta": -0.36904568798964466,
+            "artists_improved": 5,
+            "artist_deltas": {
+              "andybennett": -0.36904568798964466,
+              "evolvinghabits": 0.20118189562350253,
+              "horizon": 0.1303154814914178,
+              "houndedsoul": -0.36895413373190067,
+              "prorata": 0.4617789575637037,
+              "strugzy": 0.09728578758453832,
+              "sunnysideup": 0.5031098011042445
+            }
+          },
+          "abs_vocal_bleed_coeff": {
+            "exp20": 0.1659674140393777,
+            "exp10": 0.19305960559195623,
+            "delta": -0.027092191552578526,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": -0.027092191552578533,
+            "median_delta": -0.023717488523416916,
+            "hodges_lehmann_delta": -0.023494561649413458,
+            "exact_p_two_sided": 0.015625,
+            "loao_min": -0.030271684934679726,
+            "loao_max": -0.02062565804381058,
+            "worst_artist_delta": -0.008015231259971417,
+            "artists_improved": 7,
+            "artist_deltas": {
+              "andybennett": -0.03670838714042656,
+              "evolvinghabits": -0.029887095613962855,
+              "horizon": -0.016656173936857144,
+              "houndedsoul": -0.06589139260518628,
+              "prorata": -0.008015231259971417,
+              "strugzy": -0.00876957178822857,
+              "sunnysideup": -0.023717488523416916
+            }
+          },
+          "signed_vocal_bleed_coeff": {
+            "exp20": 0.1659068116939611,
+            "exp10": 0.19305960559195623,
+            "delta": -0.02715279389799513,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": -0.027152793897995124,
+            "median_delta": -0.02414170494133304,
+            "hodges_lehmann_delta": -0.02370666985837152,
+            "exact_p_two_sided": 0.015625,
+            "loao_min": -0.030342387670999078,
+            "loao_max": -0.020696360780129933,
+            "worst_artist_delta": -0.008015231259971417,
+            "artists_improved": 7,
+            "artist_deltas": {
+              "andybennett": -0.03670838714042656,
+              "evolvinghabits": -0.029887095613962855,
+              "horizon": -0.016656173936857144,
+              "houndedsoul": -0.06589139260518628,
+              "prorata": -0.008015231259971417,
+              "strugzy": -0.00876957178822857,
+              "sunnysideup": -0.02414170494133304
+            }
+          }
+        },
+        "joint_v_side_and_bleed_artists": [
+          "evolvinghabits",
+          "horizon",
+          "prorata",
+          "strugzy",
+          "sunnysideup"
+        ],
+        "joint_v_side_and_bleed_count": 5,
+        "exp20_max_mixture_residual": 2.9802322387695312e-08,
+        "exp10_max_mixture_residual": 2.9802322387695312e-08
+      },
+      "ema": {
+        "metrics": {
+          "vocal_sdr_db": {
+            "exp20": 6.45609314721132,
+            "exp10": 6.237915709423503,
+            "delta": 0.2181774377878165,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.2181774377878169,
+            "median_delta": 0.24872249029550986,
+            "hodges_lehmann_delta": 0.2173031327524555,
+            "exact_p_two_sided": 0.015625,
+            "loao_min": 0.19765417958745335,
+            "loao_max": 0.24444296326283585,
+            "worst_artist_delta": 0.06058428493770318,
+            "artists_improved": 7,
+            "artist_deltas": {
+              "andybennett": 0.06058428493770318,
+              "evolvinghabits": 0.2899873309684109,
+              "horizon": 0.30745791759878216,
+              "houndedsoul": 0.24872249029550986,
+              "prorata": 0.34131698698999813,
+              "strugzy": 0.1736340816338391,
+              "sunnysideup": 0.10553897209047491
+            }
+          },
+          "instrumental_sdr_db": {
+            "exp20": 12.932502485473634,
+            "exp10": 12.687914026840014,
+            "delta": 0.24458845863362022,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.24458845863362072,
+            "median_delta": 0.2508375321732963,
+            "hodges_lehmann_delta": 0.24451154082969984,
+            "exact_p_two_sided": 0.046875,
+            "loao_min": 0.18727061291621125,
+            "loao_max": 0.2920845716757989,
+            "worst_artist_delta": -0.04038821961944805,
+            "artists_improved": 6,
+            "artist_deltas": {
+              "andybennett": 0.013345443304537241,
+              "evolvinghabits": 0.34914929823481167,
+              "horizon": 0.5884955329380777,
+              "houndedsoul": 0.2508375321732963,
+              "prorata": 0.4234578226666752,
+              "strugzy": -0.04038821961944805,
+              "sunnysideup": 0.12722180073739509
+            }
+          },
+          "v_side_sdr_db": {
+            "exp20": 1.4147615039948191,
+            "exp10": 1.2474204678070955,
+            "delta": 0.16734103618772367,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.16734103618772359,
+            "median_delta": 0.1469467689798658,
+            "hodges_lehmann_delta": 0.15743466361277925,
+            "exact_p_two_sided": 0.21875,
+            "loao_min": 0.07560231507638838,
+            "loao_max": 0.2460436842316477,
+            "worst_artist_delta": -0.3048748520758211,
+            "artists_improved": 5,
+            "artist_deltas": {
+              "andybennett": -0.3048748520758211,
+              "evolvinghabits": 0.2664839228120499,
+              "horizon": 0.1469467689798658,
+              "houndedsoul": 0.3241638124479712,
+              "prorata": 0.7177733628557348,
+              "strugzy": 0.06936119367933546,
+              "sunnysideup": -0.04846695538507095
+            }
+          },
+          "i_side_sdr_db": {
+            "exp20": 9.165554408584638,
+            "exp10": 8.998213408765569,
+            "delta": 0.16734099981906958,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.1673409998190683,
+            "median_delta": 0.14694676897986625,
+            "hodges_lehmann_delta": 0.1574346295495943,
+            "exact_p_two_sided": 0.21875,
+            "loao_min": 0.07560227264629038,
+            "loao_max": 0.24604364180155006,
+            "worst_artist_delta": -0.3048748520758222,
+            "artists_improved": 5,
+            "artist_deltas": {
+              "andybennett": -0.3048748520758222,
+              "evolvinghabits": 0.26648361079903893,
+              "horizon": 0.14694676897986625,
+              "houndedsoul": 0.32416381244797066,
+              "prorata": 0.7177733628557359,
+              "strugzy": 0.0693613694396058,
+              "sunnysideup": -0.04846707371291714
+            }
+          },
+          "abs_vocal_bleed_coeff": {
+            "exp20": 0.20443463413305943,
+            "exp10": 0.207934257329584,
+            "delta": -0.0034996231965245816,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": -0.0034996231965245517,
+            "median_delta": -0.00780034700490409,
+            "hodges_lehmann_delta": -0.0066121218899614816,
+            "exact_p_two_sided": 0.4375,
+            "loao_min": -0.007658751234013367,
+            "loao_max": -0.001926121478285391,
+            "worst_artist_delta": 0.02145514502840834,
+            "artists_improved": 6,
+            "artist_deltas": {
+              "andybennett": -0.012940633505959517,
+              "evolvinghabits": -0.00780034700490409,
+              "horizon": -0.009798833662810202,
+              "houndedsoul": -0.009705186181424075,
+              "prorata": 0.02145514502840834,
+              "strugzy": -0.004549461615983963,
+              "sunnysideup": -0.0011580454329983558
+            }
+          },
+          "signed_vocal_bleed_coeff": {
+            "exp20": 0.20443463413305943,
+            "exp10": 0.207934257329584,
+            "delta": -0.0034996231965245816,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": -0.0034996231965245517,
+            "median_delta": -0.00780034700490409,
+            "hodges_lehmann_delta": -0.0066121218899614816,
+            "exact_p_two_sided": 0.4375,
+            "loao_min": -0.007658751234013367,
+            "loao_max": -0.001926121478285391,
+            "worst_artist_delta": 0.02145514502840834,
+            "artists_improved": 6,
+            "artist_deltas": {
+              "andybennett": -0.012940633505959517,
+              "evolvinghabits": -0.00780034700490409,
+              "horizon": -0.009798833662810202,
+              "houndedsoul": -0.009705186181424075,
+              "prorata": 0.02145514502840834,
+              "strugzy": -0.004549461615983963,
+              "sunnysideup": -0.0011580454329983558
+            }
+          }
+        },
+        "joint_v_side_and_bleed_artists": [
+          "evolvinghabits",
+          "horizon",
+          "houndedsoul",
+          "strugzy"
+        ],
+        "joint_v_side_and_bleed_count": 4,
+        "exp20_max_mixture_residual": 2.9802322387695312e-08,
+        "exp10_max_mixture_residual": 2.9802322387695312e-08
+      }
+    }
+  },
+  "comparison_vs_exp19": {
+    "macro_vs_exp19": {
+      "raw": {
+        "metrics": {
+          "vocal_sdr_db": {
+            "exp20": 6.334635276069087,
+            "exp19": 6.249557221581577,
+            "delta": 0.08507805448750982,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.0850780544875104,
+            "median_delta": 0.057257272436125994,
+            "hodges_lehmann_delta": 0.02647070987277511,
+            "exact_p_two_sided": 0.65625,
+            "loao_min": -0.024500548938577078,
+            "loao_max": 0.13601751318836297,
+            "worst_artist_delta": -0.22055869771760506,
+            "artists_improved": 4,
+            "artist_deltas": {
+              "andybennett": 0.18505605938114034,
+              "evolvinghabits": 0.057257272436125994,
+              "horizon": 0.7425496750440352,
+              "houndedsoul": -0.10812808347581138,
+              "prorata": -0.15610119579536885,
+              "strugzy": 0.09547135154005648,
+              "sunnysideup": -0.22055869771760506
+            }
+          },
+          "instrumental_sdr_db": {
+            "exp20": 12.910276468952679,
+            "exp19": 12.121182912356378,
+            "delta": 0.7890935565963009,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.7890935565963029,
+            "median_delta": -0.07944363313474412,
+            "hodges_lehmann_delta": 0.3910104595342774,
+            "exact_p_two_sided": 0.265625,
+            "loao_min": 0.3932014653018377,
+            "loao_max": 0.9647021548028402,
+            "worst_artist_delta": -0.26455803264292044,
+            "artists_improved": 3,
+            "artist_deltas": {
+              "andybennett": -0.07944363313474412,
+              "evolvinghabits": 2.4107446240227404,
+              "horizon": 0.5478284904239512,
+              "houndedsoul": -0.26455803264292044,
+              "prorata": -0.08684715325563452,
+              "strugzy": -0.16851550360236622,
+              "sunnysideup": 3.164446104363094
+            }
+          },
+          "v_side_sdr_db": {
+            "exp20": 1.1099612931208185,
+            "exp19": 1.325634344467111,
+            "delta": -0.21567305134629255,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": -0.21567305134629236,
+            "median_delta": -0.05736175611208147,
+            "hodges_lehmann_delta": -0.23794551559831367,
+            "exact_p_two_sided": 0.265625,
+            "loao_min": -0.3161956020043638,
+            "loao_max": -0.10715882952616224,
+            "worst_artist_delta": -0.8667583822670732,
+            "artists_improved": 2,
+            "artist_deltas": {
+              "andybennett": -0.4839356314934169,
+              "evolvinghabits": -0.01663190942529358,
+              "horizon": 0.3874622526021363,
+              "houndedsoul": -0.8667583822670732,
+              "prorata": -0.05736175611208147,
+              "strugzy": 0.29821716818651556,
+              "sunnysideup": -0.7707031009148333
+            }
+          },
+          "i_side_sdr_db": {
+            "exp20": 8.860754163903996,
+            "exp19": 9.07642710615941,
+            "delta": -0.21567294225541467,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": -0.21567294225541392,
+            "median_delta": -0.05736143909260072,
+            "hodges_lehmann_delta": -0.237945330581959,
+            "exact_p_two_sided": 0.265625,
+            "loao_min": -0.3161954959183045,
+            "loao_max": -0.10715877740967834,
+            "worst_artist_delta": -0.8667579313298273,
+            "artists_improved": 2,
+            "artist_deltas": {
+              "andybennett": -0.48393563149341645,
+              "evolvinghabits": -0.01663220287404421,
+              "horizon": 0.38746237972192965,
+              "houndedsoul": -0.8667579313298273,
+              "prorata": -0.05736143909260072,
+              "strugzy": 0.29821733710824816,
+              "sunnysideup": -0.7707031078281865
+            }
+          },
+          "abs_vocal_bleed_coeff": {
+            "exp20": 0.1659674140393777,
+            "exp19": 0.20970084431375474,
+            "delta": -0.04373343027437704,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": -0.0437334302743771,
+            "median_delta": -0.04555056463398205,
+            "hodges_lehmann_delta": -0.04515525389718167,
+            "exact_p_two_sided": 0.015625,
+            "loao_min": -0.050834774051535664,
+            "loao_max": -0.03788282463902241,
+            "worst_artist_delta": -0.0011253676114257524,
+            "artists_improved": 7,
+            "artist_deltas": {
+              "andybennett": -0.0011253676114257524,
+              "evolvinghabits": -0.04555056463398205,
+              "horizon": -0.07883706408650526,
+              "houndedsoul": -0.06943082259385214,
+              "prorata": -0.058479053965622835,
+              "strugzy": -0.02039943564897595,
+              "sunnysideup": -0.03231170338027574
+            }
+          },
+          "signed_vocal_bleed_coeff": {
+            "exp20": 0.1659068116939611,
+            "exp19": 0.20970084431375474,
+            "delta": -0.043794032619793644,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": -0.04379403261979369,
+            "median_delta": -0.04555056463398205,
+            "hodges_lehmann_delta": -0.045232846877698046,
+            "exact_p_two_sided": 0.015625,
+            "loao_min": -0.050905476787855015,
+            "loao_max": -0.037953527375341765,
+            "worst_artist_delta": -0.0011253676114257524,
+            "artists_improved": 7,
+            "artist_deltas": {
+              "andybennett": -0.0011253676114257524,
+              "evolvinghabits": -0.04555056463398205,
+              "horizon": -0.07883706408650526,
+              "houndedsoul": -0.06943082259385214,
+              "prorata": -0.058479053965622835,
+              "strugzy": -0.02039943564897595,
+              "sunnysideup": -0.03273591979819186
+            }
+          }
+        },
+        "joint_v_side_and_bleed_artists": [
+          "horizon",
+          "strugzy"
+        ],
+        "joint_v_side_and_bleed_count": 2,
+        "exp20_max_mixture_residual": 2.9802322387695312e-08,
+        "exp19_max_mixture_residual": 2.9802322387695312e-08
+      },
+      "ema": {
+        "metrics": {
+          "vocal_sdr_db": {
+            "exp20": 6.45609314721132,
+            "exp19": 6.62939651926001,
+            "delta": -0.17330337204869029,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": -0.1733033720486899,
+            "median_delta": -0.13512863790808538,
+            "hodges_lehmann_delta": -0.16084056285358694,
+            "exact_p_two_sided": 0.015625,
+            "loao_min": -0.1997352105504476,
+            "loao_max": -0.1322005383934295,
+            "worst_artist_delta": -0.4199203739802524,
+            "artists_improved": 0,
+            "artist_deltas": {
+              "andybennett": -0.2147050392850307,
+              "evolvinghabits": -0.11536990029656113,
+              "horizon": -0.09377432049333656,
+              "houndedsoul": -0.014712341038143784,
+              "prorata": -0.13512863790808538,
+              "strugzy": -0.21951299133941937,
+              "sunnysideup": -0.4199203739802524
+            }
+          },
+          "instrumental_sdr_db": {
+            "exp20": 12.932502485473634,
+            "exp19": 12.449857293002031,
+            "delta": 0.48264519247160287,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": 0.4826451924716026,
+            "median_delta": -0.06361980940514655,
+            "hodges_lehmann_delta": 0.019408539996910168,
+            "exact_p_two_sided": 0.484375,
+            "loao_min": 0.15555252334552527,
+            "loao_max": 0.6209419896638962,
+            "worst_artist_delta": -0.34713559068215893,
+            "artists_improved": 3,
+            "artist_deltas": {
+              "andybennett": -0.21579503355761886,
+              "evolvinghabits": 1.7592568033925389,
+              "horizon": 0.04708465646426241,
+              "houndedsoul": -0.06361980940514655,
+              "prorata": -0.2464758861387253,
+              "strugzy": -0.34713559068215893,
+              "sunnysideup": 2.4452012072280667
+            }
+          },
+          "v_side_sdr_db": {
+            "exp20": 1.4147615039948191,
+            "exp19": 1.5088081455532094,
+            "delta": -0.09404664155839026,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": -0.09404664155839064,
+            "median_delta": 0.011524989162783772,
+            "hodges_lehmann_delta": -0.11777998679577033,
+            "exact_p_two_sided": 0.4375,
+            "loao_min": -0.15417654109742218,
+            "loao_max": -0.035346974668176274,
+            "worst_artist_delta": -0.4462446428996769,
+            "artists_improved": 4,
+            "artist_deltas": {
+              "andybennett": -0.32640890062274286,
+              "evolvinghabits": 0.26673275567579857,
+              "horizon": 0.08806856715214106,
+              "houndedsoul": 0.0688489214875824,
+              "prorata": -0.3208481808646206,
+              "strugzy": 0.011524989162783772,
+              "sunnysideup": -0.4462446428996769
+            }
+          },
+          "i_side_sdr_db": {
+            "exp20": 9.165554408584638,
+            "exp19": 9.259601051015926,
+            "delta": -0.09404664243128735,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": true,
+            "mean_delta": -0.09404664243128837,
+            "median_delta": 0.011525387994274716,
+            "hodges_lehmann_delta": -0.11777998947653967,
+            "exact_p_two_sided": 0.4375,
+            "loao_min": -0.15417649011363435,
+            "loao_max": -0.0353469836591378,
+            "worst_artist_delta": -0.4462445950641918,
+            "artists_improved": 4,
+            "artist_deltas": {
+              "andybennett": -0.3264091714281614,
+              "evolvinghabits": 0.2667324436627876,
+              "horizon": 0.0880686971933109,
+              "houndedsoul": 0.06884892148758048,
+              "prorata": -0.3208481808646191,
+              "strugzy": 0.011525387994274716,
+              "sunnysideup": -0.4462445950641918
+            }
+          },
+          "abs_vocal_bleed_coeff": {
+            "exp20": 0.20443463413305943,
+            "exp19": 0.20312230080380939,
+            "delta": 0.0013123333292500428,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": 0.0013123333292500735,
+            "median_delta": 0.00317147018638933,
+            "hodges_lehmann_delta": 0.0013700762731013363,
+            "exact_p_two_sided": 0.71875,
+            "loao_min": -0.0007115893877977659,
+            "loao_max": 0.0036846074850552975,
+            "worst_artist_delta": 0.01345586963153711,
+            "artists_improved": 3,
+            "artist_deltas": {
+              "andybennett": 0.003412422835889231,
+              "evolvinghabits": -0.01292131160558127,
+              "horizon": 0.01345586963153711,
+              "houndedsoul": 0.01004302987627903,
+              "prorata": -0.0011922122586059125,
+              "strugzy": 0.00317147018638933,
+              "sunnysideup": -0.006782935361157004
+            }
+          },
+          "signed_vocal_bleed_coeff": {
+            "exp20": 0.20443463413305943,
+            "exp19": 0.20312230080380939,
+            "delta": 0.0013123333292500428,
+            "n_artists": 7,
+            "n_sign_assignments": 128,
+            "higher_is_better": false,
+            "mean_delta": 0.0013123333292500735,
+            "median_delta": 0.00317147018638933,
+            "hodges_lehmann_delta": 0.0013700762731013363,
+            "exact_p_two_sided": 0.71875,
+            "loao_min": -0.0007115893877977659,
+            "loao_max": 0.0036846074850552975,
+            "worst_artist_delta": 0.01345586963153711,
+            "artists_improved": 3,
+            "artist_deltas": {
+              "andybennett": 0.003412422835889231,
+              "evolvinghabits": -0.01292131160558127,
+              "horizon": 0.01345586963153711,
+              "houndedsoul": 0.01004302987627903,
+              "prorata": -0.0011922122586059125,
+              "strugzy": 0.00317147018638933,
+              "sunnysideup": -0.006782935361157004
+            }
+          }
+        },
+        "joint_v_side_and_bleed_artists": [
+          "evolvinghabits"
+        ],
+        "joint_v_side_and_bleed_count": 1,
+        "exp20_max_mixture_residual": 2.9802322387695312e-08,
+        "exp19_max_mixture_residual": 2.9802322387695312e-08
+      }
+    },
+    "silence_bleed_recovery": {
+      "raw": {
+        "sunnysideup_artist": {
+          "song_count": 7,
+          "metrics": {
+            "instrumental_sdr_db": {
+              "exp20": 19.223042459469685,
+              "exp19": 16.05859635510659,
+              "delta_vs_exp19": 3.164446104363094,
+              "exp10": 15.619873180219871,
+              "delta_vs_exp10": 3.603169279249814
+            },
+            "vocal_sdr_db": {
+              "exp20": 10.805450435060575,
+              "exp19": 11.02600913277818,
+              "delta_vs_exp19": -0.22055869771760506,
+              "exp10": 10.673776667559325,
+              "delta_vs_exp10": 0.13167376750124937
+            },
+            "v_side_sdr_db": {
+              "exp20": 1.2514714015084067,
+              "exp19": 2.02217450242324,
+              "delta_vs_exp19": -0.7707031009148333,
+              "exp10": 0.7483615536496185,
+              "delta_vs_exp10": 0.5031098478587882
+            },
+            "i_side_sdr_db": {
+              "exp20": 11.997971125524941,
+              "exp19": 12.768674233353128,
+              "delta_vs_exp19": -0.7707031078281865,
+              "exp10": 11.494861324420697,
+              "delta_vs_exp10": 0.5031098011042445
+            },
+            "abs_vocal_bleed_coeff": {
+              "exp20": 0.03316064409871235,
+              "exp19": 0.06547234747898809,
+              "delta_vs_exp19": -0.03231170338027574,
+              "exp10": 0.05687813262212926,
+              "delta_vs_exp10": -0.023717488523416916
+            },
+            "inst_to_vocal_bleed_coeff": {
+              "exp20": 0.0472171902588075,
+              "exp19": 0.035256148768609545,
+              "delta_vs_exp19": 0.011961041490197957
+            }
+          }
+        },
+        "sparse_song_8a6c9c1f": {
+          "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+          "metrics": {
+            "instrumental_sdr_db": {
+              "exp20": 50.665920729018126,
+              "exp19": 26.632657211049967,
+              "delta_vs_exp19": 24.03326351796816,
+              "exp10": 27.481373691757106,
+              "delta_vs_exp10": 23.18454703726102
+            },
+            "vocal_sdr_db": {
+              "exp20": 9.558981447101196,
+              "exp19": 9.931577786285233,
+              "delta_vs_exp19": -0.372596339184037,
+              "exp10": 9.197284710989422,
+              "delta_vs_exp10": 0.36169673611177444
+            },
+            "v_side_sdr_db": {
+              "exp20": 0.022323041645046646,
+              "exp19": 0.8052907183887099,
+              "delta_vs_exp19": -0.7829676767436633,
+              "exp10": -0.2907608399711737,
+              "delta_vs_exp10": 0.31308388161622036
+            },
+            "i_side_sdr_db": {
+              "exp20": 14.157472157343369,
+              "exp19": 14.940439834087032,
+              "delta_vs_exp19": -0.7829676767436631,
+              "exp10": 13.844388275727148,
+              "delta_vs_exp10": 0.3130838816162207
+            },
+            "abs_vocal_bleed_coeff": {
+              "exp20": 0.04239245261783338,
+              "exp19": 0.08023094561492598,
+              "delta_vs_exp19": -0.037838492997092604,
+              "exp10": 0.0676701937018967,
+              "delta_vs_exp10": -0.025277741084063318
+            },
+            "inst_to_vocal_bleed_coeff": {
+              "exp20": 0.0308102118880478,
+              "exp19": 0.02691618355552637,
+              "delta_vs_exp19": 0.003894028332521428
+            }
+          }
+        }
+      },
+      "ema": {
+        "sunnysideup_artist": {
+          "song_count": 7,
+          "metrics": {
+            "instrumental_sdr_db": {
+              "exp20": 19.331674800961157,
+              "exp19": 16.88647359373309,
+              "delta_vs_exp19": 2.4452012072280667,
+              "exp10": 19.20445300022376,
+              "delta_vs_exp10": 0.12722180073739509
+            },
+            "vocal_sdr_db": {
+              "exp20": 11.023117933332864,
+              "exp19": 11.443038307313117,
+              "delta_vs_exp19": -0.4199203739802524,
+              "exp10": 10.91757896124239,
+              "delta_vs_exp10": 0.10553897209047491
+            },
+            "v_side_sdr_db": {
+              "exp20": 1.463725471777907,
+              "exp19": 1.9099701146775838,
+              "delta_vs_exp19": -0.4462446428996769,
+              "exp10": 1.5121924271629779,
+              "delta_vs_exp10": -0.04846695538507095
+            },
+            "i_side_sdr_db": {
+              "exp20": 12.210225179293488,
+              "exp19": 12.65646977435768,
+              "delta_vs_exp19": -0.4462445950641918,
+              "exp10": 12.258692253006405,
+              "delta_vs_exp10": -0.04846707371291714
+            },
+            "abs_vocal_bleed_coeff": {
+              "exp20": 0.057826648182930214,
+              "exp19": 0.06460958354408722,
+              "delta_vs_exp19": -0.006782935361157004,
+              "exp10": 0.05898469361592857,
+              "delta_vs_exp10": -0.0011580454329983558
+            },
+            "inst_to_vocal_bleed_coeff": {
+              "exp20": 0.045987740918686904,
+              "exp19": 0.051413340462038326,
+              "delta_vs_exp19": -0.005425599543351423
+            }
+          }
+        },
+        "sparse_song_8a6c9c1f": {
+          "uuid": "8a6c9c1f-4865-404f-a805-1949de36a33c",
+          "metrics": {
+            "instrumental_sdr_db": {
+              "exp20": 49.954773750037056,
+              "exp19": 30.87124858019958,
+              "delta_vs_exp19": 19.083525169837475,
+              "exp10": 50.95256027262786,
+              "delta_vs_exp10": -0.9977865225908076
+            },
+            "vocal_sdr_db": {
+              "exp20": 9.551106319183539,
+              "exp19": 9.939348463537458,
+              "delta_vs_exp19": -0.388242144353919,
+              "exp10": 9.560578727110489,
+              "delta_vs_exp10": -0.0094724079269497
+            },
+            "v_side_sdr_db": {
+              "exp20": 0.274788546805406,
+              "exp19": 0.6662641855494449,
+              "delta_vs_exp19": -0.3914756387440389,
+              "exp10": 0.3958546716115824,
+              "delta_vs_exp10": -0.1210661248061764
+            },
+            "i_side_sdr_db": {
+              "exp20": 14.40993766250373,
+              "exp19": 14.801413301247768,
+              "delta_vs_exp19": -0.3914756387440388,
+              "exp10": 14.531003787309906,
+              "delta_vs_exp10": -0.12106612480617684
+            },
+            "abs_vocal_bleed_coeff": {
+              "exp20": 0.07082805689166051,
+              "exp19": 0.07228070065203218,
+              "delta_vs_exp19": -0.0014526437603716719,
+              "exp10": 0.0704440555811434,
+              "delta_vs_exp10": 0.00038400131051710695
+            },
+            "inst_to_vocal_bleed_coeff": {
+              "exp20": 0.0318001992157798,
+              "exp19": 0.030887855301399796,
+              "delta_vs_exp19": 0.0009123439143800018
+            }
+          }
+        }
+      }
+    }
+  },
+  "comparison_vs_exp12": null
+}

@@ -1,0 +1,31 @@
+{
+  "files_sha256": {
+    "evaluate_dev.py": "e8d5a22e45d8ba00c5f8cc8d1ff6779aa6396211111977e41c76e4c65b5a5524",
+    "panel.py": "00ec3e87e3b35abb0c09aadc2e63c21023679738d955a25deafe1133ad43f670",
+    "frozen_panel.json": "7038edbfd89da55cbb0223343696e40b14c648ce683b94bc3ac490c1d65a4e7a",
+    "PROTOCOL.md": "304b80f59e9f69fc7b84738a2b167d81b8c59e946610efd2b2a1041ef66985fe",
+    "checkpoint_provenance.json": "1b215cb3693d52e064bc0e882f6a00e6f92c5fae7cec2cd174af24fe74bfa734"
+  },
+  "scratch_model_sha256": "497d7d63553e42b4ca37d64b9f932863b916d25732c5cd119a9f48dcd72b2724",
+  "fit_diagnostic_ids": [
+    "33b1d4e9-96d7-4b18-9ffc-199c579aad78",
+    "fac94d9a-59da-4f83-9027-3eafe082ad16",
+    "215391aa-1168-42dd-9cab-f8b0c6ff566b",
+    "2c020edb-5947-4fa7-afea-ebc592cea683",
+    "4cbd6c36-87a2-4d50-86e3-52d39b98fad3",
+    "f9a1d21b-bfc7-45e1-b744-c57d0a0880c3",
+    "9eb8bc50-cffb-4c19-be0e-d27423e3e102",
+    "22d265ef-ee2b-4aba-8d60-c3430295cd6d",
+    "28748b6e-6125-42f7-998d-2ad734e39b6c",
+    "2d39a32d-5993-4f66-89ff-bf9dabb8e45b",
+    "7180bffa-dd48-49b9-bc02-f6e3f7f165b0",
+    "49478a32-483f-48d2-a594-d272b44bf587"
+  ],
+  "dtype": "FP32",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 3080 Ti",
+  "stft_activity_dbfs": -45,
+  "frame_seconds": 1,
+  "bootstrap_seed": 42,
+  "bootstrap_replicates": 10000
+}

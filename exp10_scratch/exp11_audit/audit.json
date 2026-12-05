@@ -1,0 +1,4639 @@
+{
+  "summary": {
+    "active_split": "external-final",
+    "archive_songs": 240,
+    "existing_strict_songs": 60,
+    "current_development_songs": 20,
+    "current_development_artist_reserve_songs": 16,
+    "remaining_training_artist_songs": 144,
+    "additional_strict_eligible": 0,
+    "additional_identity_cleared_for_independent_final": 0,
+    "status_counts": {
+      "exclude_start_conflict": 5,
+      "recover_silent_tail": 20,
+      "review_reported_bleed": 79,
+      "review_unknown_bleed": 11,
+      "review_audible_tail": 25,
+      "exclude_duplicate_recording": 2,
+      "exclude_duplicate_stem": 1,
+      "review_vocal_taxonomy": 1
+    },
+    "dispositions": {
+      "exclude": 8,
+      "manual_review": 129,
+      "technical_common_span_pass": 7
+    },
+    "technical_candidate_hours": 0.4956209120685311,
+    "technical_candidate_artist_groups": 6,
+    "new_artist_groups_if_admitted": [
+      "sourcherry",
+      "thetainted"
+    ],
+    "technical_candidates_reserved_in_unused_alternative": 6,
+    "discarded_tail_peak_bound_pcm24_exclusive": 84,
+    "wav_members_checked_in_zip_directory": 1638,
+    "new_pcm_checks": [
+      {
+        "uuid": "553048ce-7afd-4e0e-b4cb-4896620287a1",
+        "tracks": 12,
+        "evidence": "member CRC, PCM SHA-256, BWF start, frame counts, tail, rails and source RMS",
+        "elapsed_seconds": 4.706892200279981,
+        "compressed_wav_bytes": 545901757
+      }
+    ]
+  },
+  "source_sha256": {
+    "manifest.json": "dc1622a6df430158e766fbb82ae0c8c23caca85f8247c5a0dae08bf1cb61516b",
+    "split_external_final.json": "65203d5aec22506ab71d8ecd847d834dcec293c7516fecda6296fbcc68bdb4d4",
+    "split_internal_20_24.json": "a78d64e605e9c4dbf40ac3d001ce42a251179e94d079989be257ed2e3de624d0",
+    "training_eligibility.json": "b5bc4fe0af6b9aedcad20bec13bd0f658f397195c337babdbc7f6f77c2bc146d",
+    "training_shards.json": "361e61a9dfaab692d3a538b41cfff5a968657bf7a9dd41f4cd4e8301b96a66af",
+    "eligibility_complete.json": "6c8b3be08554fa8e4d98be9ed61e2085091a50f78fe4bf2c7fefa08f9622318c",
+    "tail_recovery.json": "491341cfb0cd696b7b150eef7c362da5176e93d77d7bf2d475227b448ca01abf",
+    "dev_eval_20261114/frozen_panel.json": "7038edbfd89da55cbb0223343696e40b14c648ce683b94bc3ac490c1d65a4e7a",
+    "integrity.json": "7c86edc50a9ecf823347d69f4963db8cbc721ed50e8b386f8843f527d582afdf",
+    "launch_decision.json": "aaef4dd363a9df0afff29502c393c74a3bb319ea3d82163af3d2548924d6051d",
+    "eligibility.py": "92732b42263f27311d3565bcdaa93727bb10fc39eb7c39c294b25d5c8bf6e4b2",
+    "audit.py": "4a477501dc2abb0ec8e49f0e2748b2142c8085be9070e718b8cbd0a8051f5723"
+  },
+  "remaining": [
+    {
+      "uuid": "028c6f6a-f4f6-4795-84f2-a81222b38e7e",
+      "artist": "Halos On Hooligans",
+      "artist_key": "halosonhooligans",
+      "title": "Scream And Shout",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "exclude_start_conflict",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 10602687,
+      "longest_frames": 10602687,
+      "bleed_by_track": {
+        "false": 15
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000,
+        159286957
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "02ee37da-eea3-42b4-83bf-ab7f243afa13",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Up On The Hill",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 10213066,
+      "longest_frames": 10223616,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158834187
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "045dcfd1-e960-4332-80cc-fdacc4a7c6a7",
+      "artist": "The Unfortunates",
+      "artist_key": "theunfortunates",
+      "title": "False Black Bear",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 7822956,
+      "longest_frames": 7822956,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "046ab651-a333-46e1-9d27-ab14ee036c42",
+      "artist": "Skipsam Soo",
+      "artist_key": "skipsamsoo",
+      "title": "Good King Wenceslas",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 7780671,
+      "longest_frames": 7780671,
+      "bleed_by_track": {
+        "none": 2,
+        "false": 11
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158817210
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "04798708-6915-4dbc-842e-d394d545d4eb",
+      "artist": "PaletteFace",
+      "artist_key": "paletteface",
+      "title": "Snake Eyes",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 9035136,
+      "longest_frames": 9035136,
+      "bleed_by_track": {
+        "false": 7,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "05b0ab77-2495-438d-8831-e3d81f96c16d",
+      "artist": "Battlestar",
+      "artist_key": "battlestar",
+      "title": "Invasion",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 9939037,
+      "longest_frames": 9939037,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1,
+        "none": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed",
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "07fb2df2-91d6-458d-9230-9638b4edac08",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Not A Day Goes By",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 9085541,
+      "longest_frames": 9085541,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "0a589d65-50a3-4999-8f16-b5b6199bceee",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Panic!",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 10726475,
+      "longest_frames": 10726475,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "0e0d57cd-8662-4091-86d4-ed3e35d04ef6",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "The Best In Me",
+      "genre": "bossa_nova",
+      "active_role": "train_clean",
+      "unused_internal_role": "train_clean",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 6,
+      "shared_frames": 10275300,
+      "longest_frames": 10289152,
+      "bleed_by_track": {
+        "false": 6
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 185,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "0f5fb60c-51d4-4618-871d-650c9e927b79",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Angel In Waiting",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 10650987,
+      "longest_frames": 10650987,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "125fc63d-9b69-4170-a46a-42c91bc28446",
+      "artist": "Centenary",
+      "artist_key": "centenary",
+      "title": "At Night",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 8289838,
+      "longest_frames": 8289838,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": true,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "13f233aa-a2e5-4683-8533-2f1e344b55b4",
+      "artist": "Rivum",
+      "artist_key": "rivum",
+      "title": "Feel Low",
+      "genre": "rap",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 17,
+      "shared_frames": 11227860,
+      "longest_frames": 11227860,
+      "bleed_by_track": {
+        "false": 16,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158883480
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "169628c5-266d-4e11-993b-440fa5fa2167",
+      "artist": "Modified Freq",
+      "artist_key": "modifiedfreq",
+      "title": "Camera",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 6,
+      "shared_frames": 15291946,
+      "longest_frames": 15291946,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "16fb6c39-3834-4cfc-abf4-abb4a8d4646c",
+      "artist": "Topsoil",
+      "artist_key": "topsoil",
+      "title": "Paranoid Filter",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 14112000,
+      "longest_frames": 14112000,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "174a115f-3688-45dc-8c39-9d05f21758e1",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Aarons House",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 10584000,
+      "longest_frames": 10616832,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "1a32e987-cae8-458f-9c26-d9a6abf5348d",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Falling In Falling Out",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 10760400,
+      "longest_frames": 10760400,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "1ade22ad-99bc-4954-b2b9-fb9e8fa06d41",
+      "artist": "Battlestar",
+      "artist_key": "battlestar",
+      "title": "Fixed",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 9154482,
+      "longest_frames": 9154482,
+      "bleed_by_track": {
+        "false": 10,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "1afe1b3b-3e2e-48d3-b859-f50e222cbaf4",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Big Life",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 10429650,
+      "longest_frames": 10429650,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "1f98fe4d-26c7-460f-9f68-33964bc4d8d3",
+      "artist": "Modified Freq",
+      "artist_key": "modifiedfreq",
+      "title": "Demise Of Bruno",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "train_clean",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 8820000,
+      "longest_frames": 8847360,
+      "bleed_by_track": {
+        "false": 7
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 48,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "1fc37390-1769-452d-9bea-19025be4c467",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Golden Times",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 9283050,
+      "longest_frames": 9306112,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 85,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "212bb137-fd01-465e-80f3-a890fb0ebcdd",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Hard To Love You",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 13230000,
+      "longest_frames": 13238272,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 253,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "21ce1331-6066-4ff4-9a54-f6f62bb5fb0d",
+      "artist": "FNDEF",
+      "artist_key": "fndef",
+      "title": "Bad News",
+      "genre": "rap",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 10369154,
+      "longest_frames": 10369154,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158748692
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "24f8a652-0168-4702-8725-42f9924e6729",
+      "artist": "Rivum",
+      "artist_key": "rivum",
+      "title": "U Do U",
+      "genre": "rap",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 11324054,
+      "longest_frames": 11324054,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158879896
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "25be35fb-ab11-485c-9b71-4fcb46ef3c2a",
+      "artist": "Iain Kerr & Friends",
+      "artist_key": "iainkerrfriends",
+      "title": "I Dont Need That Doctor",
+      "genre": "blues",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 6,
+      "shared_frames": 7013112,
+      "longest_frames": 7013112,
+      "bleed_by_track": {
+        "false": 3,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "2b4e8304-c92d-4347-b09e-cfb9b3e29bf2",
+      "artist": "Violet Sun",
+      "artist_key": "violetsun",
+      "title": "Lost",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 8202600,
+      "longest_frames": 8257536,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 647,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "2dc237cd-1637-46f0-8f58-ca68dc6f6031",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Can I Get A Minute",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 8232000,
+      "longest_frames": 8232000,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158838400
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "2e5d996d-43f3-4359-b7c5-afebe9997556",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Home",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 9613800,
+      "longest_frames": 9633792,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [
+        "2d39a32d-5993-4f66-89ff-bf9dabb8e45b"
+      ],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "30cfc60a-5a57-4000-a05e-65006c8f6f74",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Where The Lightning Lives",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 10184506,
+      "longest_frames": 10184506,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "322f4d9d-b0c9-4ab3-9e30-544a25331ffd",
+      "artist": "Topsoil",
+      "artist_key": "topsoil",
+      "title": "Porridge",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "validation",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 10936800,
+      "longest_frames": 10944512,
+      "bleed_by_track": {
+        "false": 8
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 162,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "35a19148-49bf-451d-9a0e-5ab8e914c367",
+      "artist": "Violet Sun",
+      "artist_key": "violetsun",
+      "title": "Breed",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 8114400,
+      "longest_frames": 8126464,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 83,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "36ee7fc6-604c-4a75-b4f0-0a9ceef3b9cb",
+      "artist": "Battlestar",
+      "artist_key": "battlestar",
+      "title": "Never Go Back",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 10816848,
+      "longest_frames": 10816848,
+      "bleed_by_track": {
+        "false": 8,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "390b4fea-92be-4fe3-9576-86529f80b4ae",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Black Coffee",
+      "genre": "country",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 8772207,
+      "longest_frames": 8772207,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158799103
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "3a047d1a-f56d-4bf4-9910-f4f77206e53d",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Places",
+      "genre": "musical_theatre",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 11466000,
+      "longest_frames": 11466000,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "3c3b5fdb-f15e-4ba4-884a-b083ce2426c6",
+      "artist": "Skipsam Soo",
+      "artist_key": "skipsamsoo",
+      "title": "The First Noel",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 8040426,
+      "longest_frames": 8040426,
+      "bleed_by_track": {
+        "false": 9,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158845355
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "3c557409-3a34-43c2-9159-5421bbad5ecb",
+      "artist": "Ritual Slaughter",
+      "artist_key": "ritualslaughter",
+      "title": "Neptunus",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 26384263,
+      "longest_frames": 26384263,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "3e389000-8fdc-4b63-b8b8-ab044273790d",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Is It All On Me",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 10068023,
+      "longest_frames": 10068023,
+      "bleed_by_track": {
+        "true": 3,
+        "false": 13
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "3e41f238-7c48-4a42-ba70-5ee39824a844",
+      "artist": "Ritual Slaughter",
+      "artist_key": "ritualslaughter",
+      "title": "Dragons",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "test",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 9172800,
+      "longest_frames": 9175040,
+      "bleed_by_track": {
+        "false": 8
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "technical_common_span_pass",
+      "common_span_reconstruction_max_abs": 0.0,
+      "common_span_trim_ms": 50.79365079365079
+    },
+    {
+      "uuid": "3e656eec-84d4-4a45-b410-d3817d849f92",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "You Can Bring The Sunshine",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 10980900,
+      "longest_frames": 10980900,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158804100
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "3e7985e5-408f-4cf8-92b9-b9f62f738dd3",
+      "artist": "Frank Sermon",
+      "artist_key": "franksermon",
+      "title": "Echoing",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 10053005,
+      "longest_frames": 10092544,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "3f5233cb-57fa-4772-b389-f295a6f416ae",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "The Last To Know",
+      "genre": "country",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 10118038,
+      "longest_frames": 10118038,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "4380ad97-2620-4419-a011-ddfa29a87f54",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Search And You Shall Find",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 9454610,
+      "longest_frames": 9502720,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158856805
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "43ca388d-3e62-4df2-b72d-abf407a7aa5a",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "You Gotta Have A Plan",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 9686661,
+      "longest_frames": 9699328,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158829026
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "444fcc6d-1ad1-4584-b3e5-bf3f4f613c8f",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Life On Earth",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 11056490,
+      "longest_frames": 11056490,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "4857878a-e44b-4143-90e9-b65d0b704306",
+      "artist": "Sour Cherry",
+      "artist_key": "sourcherry",
+      "title": "Snow Queen",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "test",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 12921300,
+      "longest_frames": 12976128,
+      "bleed_by_track": {
+        "false": 9
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "technical_common_span_pass",
+      "common_span_reconstruction_max_abs": 0.0,
+      "common_span_trim_ms": 1243.265306122449
+    },
+    {
+      "uuid": "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "The Long Way",
+      "genre": "singer_songwriter",
+      "active_role": "quarantine",
+      "unused_internal_role": "quarantine",
+      "prior_audio_status": "exclude_duplicate_recording",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 11699471,
+      "longest_frames": 11699471,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        159123176
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "duplicate_recording_candidate",
+        "reported_bleed",
+        "shared_wav_across_recordings"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "4a896cde-57c6-4646-b610-1b0b654d0349",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Alone At Christmas",
+      "genre": "musical_theatre",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 7352339,
+      "longest_frames": 7352339,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "4b9f86f4-23e4-458b-839e-8a63b584bea3",
+      "artist": "Vinegar Stroke",
+      "artist_key": "vinegarstroke",
+      "title": "I Gave You Power ",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 8731800,
+      "longest_frames": 8781824,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 85,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "524ab371-f6c6-4ff7-b896-e83750c8bef7",
+      "artist": "Ben James",
+      "artist_key": "benjames",
+      "title": "The Bench",
+      "genre": "rap",
+      "active_role": "train_clean",
+      "unused_internal_role": "train_clean",
+      "prior_audio_status": "exclude_start_conflict",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 9869276,
+      "longest_frames": 9869276,
+      "bleed_by_track": {
+        "false": 11
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000,
+        159231414
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "553048ce-7afd-4e0e-b4cb-4896620287a1",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Best Of Times",
+      "genre": "singer_songwriter",
+      "active_role": "train_clean",
+      "unused_internal_role": "train_clean",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 11167676,
+      "longest_frames": 11206656,
+      "bleed_by_track": {
+        "false": 12
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "technical_common_span_pass",
+      "common_span_reconstruction_max_abs": 0.0,
+      "common_span_trim_ms": 883.9002267573696
+    },
+    {
+      "uuid": "5640831d-7853-4d06-8166-988e2844b652",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Even Though",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 8366400,
+      "longest_frames": 8366400,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "58fa04aa-426f-4e16-a112-29eb6e2f2d3e",
+      "artist": "Fröst",
+      "artist_key": "frost",
+      "title": "Record Still Spinning",
+      "genre": "electronic",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 9172800,
+      "longest_frames": 9172800,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "5a6df5c7-a58a-479e-bdfb-c5946c221933",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Cruising",
+      "genre": "musical_theatre",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 17,
+      "shared_frames": 8216527,
+      "longest_frames": 8216527,
+      "bleed_by_track": {
+        "false": 16,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158787852
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "5f04798d-c7be-4b8a-90bd-1fcd9946e875",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "The Black Dog",
+      "genre": "singer_songwriter",
+      "active_role": "quarantine",
+      "unused_internal_role": "quarantine",
+      "prior_audio_status": "exclude_duplicate_stem",
+      "prior_full_pcm_tracks": 17,
+      "shared_frames": 11146275,
+      "longest_frames": 11146275,
+      "bleed_by_track": {
+        "false": 13,
+        "none": 2,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "repeated_wav_signature_within_song",
+        "reported_bleed",
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "63b68795-0076-476b-a917-dec9e89bf91e",
+      "artist": "Rivum",
+      "artist_key": "rivum",
+      "title": "Crazy",
+      "genre": "rap",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 12090184,
+      "longest_frames": 12090184,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158831239
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "64549dc5-4104-4f8c-bce1-560d44e94562",
+      "artist": "The Unfortunates",
+      "artist_key": "theunfortunates",
+      "title": "Beserker",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 9305100,
+      "longest_frames": 9306112,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 1,
+      "bwf_starts": [
+        158804100
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "664cc931-4e00-441e-9a78-e7a292515cea",
+      "artist": "Fröst",
+      "artist_key": "frost",
+      "title": "Keratin",
+      "genre": "electronic",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 9878400,
+      "longest_frames": 9878400,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6681f493-c996-424a-9bdb-c671912ea9db",
+      "artist": "Frank Sermon",
+      "artist_key": "franksermon",
+      "title": "Divisions",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 12877200,
+      "longest_frames": 12910592,
+      "bleed_by_track": {
+        "false": 9
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 190,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "69dff382-cfcb-457c-98e5-978450e1b76a",
+      "artist": "Juniper",
+      "artist_key": "juniper",
+      "title": "Utopia",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 7954429,
+      "longest_frames": 7954429,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158874639
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6b168ae6-9d8a-4dc2-9d27-898e6871bf8b",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Coming Home To You",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 9383123,
+      "longest_frames": 9383123,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158902477
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6b48c9de-fa34-4635-9718-04e01a03a0fe",
+      "artist": " Ritual Slaughter",
+      "artist_key": "ritualslaughter",
+      "title": "Resistance",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 12524400,
+      "longest_frames": 12524400,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6c70d5e0-5972-444a-86f8-a558dbb92d92",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Make My Day",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 8723531,
+      "longest_frames": 8723531,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158822015
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed",
+        "unusual_vocal_label"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6cd44645-ed19-4ecc-a57c-58d400005b29",
+      "artist": "Frank Sermon",
+      "artist_key": "franksermon",
+      "title": "4 Sets",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 5644800,
+      "longest_frames": 5701632,
+      "bleed_by_track": {
+        "false": 12
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 1273,
+      "bwf_starts": [
+        158804100
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6ce087b4-e571-4472-9be2-04b5340311c6",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Electric",
+      "genre": "country",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 9591750,
+      "longest_frames": 9591750,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158933250
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6ceda40a-88bc-4e98-87c3-dd5c91725d41",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Lifeboat",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 12783487,
+      "longest_frames": 12789000,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 5
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 8,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "6de41c50-0c49-4528-b60b-75c45d3630f4",
+      "artist": "Frank Sermon",
+      "artist_key": "franksermon",
+      "title": "Salvage",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 12761499,
+      "longest_frames": 12761499,
+      "bleed_by_track": {
+        "false": 4,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "72c6f013-11ea-4bf7-93b2-c6ef2c117718",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Up Close And Personal",
+      "genre": "singer_songwriter",
+      "active_role": "quarantine",
+      "unused_internal_role": "quarantine",
+      "prior_audio_status": "exclude_duplicate_recording",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 11699471,
+      "longest_frames": 11699471,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        159123176
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "duplicate_recording_candidate",
+        "reported_bleed",
+        "shared_wav_across_recordings"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "731893c6-67b9-42f0-aea6-d1f70c2c9870",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Below",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 10319400,
+      "longest_frames": 10319400,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158671800
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "737356b2-ce9c-448b-877b-e42b3ed94563",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Too Much Information",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 17,
+      "shared_frames": 9272708,
+      "longest_frames": 9272708,
+      "bleed_by_track": {
+        "false": 15,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": true,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "7524054e-dc67-47e0-8c26-ea1d4d70d2fb",
+      "artist": "Centenary",
+      "artist_key": "centenary",
+      "title": "Here I Stay",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 8682093,
+      "longest_frames": 8682093,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "763641c7-488f-4959-a554-fdbce9582644",
+      "artist": "The Unfortunates",
+      "artist_key": "theunfortunates",
+      "title": "Casual Users",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 7585200,
+      "longest_frames": 7602176,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 1641,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "7ba734f0-547e-4142-a9b4-01a0c25b9d1f",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Find Your Smile",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 10828246,
+      "longest_frames": 10828246,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "7bfa233c-24ed-4c7a-9096-11e3aa00c55d",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Song For Anyone",
+      "genre": "musical_theatre",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 13768567,
+      "longest_frames": 13768567,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158830247
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "7efcb55d-c0db-472f-b765-1739ad7536aa",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Write It Down",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 10254883,
+      "longest_frames": 10254883,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "825f697d-5fcd-4429-ba33-23163c726ca7",
+      "artist": "Skipsam Soo",
+      "artist_key": "skipsamsoo",
+      "title": "Auld Lang Syne",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 7681669,
+      "longest_frames": 7681669,
+      "bleed_by_track": {
+        "false": 10,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158817881
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "87a5da23-f17b-44da-accf-c04832f81a14",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "I'm Feeling Fine",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 9857282,
+      "longest_frames": 9895936,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158815901
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "8804c154-6294-481a-ad63-bc61162cae2f",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Never Say Never",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 17,
+      "shared_frames": 9644670,
+      "longest_frames": 9644670,
+      "bleed_by_track": {
+        "false": 15,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158852610
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "88b545e5-4d06-4d55-a306-1bd3a2915ee5",
+      "artist": "Ritual Slaughter",
+      "artist_key": "ritualslaughter",
+      "title": "Stand Up",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 16140600,
+      "longest_frames": 16187392,
+      "bleed_by_track": {
+        "false": 7
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "technical_common_span_pass",
+      "common_span_reconstruction_max_abs": 0.0,
+      "common_span_trim_ms": 1061.0430839002267
+    },
+    {
+      "uuid": "89c515c9-5e93-4cb4-9806-20432d2d074d",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Ghetto In My Heart",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 11466000,
+      "longest_frames": 11468800,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "89f2c781-5c67-4508-a2d6-236744b8c197",
+      "artist": "The Unfortunates",
+      "artist_key": "theunfortunates",
+      "title": "Everything Ends",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 8127000,
+      "longest_frames": 8192000,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 325,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "8a307c5d-9d65-4f1c-a024-5eaeff1faa34",
+      "artist": "Halos On Hooligans",
+      "artist_key": "halosonhooligans",
+      "title": "Doors",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "validation",
+      "prior_audio_status": "exclude_start_conflict",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 10801350,
+      "longest_frames": 10801350,
+      "bleed_by_track": {
+        "false": 16
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000,
+        158826150
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "8b83ba75-5e35-48c4-b42f-5419da2e6301",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Remember Me To David",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 7497000,
+      "longest_frames": 7497000,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "8ba20549-c038-47c0-a808-e38741135911",
+      "artist": "The Tainted",
+      "artist_key": "thetainted",
+      "title": "Sleep is Easier",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "test",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 7497000,
+      "longest_frames": 7536640,
+      "bleed_by_track": {
+        "false": 8
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "technical_common_span_pass",
+      "common_span_reconstruction_max_abs": 0.0,
+      "common_span_trim_ms": 898.8662131519275
+    },
+    {
+      "uuid": "8ce11544-9a6f-4f1e-ac2f-fc10343f15c8",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Wake Up So",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 8202600,
+      "longest_frames": 8226655,
+      "bleed_by_track": {
+        "true": 3,
+        "false": 12
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 206902,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "8f36f17f-c033-4c1b-a793-80dce43d507b",
+      "artist": "Juniper",
+      "artist_key": "juniper",
+      "title": "Nexus",
+      "genre": "world_folk",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 13318200,
+      "longest_frames": 13318200,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "93dda0e8-dd76-49e4-b08f-54a82387cdf6",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Darkest Heart",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 9079956,
+      "longest_frames": 9079956,
+      "bleed_by_track": {
+        "true": 2,
+        "false": 14
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158704295
+      ],
+      "missing_bwf": true,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "95378cf3-e939-42e0-b486-ebf2ca951664",
+      "artist": "Vinegar Stroke",
+      "artist_key": "vinegarstroke",
+      "title": "Stand Down, Stand Down",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 8817070,
+      "longest_frames": 8847360,
+      "bleed_by_track": {
+        "false": 8
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 132,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "97b07e0e-274e-4212-a66b-44210a48724d",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Take Another Line",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 17,
+      "shared_frames": 11569986,
+      "longest_frames": 11569986,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158653528
+      ],
+      "missing_bwf": true,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "9ac2612b-e25f-4d27-8d43-b957e7e5a74b",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Send The Elevator Down",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 9506000,
+      "longest_frames": 9506000,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158858000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "9c8a5c66-f6d8-4425-8671-6b7aa6a2663b",
+      "artist": "Oberheads",
+      "artist_key": "oberheads",
+      "title": "King Of Horror",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 7583864,
+      "longest_frames": 7583864,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "9efa702f-c6b1-40bb-93ef-095b34a5b775",
+      "artist": "FNDEF",
+      "artist_key": "fndef",
+      "title": "Time To Show",
+      "genre": "rap",
+      "active_role": "train_clean",
+      "unused_internal_role": "validation",
+      "prior_audio_status": "exclude_start_conflict",
+      "prior_full_pcm_tracks": 20,
+      "shared_frames": 9763316,
+      "longest_frames": 9763316,
+      "bleed_by_track": {
+        "false": 20
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158745850,
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "9f581867-9f63-4ec4-8a43-e62c3c4230a6",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "So Much More",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 3150650,
+      "longest_frames": 3150650,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158800917
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "a1dcaeb2-f4e6-4818-b490-09f44d624afc",
+      "artist": "Vinegar Stroke",
+      "artist_key": "vinegarstroke",
+      "title": "Spicy",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 10936800,
+      "longest_frames": 10944512,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "aa600069-0a98-45e6-94fa-4000bfe46c25",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Incommunicado",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 10286945,
+      "longest_frames": 10289152,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ad6c3742-e517-42eb-9dec-e74ed05387cc",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Country Heart",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 9742091,
+      "longest_frames": 9742091,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "adb5e3fd-d039-42e4-b09b-fd0784fa0c82",
+      "artist": " Rivum",
+      "artist_key": "rivum",
+      "title": "Never Gonna Stop",
+      "genre": "rap",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_vocal_taxonomy",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 9827145,
+      "longest_frames": 9827145,
+      "bleed_by_track": {
+        "false": 16
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158745042
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unusual_vocal_label"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "aefc1609-976b-423e-8516-f7d588d64ff7",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Last Days Of The Empire",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 11284511,
+      "longest_frames": 11284511,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "afca84b2-0277-4b1b-8696-5f14543f338c",
+      "artist": "The Followers",
+      "artist_key": "thefollowers",
+      "title": "Silver Screen",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 10467479,
+      "longest_frames": 10467479,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "b876b54b-6007-4d36-a6f4-efed8829d5fc",
+      "artist": "Centenary",
+      "artist_key": "centenary",
+      "title": "Sick Of Waiting",
+      "genre": "reggae",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 9878400,
+      "longest_frames": 9878400,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "b8a79d39-346e-4258-a810-572b3b2c9ab1",
+      "artist": "Ritual Slaughter",
+      "artist_key": "ritualslaughter",
+      "title": "Hypersleep",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 14977463,
+      "longest_frames": 14977463,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158776537
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "b92cb1ca-baa9-4c74-b6dc-36389671ed76",
+      "artist": "Frank O Pinions",
+      "artist_key": "frankopinions",
+      "title": "Reluctant Auteur",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 9172800,
+      "longest_frames": 9172800,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "bacbb01f-b877-4d62-8050-992f1d85543a",
+      "artist": "Fake Eyes",
+      "artist_key": "fakeeyes",
+      "title": "I'm A Mess",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 6594347,
+      "longest_frames": 6619136,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 331,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "bb6d72a2-63ba-405e-a2c1-c7442b4190bb",
+      "artist": "Ben James",
+      "artist_key": "benjames",
+      "title": "Yesterday",
+      "genre": "pop",
+      "active_role": "train_clean",
+      "unused_internal_role": "train_clean",
+      "prior_audio_status": "exclude_start_conflict",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 8588471,
+      "longest_frames": 8588471,
+      "bleed_by_track": {
+        "false": 12
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000,
+        158837175
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "exclude"
+    },
+    {
+      "uuid": "bbf40b5a-8ef9-4aec-a6c3-8b8706eb2ba0",
+      "artist": "Skipsam Soo",
+      "artist_key": "skipsamsoo",
+      "title": "Hark The Herald Angels Sing",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 7246770,
+      "longest_frames": 7246770,
+      "bleed_by_track": {
+        "false": 10,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158812028
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "bc1f2967-f834-43bd-aadc-95afc897cfe7",
+      "artist": "Juniper",
+      "artist_key": "juniper",
+      "title": "Nice To Be Home",
+      "genre": "singer_songwriter",
+      "active_role": "train_clean",
+      "unused_internal_role": "validation",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 11952567,
+      "longest_frames": 11993088,
+      "bleed_by_track": {
+        "false": 10
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 300,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "bdcc429e-ed95-40d3-a1af-bad268d66b25",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Share It With You",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 5131971,
+      "longest_frames": 5131971,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "c228818e-eabe-434b-9d60-2fb84a6c5b2a",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Old Blue Jeans",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 12171600,
+      "longest_frames": 12171600,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "c2330200-ad8e-4848-8c2b-b70612f4b80e",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Straight To The Heart",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 9084600,
+      "longest_frames": 9084600,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "c6d73235-1dd5-4085-a3b3-50a3466c6168",
+      "artist": "Centenary",
+      "artist_key": "centenary",
+      "title": "Stay or Leave",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 7,
+      "shared_frames": 9261000,
+      "longest_frames": 9306112,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 1245,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "c70471f9-9c4a-41c9-b8f8-20ac38847a8e",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Old Friends",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 16,
+      "shared_frames": 11918025,
+      "longest_frames": 11918025,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "c8752696-4ae5-4e47-b2ad-622496966fa9",
+      "artist": "The Followers",
+      "artist_key": "thefollowers",
+      "title": "Try Anything",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 8595987,
+      "longest_frames": 8595987,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "c8f42ad5-5a2f-4398-b9d9-207fd4fcc551",
+      "artist": "The Followers",
+      "artist_key": "thefollowers",
+      "title": "Hand Drawn",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 5970590,
+      "longest_frames": 5970590,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ca080447-fe99-4f6d-98c9-c69b68dacba3",
+      "artist": "The Followers",
+      "artist_key": "thefollowers",
+      "title": "Hold Me",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 10936800,
+      "longest_frames": 10943234,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "cc3e4991-6cce-40fe-a917-81a4fbb92ea6",
+      "artist": "Liquid Biscuit",
+      "artist_key": "liquidbiscuit",
+      "title": "Into The Well",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "validation",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 10628100,
+      "longest_frames": 10682368,
+      "bleed_by_track": {
+        "false": 10
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 208,
+      "bwf_starts": [
+        158804100
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "cc7f7675-d3c8-4a49-a2d7-a8959b694004",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Glory Days",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 8712439,
+      "longest_frames": 8712439,
+      "bleed_by_track": {
+        "false": 6,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158856805
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "cff5bcde-6a15-4c5b-b529-e1c528c46335",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Live Together",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 11834836,
+      "longest_frames": 11834836,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158856218
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "d4df499c-e394-4753-b459-e167e6a58bad",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Crystal Observatory",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 7938000,
+      "longest_frames": 7938000,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 4
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "d4fe2408-c123-4739-93bb-22f558ae99d7",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Music Makes Me",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 9084600,
+      "longest_frames": 9084600,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 3
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "d624037a-1a76-4dd9-9e60-4ba380748a0b",
+      "artist": "The Followers",
+      "artist_key": "thefollowers",
+      "title": "Kryptonite",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 10721454,
+      "longest_frames": 10721454,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "d7d28204-a8ac-4c2b-bb3c-c941f4a00b85",
+      "artist": "James Graydon",
+      "artist_key": "jamesgraydon",
+      "title": "Our Love",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 8659637,
+      "longest_frames": 8659637,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "d890ff35-300d-49f2-8054-49ab47262987",
+      "artist": "Juniper",
+      "artist_key": "juniper",
+      "title": "God Knows",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 12700800,
+      "longest_frames": 12713984,
+      "bleed_by_track": {
+        "false": 10
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "technical_common_span_pass",
+      "common_span_reconstruction_max_abs": 0.0,
+      "common_span_trim_ms": 298.95691609977325
+    },
+    {
+      "uuid": "d8f0e410-5761-4d4a-9000-effe11089bbd",
+      "artist": "Battlestar",
+      "artist_key": "battlestar",
+      "title": "This Town",
+      "genre": "rock",
+      "active_role": "train_clean",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 13047518,
+      "longest_frames": 13141800,
+      "bleed_by_track": {
+        "false": 10
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 2,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "dbb07bdc-2706-4e67-8b59-43f98cf1608a",
+      "artist": "FNDEF",
+      "artist_key": "fndef",
+      "title": "Lifes Changes",
+      "genre": "rap",
+      "active_role": "train_clean",
+      "unused_internal_role": "validation",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 19,
+      "shared_frames": 9084600,
+      "longest_frames": 9108347,
+      "bleed_by_track": {
+        "false": 19
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "technical_common_span_pass",
+      "common_span_reconstruction_max_abs": 0.0,
+      "common_span_trim_ms": 538.4807256235828
+    },
+    {
+      "uuid": "dc61c44e-a771-47a9-8934-a0eb8f3e08ac",
+      "artist": "Modified Freq",
+      "artist_key": "modifiedfreq",
+      "title": "Take You Away",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 8,
+      "shared_frames": 8468279,
+      "longest_frames": 8468279,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "dda2c057-6d73-43fa-a130-d7d6562c09ca",
+      "artist": "Modified Freq",
+      "artist_key": "modifiedfreq",
+      "title": "Fire",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 6,
+      "shared_frames": 24762150,
+      "longest_frames": 24772608,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158870250
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [
+        {
+          "split": "train",
+          "artist": "Night Panther",
+          "title": "Fire"
+        }
+      ],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "de22c812-b5c3-4c7d-92aa-f62faf8b63f7",
+      "artist": "Iain Kerr & Friends",
+      "artist_key": "iainkerrfriends",
+      "title": "I Need Your Sunshine",
+      "genre": "blues",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 6,
+      "shared_frames": 9011200,
+      "longest_frames": 9011200,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "dfb0e076-cb6b-4dcc-9934-c60070ff04d7",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Ancient Voices",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 12,
+      "shared_frames": 10220473,
+      "longest_frames": 10259517,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 190,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "e2ccbc17-44bf-431a-af2b-4cf2fbd19a72",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Power Of Two",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 10848600,
+      "longest_frames": 10848600,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "e2e4ce50-cd0d-4144-809d-4cf8c8e4912e",
+      "artist": "Fröst",
+      "artist_key": "frost",
+      "title": "Éternelle",
+      "genre": "electronic",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 20,
+      "shared_frames": 9849949,
+      "longest_frames": 9849949,
+      "bleed_by_track": {
+        "false": 19,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158811213
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "e37cdb09-e648-4e9b-bc06-d178a964161c",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Island Time",
+      "genre": "singer_songwriter",
+      "active_role": "train_clean",
+      "unused_internal_role": "train_clean",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 10771264,
+      "longest_frames": 10813440,
+      "bleed_by_track": {
+        "false": 11
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 73,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "e4de8632-6f69-4c63-8081-f4c2b77b40df",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "The Death Of Me",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 7737269,
+      "longest_frames": 7737269,
+      "bleed_by_track": {
+        "false": 10,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ea29ab4d-7f72-4331-b2a4-d3945c754211",
+      "artist": "Skipsam Soo",
+      "artist_key": "skipsamsoo",
+      "title": "We Wish You A Merry Christmas",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 6886950,
+      "longest_frames": 6886950,
+      "bleed_by_track": {
+        "false": 8,
+        "true": 1,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158811450
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed",
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ebea0f1d-8e23-469e-8eed-5269a9c684f0",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "It's Your Money",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 9043650,
+      "longest_frames": 9043650,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ed7576a1-2fed-4736-8368-74ac347a0718",
+      "artist": "Vinegar Stroke",
+      "artist_key": "vinegarstroke",
+      "title": "Robs Song",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 13186472,
+      "longest_frames": 13186472,
+      "bleed_by_track": {
+        "false": 7,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ed90a89a-bf22-444d-af3d-d9ac3896ebd2",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Seize The Day",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 10093210,
+      "longest_frames": 10093210,
+      "bleed_by_track": {
+        "false": 12,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158824016
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ee082817-dbda-4fbf-b5aa-8dce2320ae35",
+      "artist": "Kuehnel",
+      "artist_key": "kuehnel",
+      "title": "You",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 11,
+      "shared_frames": 11466000,
+      "longest_frames": 11468800,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 1,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "ef1510e0-ba23-4b59-ba53-14181d73f213",
+      "artist": "PaletteFace",
+      "artist_key": "paletteface",
+      "title": "Mr Know It All",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 7546752,
+      "longest_frames": 7546752,
+      "bleed_by_track": {
+        "false": 8,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [],
+      "missing_bwf": true,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "f0101ed8-7c32-4744-8b2a-1b621cb4833b",
+      "artist": "FNDEF",
+      "artist_key": "fndef",
+      "title": "Can You Hear Me",
+      "genre": "rap",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 14,
+      "shared_frames": 9110132,
+      "longest_frames": 9110132,
+      "bleed_by_track": {
+        "false": 13,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "f40ffd10-4e8b-41e6-bd8a-971929ca9138",
+      "artist": "The Unfortunates",
+      "artist_key": "theunfortunates",
+      "title": "Cleaner",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_audible_tail",
+      "prior_full_pcm_tracks": 6,
+      "shared_frames": 9525600,
+      "longest_frames": 9568256,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 1184,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "f76e2c13-9a9a-4cac-b6dd-45b5111aac6d",
+      "artist": "Sour Cherry",
+      "artist_key": "sourcherry",
+      "title": "Embarrassment",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_unknown_bleed",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 8673000,
+      "longest_frames": 8673000,
+      "bleed_by_track": {
+        "false": 9,
+        "none": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "unknown_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "f97e0ccd-e2a1-4da9-b8b8-c58e11adc4d9",
+      "artist": "Ben James",
+      "artist_key": "benjames",
+      "title": "1973",
+      "genre": "rap",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 17,
+      "shared_frames": 10598700,
+      "longest_frames": 10598700,
+      "bleed_by_track": {
+        "false": 15,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158627685
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "fa46f72c-696d-45bc-bcc5-2b3305800565",
+      "artist": "Fröst",
+      "artist_key": "frost",
+      "title": "La Venus D'Argent ",
+      "genre": "electronic",
+      "active_role": "train_review",
+      "unused_internal_role": "held_out_artist_reserve",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 15,
+      "shared_frames": 9318522,
+      "longest_frames": 9318522,
+      "bleed_by_track": {
+        "false": 14,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158760000
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "fcd1937f-2b21-4a78-889a-7b7e63e0ebdd",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "A Million Things",
+      "genre": "singer_songwriter",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "recover_silent_tail",
+      "prior_full_pcm_tracks": 10,
+      "shared_frames": 10099976,
+      "longest_frames": 10158080,
+      "bleed_by_track": {
+        "false": 9,
+        "true": 1
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158856805
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "fd6e4b4a-f33a-4f3c-aa6e-7c65fd5dc0bc",
+      "artist": "Firefly",
+      "artist_key": "firefly",
+      "title": "Let's Get Lost",
+      "genre": "pop",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 13,
+      "shared_frames": 9657900,
+      "longest_frames": 9657900,
+      "bleed_by_track": {
+        "false": 11,
+        "true": 2
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158980500
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    },
+    {
+      "uuid": "fe3ae408-d35f-4c17-aa33-402238725a9d",
+      "artist": "Holy Magick",
+      "artist_key": "holymagick",
+      "title": "Hold Your Own",
+      "genre": "rock",
+      "active_role": "train_review",
+      "unused_internal_role": "train_review",
+      "prior_audio_status": "review_reported_bleed",
+      "prior_full_pcm_tracks": 9,
+      "shared_frames": 9182394,
+      "longest_frames": 9182394,
+      "bleed_by_track": {
+        "false": 5,
+        "true": 4
+      },
+      "rail_sample_count": 0,
+      "discarded_samples_at_or_above_84_pcm24": 0,
+      "bwf_starts": [
+        158837817
+      ],
+      "missing_bwf": false,
+      "manifest_flags": [
+        "reported_bleed"
+      ],
+      "exact_pcm_matches_in_training_or_development": [],
+      "zip_size_crc_matches_in_training_or_active_sealed_roles": [],
+      "normalized_title_matches_in_training_or_active_sealed_roles": [],
+      "musdb_title_matches": [],
+      "artist_matches_in_active_sealed_roles_or_musdb": false,
+      "disposition": "manual_review"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "synthetic_controls": {
+    "identity": [
+      0.0,
+      0.0
+    ],
+    "quiet_bin_doubling": [
+      0.0,
+      0.0
+    ],
+    "one_segment_high_energy_doubling": [
+      6.020599913279624,
+      0.0
+    ],
+    "sparse_high_energy_doubling": [
+      0.0,
+      6.020599913279624
+    ],
+    "silent_identity": [
+      0.0,
+      0.0
+    ]
+  },
+  "reproduced_batch_scores_by_segment_db": {
+    "vocals": [
+      0.1855522005498093,
+      0.12002865821534686,
+      0.15986916251867178,
+      29.559215843907328
+    ],
+    "instrumental": [
+      0.08612804412858141,
+      0.0690142234245235,
+      0.05459467628147069,
+      0.20728363708006003
+    ]
+  },
+  "reproduced_batch_passed": false
+}

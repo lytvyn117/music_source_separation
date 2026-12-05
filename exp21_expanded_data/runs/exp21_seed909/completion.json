@@ -1,0 +1,34 @@
+{
+  "step": 36000,
+  "reason": "max_updates",
+  "selection": {
+    "candidates": {
+      "ema": {
+        "eligible": true,
+        "failed_guardrails": []
+      },
+      "raw": {
+        "eligible": false,
+        "failed_guardrails": [
+          "v_side_sdr_db",
+          "i_side_sdr_db"
+        ]
+      }
+    },
+    "best_overall": {
+      "step": 34000,
+      "weights": "ema",
+      "vocal_sdr_db": 7.592556846081869
+    },
+    "best_qualified": {
+      "step": 34000,
+      "weights": "ema",
+      "vocal_sdr_db": 7.592556846081869
+    },
+    "anchor_step": 30000,
+    "anchor_score": 7.538634364872166,
+    "stale_validations": 3,
+    "stop": false
+  },
+  "qualification_status": "qualified"
+}

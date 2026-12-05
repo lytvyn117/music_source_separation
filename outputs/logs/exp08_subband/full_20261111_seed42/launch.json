@@ -1,0 +1,8 @@
+{
+  "pid": 27480,
+  "utc": "2026-11-11T11:07:03.6773279Z",
+  "working_directory": "C:\\Users\\pasha\\music_source_separation",
+  "command": ".venv/Scripts/python.exe -B -u reports/exp08_subband/full_20261111_seed42/launch.py",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "PYTHONDONTWRITEBYTECODE": "1"
+}

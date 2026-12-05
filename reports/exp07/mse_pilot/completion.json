@@ -1,0 +1,22 @@
+{
+  "evaluation": {
+    "numeric_pass": false,
+    "checks": {
+      "vocals_sdr": false,
+      "instrumental_sdr": true,
+      "vocal_bleed": false,
+      "vocal_track_wins": false,
+      "mixture_consistency": true,
+      "vocals_gain": true,
+      "vocals_clipping": true,
+      "vocals_spectral_amplification": true,
+      "instrumental_gain": true,
+      "instrumental_clipping": true,
+      "instrumental_spectral_amplification": true
+    },
+    "vocal_track_wins": 0,
+    "human_listening": "pending",
+    "recommendation": "Keep Exp04 preferred; Exp07 missed numeric gates"
+  },
+  "protected_checkpoints_unchanged": true
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "full-length synthetic stereo, no separation quality scores",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "torch": "2.7.1+cu128",
+  "sample_rate": 44100,
+  "samples_per_channel": 10584127,
+  "duration_seconds": 240.0028798185941,
+  "timings_seconds": [
+    5.802974299993366,
+    5.788545100018382
+  ],
+  "median_realtime_factor": 41.41008120442793,
+  "peak_allocated_bytes": 450984960,
+  "peak_reserved_bytes": 614465536,
+  "same_process_exact_repeat": true,
+  "float_wav_roundtrip_exact": true,
+  "fresh_cli_peak_difference": {
+    "vocals": 0.0,
+    "instrumental": 0.0
+  },
+  "mixture_reconstruction_peak": 1.4901161193847656e-08,
+  "native_gain_parity_at_1x_and_0_25x": true,
+  "native_quarter_scale_equivariance_peak_difference": 0.0035384483635425568,
+  "side_mean_squared": [
+    0.0014847201514937504,
+    0.0003522052456450169
+  ],
+  "output_peaks": [
+    0.38081568479537964,
+    0.20686626434326172
+  ],
+  "timed_scope": "adapter and GPU transfers, excluding model load, file I/O and scoring"
+}

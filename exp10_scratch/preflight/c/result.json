@@ -1,0 +1,77 @@
+{
+  "full_training_started": false,
+  "exp09_steps_matched": 12,
+  "updates_executed": 18,
+  "exact_resume": "raw model, optimizer, scheduler, EMA, CPU/CUDA/NumPy/Python RNG and history",
+  "deterministic_repeat_song": "01c8ba69-8eee-485b-bab0-41a76f9e8892",
+  "training_staging": [
+    {
+      "group": 2,
+      "seconds": 29.20249140029773,
+      "songs": 16,
+      "peak_bytes": 2056747152
+    }
+  ],
+  "validation_songs": 16,
+  "validation_chunks_per_weight_set": 1459,
+  "full_panel_seconds": {
+    "raw": 119.07675979984924,
+    "ema": 118.31067749997601
+  },
+  "repeat_song_seconds": {
+    "raw": 9.971936900168657,
+    "ema": 10.04533339990303
+  },
+  "qualification_status": "no_candidate_qualified",
+  "best_overall": {
+    "step": 12,
+    "identity": "81f1ca0b45f81dd88a258d9aa8f88c47ae154c3ba486f820cddf8d7cab30e2e7",
+    "bytes": 187206873,
+    "sha256": "665d22fc1dfd25eec447a50c8454833c8cca86d37dcca496a0de90f9b868983b",
+    "file": "checkpoints/step_000012/state.pt",
+    "weights": "raw",
+    "vocal_sdr_db": 1.1550320945328871
+  },
+  "best_qualified": null,
+  "training_update_seconds": [
+    1.4518754999153316,
+    0.5375282000750303,
+    0.533805700019002,
+    0.5334890000522137,
+    0.5391367003321648,
+    0.535247600171715,
+    0.6282025999389589,
+    0.5331609998829663,
+    0.5353246997110546,
+    0.5384469996206462,
+    0.5499621001072228,
+    0.5406097997911274,
+    0.849254300352186,
+    0.538436200004071,
+    0.5401984001509845,
+    0.5367354000918567,
+    0.5375299998559058,
+    0.5392521000467241
+  ],
+  "median_update_seconds": 0.5368858496658504,
+  "numbered_checkpoint_bytes": 187206873,
+  "checkpoint_commit_seconds": [
+    0.38880129996687174,
+    0.8717776001431048,
+    1.058328999672085
+  ],
+  "gpu_first_pass": {
+    "free_gib": 7.736328125,
+    "total_gib": 11.99951171875,
+    "peak_allocated_gib": 2.1331357955932617,
+    "peak_reserved_gib": 3.0
+  },
+  "gpu_replay": {
+    "free_gib": 7.6796875,
+    "total_gib": 11.99951171875,
+    "peak_allocated_gib": 2.220071792602539,
+    "peak_reserved_gib": 3.056640625
+  },
+  "run_provenance_sha256": "5d1624debc4dd3b665702c01c089fd28b1997a4f1438601c84473a08c7c2df28",
+  "wall_seconds": 357.3534375000745
+}

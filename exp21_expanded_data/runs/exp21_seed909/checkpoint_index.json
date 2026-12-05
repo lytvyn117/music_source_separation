@@ -1,0 +1,17 @@
+{
+  "identity": "e68d4870c2e280315c7aa563d7ddfb191178c5c3d75436aabee50b07521ac073",
+  "latest_step": 36000,
+  "best_ema": {
+    "step": 34000,
+    "vocal_sdr_db": 7.592556846081869
+  },
+  "milestones": [
+    "milestone_step_006000.pt",
+    "milestone_step_012000.pt",
+    "milestone_step_018000.pt",
+    "milestone_step_024000.pt",
+    "milestone_step_030000.pt",
+    "milestone_step_036000.pt"
+  ],
+  "updated_utc": "2026-12-02T20:31:07.153039+00:00"
+}

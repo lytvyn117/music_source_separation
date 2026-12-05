@@ -1,0 +1,17 @@
+{
+  "wav_sha256_matches": 300,
+  "source_sha256_matches": 21,
+  "latest": {
+    "epoch": 1,
+    "file": "epoch_001_b8bf5519aa6c467c8b93381b0f361859.pt",
+    "sha256": "4e249da3628c2d8aa50f49c49a670beb290affaacaed656acc5253b629b6236f"
+  },
+  "best": {
+    "epoch": 0,
+    "file": "epoch_000_029b6d0591d34f1c815e3ec45f496d5b.pt",
+    "sha256": "7cd7cd806c78df2fc2a27ac077e35e28877074ff454ac8af11ec0cd92c052eb3"
+  },
+  "snapshot_epochs": [
+    "0"
+  ]
+}
