@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-11-22T14:10:47.801904+00:00",
+  "input_sha256": "80cbcbf6fffe0c9073a7a275f2468a3129b20bdee3d57856714444621bcd45d7",
+  "checkpoint_sha256": "bcad32866b37f98a19e1add45ae28c59f2740f88870fb0e6cad9a5fa021f1bef",
+  "weight_tensor_sha256": "91174de2ea346d53a0c44eee787d9d7eed7b7e2351662de75564680e74737c15",
+  "run_identity": "6a808d7c04d8cfd66027048ab62ef0b847c47e503bcc0444ef3e02ae79a565d7",
+  "training_step": 24000,
+  "weights": "raw",
+  "parameters": 11662596,
+  "sample_rate_hz": 44100,
+  "channels": 2,
+  "frames": 790521,
+  "sample_order": "as supplied, without channel mixing or reordering",
+  "chunk_samples": 176400,
+  "inference_hop_samples": 88200,
+  "inference_settings": {
+    "hop_samples": 88200,
+    "threads": 4,
+    "seed": 909,
+    "attention_backends": [
+      "EFFICIENT_ATTENTION",
+      "MATH"
+    ],
+    "cpu_group_chunk": 8
+  },
+  "precision": "FP32",
+  "torch": "2.14.0+cpu",
+  "device": "cpu",
+  "requested_device": "cpu",
+  "effective_attention_backends": [
+    "MATH"
+  ],
+  "attention_group_chunk": 8,
+  "cuda": null,
+  "gpu": null,
+  "chunks": 8,
+  "inference_seconds": 55.44451619964093,
+  "peak_gpu_allocated_mib": null,
+  "peak_gpu_reserved_mib": null,
+  "mixture_max_abs": 1.4901161193847656e-08,
+  "mixture_tolerance": 2e-05,
+  "peaks_full_scale": {
+    "input": 0.744232177734375,
+    "vocals": 0.33347639441490173,
+    "instrumental": 0.7101336717605591
+  },
+  "warnings": [],
+  "export": "32-bit IEEE float WAV, no gain change, bit-exact audio read-back"
+}
