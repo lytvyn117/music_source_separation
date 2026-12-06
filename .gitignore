@@ -17,8 +17,8 @@ __pycache__/
 
 # Datasets, caches, numpy arrays, and archives
 data/
-!src/data/
-!src/data/**
+!archive/imported_legacy_20261206/src/data/
+!archive/imported_legacy_20261206/src/data/**
 *cache*/
 *.npy
 *.npz
@@ -35,7 +35,7 @@ models/final/
 *.ckpt
 *.onnx
 *.safetensors
-!exp22_capacity_bleed_fix/runs/exp22_seed909/best_ema.pt
+!experiments/exp22_capacity_bleed_fix/runs/exp22_seed909/best_ema.pt
 
 # Single audio files >= 50 MB in outputs/ (attached to GitHub Release v1.0.0-exp22)
 outputs/my_songs/song/instrumental.wav
@@ -45,4 +45,17 @@ outputs/my_songs/song/vocals.wav
 reports/**/*.wav
 reports/exp09_zero_shot_preparation/deps/
 reports/exp09_zero_shot_preparation/wheels/
-exp10_scratch/preserved_exp09/dev_eval_20261114/**/*.wav
+experiments/exp10_scratch/preserved_exp09/dev_eval_20261114/**/*.wav
+
+# Current package source and local build artifacts
+!src/music_separation/data/
+!src/music_separation/data/**
+*.egg-info/
+build/
+dist/
+outputs/training/
+outputs/evaluation/
+
+# Keep generated files ignored after the source-directory exceptions above.
+__pycache__/
+*.py[cod]

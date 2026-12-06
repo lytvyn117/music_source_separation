@@ -1,16 +1,13 @@
-"""Root CLI entry point for Exp22 stereo vocal/instrumental separation."""
+"""Run the current separator from a checkout: python infer.py --input song.wav."""
 import sys
-
-sys.dont_write_bytecode = True
-
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent
-EXP22_DIR = REPO_ROOT / "exp22_capacity_bleed_fix"
-if str(EXP22_DIR) not in sys.path:
-    sys.path.insert(0, str(EXP22_DIR))
+SOURCE_DIR = REPO_ROOT / "src"
+if str(SOURCE_DIR) not in sys.path:
+    sys.path.insert(0, str(SOURCE_DIR))
 
-from infer import (  # noqa: E402, F401
+from music_separation.inference.separate import (  # noqa: E402, F401
     AUDIO_EXTENSIONS,
     DEFAULT_CHECKPOINT,
     DEFAULT_OUTPUT_DIR,

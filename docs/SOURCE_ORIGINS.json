@@ -1,0 +1,103 @@
+{
+  "source_commit": "72a11e8",
+  "modules": [
+    {
+      "source": "experiments/exp22_capacity_bleed_fix/model_exp22.py",
+      "destination": "src/music_separation/models/bs_roformer.py",
+      "source_sha256": "975bbeb5178e16b596165dc142102f5d5139dec727a96f4cdf2fbff85abc48c4"
+    },
+    {
+      "source": "experiments/exp22_capacity_bleed_fix/infer.py",
+      "destination": "src/music_separation/inference/separate.py",
+      "source_sha256": "4c7266cbadfbc1066110fe78cc6598da7423e3fcf962fadd767ecadefd52854e"
+    },
+    {
+      "source": "experiments/exp22_capacity_bleed_fix/loss_exp22.py",
+      "destination": "src/music_separation/training/losses.py",
+      "source_sha256": "db75976ea8d0a742aa12c51dd2e6a052ea82431a85adce9472a3358cd7448114"
+    },
+    {
+      "source": "experiments/exp22_capacity_bleed_fix/data_exp22.py",
+      "destination": "src/music_separation/data/augmentation.py",
+      "source_sha256": "366b0e59b42d0cd799afc8695b2b89521da25dcd38cae71c08ff985ce51962db"
+    },
+    {
+      "source": "experiments/exp22_capacity_bleed_fix/train_exp22.py",
+      "destination": "src/music_separation/training/trainer.py",
+      "source_sha256": "071cf765921aaf2918326addb991dbd9dc590cc92c18015eb150357c6092e438"
+    },
+    {
+      "source": "experiments/exp22_capacity_bleed_fix/eval_musdb_exp22.py",
+      "destination": "src/music_separation/evaluation/evaluator.py",
+      "source_sha256": "b03e8193e1081afca7c59a985156fc308af7c3284679ed3e59f310f56d9304ca"
+    },
+    {
+      "source": "experiments/exp21_expanded_data/data_exp21.py",
+      "destination": "src/music_separation/data/cache.py",
+      "source_sha256": "89001e72d0a39da5502a08008f76694e07793f93adb0e5a5ab54b895cd86ae68"
+    },
+    {
+      "source": "experiments/exp21_expanded_data/build_cache_exp21.py",
+      "destination": "src/music_separation/data/build_cache.py",
+      "source_sha256": "2ab3d22b4b11bfcc644b4df752be143b40d664b241d656c9462bf42f560a768e"
+    },
+    {
+      "source": "experiments/exp10_scratch/checkpoint.py",
+      "destination": "src/music_separation/training/checkpoints.py",
+      "source_sha256": "4d0b39f9492aabb5dc037b03668980eead1237f30c6a5303995a1f819a4aeda6"
+    },
+    {
+      "source": "experiments/exp10_scratch/data.py",
+      "destination": "src/music_separation/data/roster.py",
+      "source_sha256": "a603d35cc2a1e710a84b574a95d87867b734fb84ad08eafcdc9c69cd1d8323dd"
+    },
+    {
+      "source": "experiments/exp10_scratch/validation.py",
+      "destination": "src/music_separation/evaluation/validation.py",
+      "source_sha256": "0ca600b520b9d8db8b25a034e5591ccf60b5cbcce070e69a27e9ca9b7ece33a3"
+    },
+    {
+      "source": "experiments/exp10_scratch/selection.py",
+      "destination": "src/music_separation/training/selection.py",
+      "source_sha256": "6cb2016faa3f8872541bcce83861d02d6f9163786561ecbb31c2df8ccffc0986"
+    },
+    {
+      "source": "experiments/exp10_scratch/exp09_core/loader.py",
+      "destination": "src/music_separation/data/loader.py",
+      "source_sha256": "29456a11ddb8ca3d8fd48f2c5d360b367357b2b1975cc07a35f956b4a94cef79"
+    },
+    {
+      "source": "experiments/exp10_scratch/exp09_core/metrics.py",
+      "destination": "src/music_separation/evaluation/metrics.py",
+      "source_sha256": "e5ca3d70d15ecb942925404d6f22281d3abf5c6cbcb663e35e0f2c8c983f98c1"
+    },
+    {
+      "source": "experiments/exp10_scratch/exp09_core/chunking.py",
+      "destination": "src/music_separation/audio/overlap_add.py",
+      "source_sha256": "e5b55c6636f9957de6e81dfa2b7e68532391979c9e7244946cd359293ac2c1d8"
+    },
+    {
+      "source": "experiments/exp10_scratch/exp09_core/scratch_model.py",
+      "destination": "src/music_separation/models/common.py",
+      "symbols": [
+        "BANDS",
+        "HOP",
+        "N_FFT",
+        "RATE",
+        "SEGMENT",
+        "rope_table",
+        "rotate",
+        "seed_all"
+      ],
+      "source_sha256": "6de68806f973212b5cecfe1866f9786f0da97efdd91739f6275389e354d8878a"
+    },
+    {
+      "source": "experiments/exp10_scratch/exp09_core/scratch_train.py",
+      "destination": "src/music_separation/training/reproducibility.py",
+      "symbols": [
+        "model_digest"
+      ],
+      "source_sha256": "7bd14632c5ad4ee3547b8c2b113fceff09c4d2ffc1b202318296306930eadb36"
+    }
+  ]
+}
